@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "project_name": "DANANG_3D_DIGITAL_TWIN",
-  "updated_at_utc": "2026-12-09T05:01:49.485908+00:00",
-  "total_tasks": 40,
+  "updated_at_utc": "2026-12-09T06:26:23.892210+00:00",
+  "total_tasks": 70,
   "tasks": [
     {
       "task_id": "DATA_01_BRIDGES_WATERFRONT",
@@ -1180,6 +1180,882 @@
         "02_ASSETS_3D/microblocks/MB_DN_LIEN_CHIEU_BAY_qa.json"
       ],
       "brief": "Nâng cấp tiểu khu 1×1km Vịnh Liên Chiểu – Cảng Liên Chiểu – Nam Hải Vân (Mũi đất chân Đèo Hải Vân phía Nam, đê chắn sóng cảng Liên Chiểu và mặt vịnh nước sâu.) lên chi tiết 1:1 khớp biên địa hình T_E00_N00.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_07_HAI_CHAU_CORE_STREETS",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập hồ sơ 1:1 trục Hải Châu cốt lõi (Bạch Đằng, Trần Phú, Lê Duẩn, Cầu Tiên Sơn, Filmore, SVĐ Hòa Xuân)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "hai_chau_core_streets",
+        "cau_tuyen_son",
+        "filmore_the_royal_bach_dang",
+        "svd_hoa_xuan_cung_the_thao"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/hai_chau_core_streets_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/cau_tuyen_son_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/filmore_the_royal_bach_dang_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/svd_hoa_xuan_cung_the_thao_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm thông số thực địa, bản đồ mặt bằng, cao độ, góc xoay và hệ tọa độ glTF 1:1 cho hai_chau_core_streets, cau_tuyen_son, filmore_the_royal_bach_dang, svd_hoa_xuan_cung_the_thao.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_08_SON_TRA_AN_HAI_STREETS",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập hồ sơ 1:1 trục Sơn Trà – An Hải (Võ Nguyên Giáp, Phạm Văn Đồng, Hilton/Azura, Công viên Biển Đông)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "son_tra_an_hai_streets",
+        "hilton_azura_song_han",
+        "cong_vien_bien_dong_au_co"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/son_tra_an_hai_streets_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/hilton_azura_song_han_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/cong_vien_bien_dong_au_co_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm thông số thực địa, bản đồ mặt bằng, cao độ, góc xoay và hệ tọa độ glTF 1:1 cho son_tra_an_hai_streets, hilton_azura_song_han, cong_vien_bien_dong_au_co.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_09_NGU_HANH_SON_COAST_RESORTS",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập hồ sơ 1:1 dải resort Ngũ Hành Sơn (Furama – Ariyana, Chùa Quán Thế Âm, dải Trường Sa – Non Nước)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "ngu_hanh_son_resorts_strip",
+        "furama_ariyana_my_khe",
+        "chua_quan_the_am_hoa_hai"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/ngu_hanh_son_resorts_strip_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/furama_ariyana_my_khe_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/chua_quan_the_am_hoa_hai_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm thông số thực địa, bản đồ mặt bằng, cao độ, góc xoay và hệ tọa độ glTF 1:1 cho ngu_hanh_son_resorts_strip, furama_ariyana_my_khe, chua_quan_the_am_hoa_hai.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_10_THANH_KHE_LIEN_CHIEU_BAY",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập hồ sơ 1:1 Thanh Khê – Liên Chiểu (Nút giao Ngã Ba Huế, Ga Đà Nẵng – Chợ Cồn, KCN Hòa Khánh)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "nut_giao_nga_ba_hue",
+        "ga_danang_cho_con",
+        "nguyen_tat_thanh_hoa_khanh"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/nut_giao_nga_ba_hue_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/ga_danang_cho_con_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/nguyen_tat_thanh_hoa_khanh_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm thông số thực địa, bản đồ mặt bằng, cao độ, góc xoay và hệ tọa độ glTF 1:1 cho nut_giao_nga_ba_hue, ga_danang_cho_con, nguyen_tat_thanh_hoa_khanh.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_11_BANA_HOAVANG_ECOLOGY",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập hồ sơ 1:1 sinh thái Bà Nà – Hòa Vang (Núi Thần Tài, Hồ Hòa Trung, Thung lũng Đồng Nghệ)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "nui_than_tai_suoi_mo",
+        "hoa_trung_lake_spec",
+        "dong_nghe_valley_spec"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/nui_than_tai_suoi_mo_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/hoa_trung_lake_spec_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/dong_nghe_valley_spec_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm thông số thực địa, bản đồ mặt bằng, cao độ, góc xoay và hệ tọa độ glTF 1:1 cho nui_than_tai_suoi_mo, hoa_trung_lake_spec, dong_nghe_valley_spec.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_12_HAIVAN_SONTRA_ECOLOGY",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập hồ sơ 1:1 sinh thái Đèo Hải Vân & Sơn Trà (Cầu Vòm Đồn Cả, Hầm Hải Vân cửa Nam, InterContinental Bãi Bắc, Đỉnh Bàn Cờ)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "cau_vom_don_ca_haivan",
+        "ham_hai_van_cua_nam",
+        "intercontinental_son_tra",
+        "dinh_ban_co_tram_rada"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/cau_vom_don_ca_haivan_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/ham_hai_van_cua_nam_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/intercontinental_son_tra_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/dinh_ban_co_tram_rada_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm thông số thực địa, bản đồ mặt bằng, cao độ, góc xoay và hệ tọa độ glTF 1:1 cho cau_vom_don_ca_haivan, ham_hai_van_cua_nam, intercontinental_son_tra, dinh_ban_co_tram_rada.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_NUT_GIAO_NGA_BA_HUE",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Nút Giao Khác Mức Ngã Ba Huế (3 Tầng)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_10_THANH_KHE_LIEN_CHIEU_BAY"
+      ],
+      "target_id": "nut_giao_nga_ba_hue",
+      "tile_id": "T_E00_N00",
+      "world_anchor": {
+        "x": 2973.23,
+        "ground_y": 10.58,
+        "z": 4964.29
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bridges",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bridges/nut_giao_nga_ba_hue.glb",
+        "02_ASSETS_3D/landmarks/bridges/nut_giao_nga_ba_hue_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Nút Giao Khác Mức Ngã Ba Huế (3 Tầng) (Tháp dây văng hình Linga-Yoni cao 65m ở tâm vòng xuyến, 3 tầng cầu vượt xoắn bê tông giao QL1A – đường sắt.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CAU_TUYEN_SON",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cầu Tiên Sơn (Sông Hàn – Hải Châu / Ngũ Hành Sơn)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_07_HAI_CHAU_CORE_STREETS"
+      ],
+      "target_id": "cau_tuyen_son",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 9037.34,
+        "ground_y": 0.05,
+        "z": 7880.02
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bridges",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bridges/cau_tuyen_son.glb",
+        "02_ASSETS_3D/landmarks/bridges/cau_tuyen_son_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Cầu Tiên Sơn (Sông Hàn – Hải Châu / Ngũ Hành Sơn) (Cầu dầm hộp liên tục bắc qua sông Hàn kết nối trục Xô Viết Nghệ Tĩnh – Hồ Xuân Hương.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CAU_VOM_DON_CA_HAIVAN",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cầu Vòm Đồn Cả & Đường Sắt Đèo Hải Vân",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_12_HAIVAN_SONTRA_ECOLOGY"
+      ],
+      "target_id": "cau_vom_don_ca_haivan",
+      "tile_id": "T_E00_N01",
+      "world_anchor": {
+        "x": -1871.64,
+        "ground_y": 321.8,
+        "z": -10266.05
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bridges",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bridges/cau_vom_don_ca_haivan.glb",
+        "02_ASSETS_3D/landmarks/bridges/cau_vom_don_ca_haivan_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Cầu Vòm Đồn Cả & Đường Sắt Đèo Hải Vân (Cầu vòm đá cổ 4 nhịp cao 20m nằm giữa hẻm núi rừng Hải Vân, gắn tuyến đường sắt Bắc – Nam uốn cong.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_INTERCONTINENTAL_SON_TRA",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Quần Thể InterContinental Danang Sun Peninsula (Bãi Bắc)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_12_HAIVAN_SONTRA_ECOLOGY"
+      ],
+      "target_id": "intercontinental_son_tra",
+      "tile_id": "T_E02_N00",
+      "world_anchor": {
+        "x": 16416.94,
+        "ground_y": 211.29,
+        "z": -1614.19
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/intercontinental_son_tra.glb",
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/intercontinental_son_tra_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Quần Thể InterContinental Danang Sun Peninsula (Bãi Bắc) (Khu nghỉ dưỡng 4 tầng Thiên Đường – Bầu Trời – Mặt Đất – Biển Cả bám sườn vịnh Bãi Bắc, cáp treo Nam Trâm & kiến trúc cung đình.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_DINH_BAN_CO_TRAM_RADA",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Đỉnh Bàn Cờ & Trạm Rada 29 Sơn Trà",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_12_HAIVAN_SONTRA_ECOLOGY"
+      ],
+      "target_id": "dinh_ban_co_tram_rada",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 13240.5,
+        "ground_y": 494.13,
+        "z": -1725.52
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/dinh_ban_co_tram_rada.glb",
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/dinh_ban_co_tram_rada_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Đỉnh Bàn Cờ & Trạm Rada 29 Sơn Trà (Đỉnh cao gần 700m với tượng Đế Thích bên bàn cờ đá và các vòm cầu rada trắng Trạm Rada 29 nhìn xuống toàn vịnh Đà Nẵng.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_FURAMA_ARIYANA_MY_KHE",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cụm Furama Resort & Cung Hội Nghị Ariyana Đà Nẵng",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_09_NGU_HANH_SON_COAST_RESORTS"
+      ],
+      "target_id": "furama_ariyana_my_khe",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 10780.64,
+        "ground_y": 9.83,
+        "z": 7256.84
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/furama_ariyana_my_khe.glb",
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/furama_ariyana_my_khe_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Cụm Furama Resort & Cung Hội Nghị Ariyana Đà Nẵng (Quần thể mái ngói Chăm-Pháp, khối hội nghị Ariyana kết nối bể bơi vô cực và hàng dừa dọc đường Võ Nguyên Giáp.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_HILTON_AZURA_SONG_HAN",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Tổ Hợp Hilton Danang & Tháp Azura 34 Tầng",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_08_SON_TRA_AN_HAI_STREETS"
+      ],
+      "target_id": "hilton_azura_song_han",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 8470.5,
+        "ground_y": 7.2,
+        "z": 3728.89
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/hilton_azura_song_han.glb",
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/hilton_azura_song_han_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Tổ Hợp Hilton Danang & Tháp Azura 34 Tầng (Cụm tháp Hilton (50 Bạch Đằng) và Azura 34 tầng đứng đối xứng hai đầu Cầu Sông Hàn.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_FILMORE_THE_ROYAL_BACH_DANG",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Tổ Hợp The Filmore & The Royal Bạch Đằng",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_07_HAI_CHAU_CORE_STREETS"
+      ],
+      "target_id": "filmore_the_royal_bach_dang",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 7892.97,
+        "ground_y": 1.37,
+        "z": 5175.75
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/filmore_the_royal_bach_dang.glb",
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/filmore_the_royal_bach_dang_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Tổ Hợp The Filmore & The Royal Bạch Đằng (Tháp căn hộ hạng sang mặt tiền sông Hàn với ban công vảy rồng lồi độc đáo và đường cong kính phản chiếu.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_SVD_HOA_XUAN_CUNG_THE_THAO",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Sân Vận Động Hòa Xuân (20.500 Chỗ) & Khu Thể Thao",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_07_HAI_CHAU_CORE_STREETS"
+      ],
+      "target_id": "svd_hoa_xuan_cung_the_thao",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 7753.93,
+        "ground_y": 6.29,
+        "z": 7290.23
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/svd_hoa_xuan_cung_the_thao.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/svd_hoa_xuan_cung_the_thao_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Sân Vận Động Hòa Xuân (20.500 Chỗ) & Khu Thể Thao (Khán đài 4 mặt mái vòm trắng uốn cong mặt sân cỏ tiêu chuẩn FIFA tại khu đô thị Hòa Xuân.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_GA_DANANG_CHO_CON",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Ga Đường Sắt Đà Nẵng & Khu Thương Mại Chợ Cồn",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_10_THANH_KHE_LIEN_CHIEU_BAY"
+      ],
+      "target_id": "ga_danang_cho_con",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 6737.9,
+        "ground_y": 10.66,
+        "z": 3717.76
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/ga_danang_cho_con.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/ga_danang_cho_con_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Ga Đường Sắt Đà Nẵng & Khu Thương Mại Chợ Cồn (Nhà ga đầu mối Bắc-Nam kiến trúc thuộc địa, đầu máy hơi nước trưng bày sân ga và khu chợ trung tâm Chợ Cồn.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_HAM_HAI_VAN_CUA_NAM",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cửa Nam Hầm Đường Bộ Hải Vân 1 & 2 (Hòa Hiệp Bắc)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_12_HAIVAN_SONTRA_ECOLOGY"
+      ],
+      "target_id": "ham_hai_van_cua_nam",
+      "tile_id": "T_E00_N01",
+      "world_anchor": {
+        "x": -2941.15,
+        "ground_y": 97.78,
+        "z": -5433.06
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/ham_hai_van_cua_nam.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/ham_hai_van_cua_nam_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Cửa Nam Hầm Đường Bộ Hải Vân 1 & 2 (Hòa Hiệp Bắc) (Hai ống cửa hầm xuyên núi Hải Vân kèm nhà điều hành, trạm thu phí và cầu dẫn vượt thung lũng.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_NUI_THAN_TAI_SUOI_MO",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Khu Du Lịch Núi Thần Tài & Công Viên Nước Khoáng Nóng",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_11_BANA_HOAVANG_ECOLOGY"
+      ],
+      "target_id": "nui_than_tai_suoi_mo",
+      "tile_id": "T_W01_S02",
+      "world_anchor": {
+        "x": -13850.12,
+        "ground_y": 49.41,
+        "z": 15379.01
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/nui_than_tai_suoi_mo.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/nui_than_tai_suoi_mo_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Khu Du Lịch Núi Thần Tài & Công Viên Nước Khoáng Nóng (Tháp Huyệt Long, Đền Thần Tài, hồ khoáng bùn tự nhiên giữa thung lũng Hòa Phú – Hòa Vang.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CHUA_QUAN_THE_AM_HOA_HAI",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Chùa Quán Thế Âm & Bảo Tàng Phật Giáo Ngũ Hành Sơn",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_09_NGU_HANH_SON_COAST_RESORTS"
+      ],
+      "target_id": "chua_quan_the_am_hoa_hai",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 11358.17,
+        "ground_y": 42.44,
+        "z": 11663.21
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/chua_quan_the_am_hoa_hai.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/chua_quan_the_am_hoa_hai_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Chùa Quán Thế Âm & Bảo Tàng Phật Giáo Ngũ Hành Sơn (Quần thể chùa ven sông Cổ Cò dưới chân ngọn Kim Sơn với cổng tam quan đá cẩm thạch và bảo tàng văn hóa Phật giáo.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CONG_VIEN_BIEN_DONG_AU_CO",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Công Viên Biển Đông – Tượng Mẹ Âu Cơ & Quảng Trường Biển",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_08_SON_TRA_AN_HAI_STREETS"
+      ],
+      "target_id": "cong_vien_bien_dong_au_co",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 10352.83,
+        "ground_y": 0.04,
+        "z": 4285.39
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/cong_vien_bien_dong_au_co.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/cong_vien_bien_dong_au_co_manifest.json"
+      ],
+      "brief": "Dựng mô hình 3D glTF PBR chi tiết Công Viên Biển Đông – Tượng Mẹ Âu Cơ & Quảng Trường Biển (Quảng trường trung tâm bãi biển Mỹ Khê, tượng Mẹ Âu Cơ vươn cánh, hàng cột trắng và dải công viên hướng biển Đông.) đạt 20k–95k tris, <=24 draw calls, <=15MB.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_AN_THUONG_PHOBIEN",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Khu Phố Tây An Thượng – Bãi Tắm Mỹ An",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_AN_THUONG_PHOBIEN",
+      "parent_tile_id": "T_E01_S01",
+      "bounds": {
+        "x_min": 9820.75,
+        "x_max": 10820.75,
+        "z_min": 5343.5,
+        "z_max": 6343.5
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_AN_THUONG_PHOBIEN.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_AN_THUONG_PHOBIEN_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Khu Phố Tây An Thượng – Bãi Tắm Mỹ An (Mạng lưới phố du lịch An Thượng 1–4, dãy boutique hotel, quán café biển và đại lộ Võ Nguyên Giáp.) lên chi tiết 1:1 khớp biên địa hình T_E01_S01.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_THUAN_PHUOC_WEST",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Cụm Đô Thị Thuận Phước Tây – Đường Như Nguyệt",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_THUAN_PHUOC_WEST",
+      "parent_tile_id": "T_E01_N00",
+      "bounds": {
+        "x_min": 6077.47,
+        "x_max": 7077.47,
+        "z_min": 1726.28,
+        "z_max": 2726.28
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_THUAN_PHUOC_WEST.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_THUAN_PHUOC_WEST_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Cụm Đô Thị Thuận Phước Tây – Đường Như Nguyệt (Đầu cầu Thuận Phước phía Hải Châu, công viên bến du thuyền và phố thương mại ven vịnh.) lên chi tiết 1:1 khớp biên địa hình T_E01_N00.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_SON_TRA_BAI_BAC",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Vịnh Bãi Bắc Sơn Trà – InterContinental Peninsula",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_SON_TRA_BAI_BAC",
+      "parent_tile_id": "T_E02_N00",
+      "bounds": {
+        "x_min": 15435.66,
+        "x_max": 16435.66,
+        "z_min": -2114.19,
+        "z_max": -1114.19
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_SON_TRA_BAI_BAC.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_SON_TRA_BAI_BAC_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Vịnh Bãi Bắc Sơn Trà – InterContinental Peninsula (Vòng cung vịnh Bãi Bắc núi rừng Sơn Trà dốc đứng tiếp giáp mặt biển trong xanh.) lên chi tiết 1:1 khớp biên địa hình T_E02_N00.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_SON_TRA_MUI_NGHE",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Mũi Nghê – Cực Đông Bán Đảo Sơn Trà",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_SON_TRA_MUI_NGHE",
+      "parent_tile_id": "T_E02_N00",
+      "bounds": {
+        "x_min": 17253.82,
+        "x_max": 18253.82,
+        "z_min": -1279.25,
+        "z_max": -279.25
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_SON_TRA_MUI_NGHE.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_SON_TRA_MUI_NGHE_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Mũi Nghê – Cực Đông Bán Đảo Sơn Trà (Ghềnh đá tự nhiên hình sư tử vươn ra Biển Đông tại cực Đông bán đảo Sơn Trà.) lên chi tiết 1:1 khớp biên địa hình T_E02_N00.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_CAM_LE_BRIDGE",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Khu Đô Thị Cầu Cẩm Lệ – Cách Mạng Tháng Tám",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_CAM_LE_BRIDGE",
+      "parent_tile_id": "T_E01_S01",
+      "bounds": {
+        "x_min": 5328.82,
+        "x_max": 6328.82,
+        "z_min": 9293.95,
+        "z_max": 10293.95
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_CAM_LE_BRIDGE.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_CAM_LE_BRIDGE_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Khu Đô Thị Cầu Cẩm Lệ – Cách Mạng Tháng Tám (Nút giao cầu Cẩm Lệ bắc qua sông Cẩm Lệ nối Cẩm Lệ – Hòa Vang với khu dân cư hai bờ.) lên chi tiết 1:1 khớp biên địa hình T_E01_S01.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_HOA_KHANH_TECH",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Khu Công Nghệ Cao & Cụm Đô Thị Hòa Khánh",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_HOA_KHANH_TECH",
+      "parent_tile_id": "T_E00_N00",
+      "bounds": {
+        "x_min": -393.05,
+        "x_max": 606.95,
+        "z_min": 2950.63,
+        "z_max": 3950.63
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_HOA_KHANH_TECH.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_HOA_KHANH_TECH_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Khu Công Nghệ Cao & Cụm Đô Thị Hòa Khánh (Khu công nghiệp, nhà xưởng quy mô lớn, đại học Bách Khoa và trục Nguyễn Lương Bằng.) lên chi tiết 1:1 khớp biên địa hình T_E00_N00.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_HOA_TRUNG_LAKE",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Hồ Hòa Trung – Thảo Nguyên Xanh Hòa Liên",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_HOA_TRUNG_LAKE",
+      "parent_tile_id": "T_W01_N00",
+      "bounds": {
+        "x_min": -7024.0,
+        "x_max": -6024.0,
+        "z_min": 2394.12,
+        "z_max": 3394.12
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_HOA_TRUNG_LAKE.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_HOA_TRUNG_LAKE_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Hồ Hòa Trung – Thảo Nguyên Xanh Hòa Liên (Hồ thủy lợi nhân tạo giữa đồi cỏ xanh mướt và tuyến đường lên Hòa Bắc – Bà Nà.) lên chi tiết 1:1 khớp biên địa hình T_W01_N00.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_DONG_NGHE_VALLEY",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Thung Lũng Hồ Đồng Nghệ – Hòa Khương",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_DONG_NGHE_VALLEY",
+      "parent_tile_id": "T_W01_S02",
+      "bounds": {
+        "x_min": -8200.45,
+        "x_max": -7200.45,
+        "z_min": 14968.01,
+        "z_max": 15968.01
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_DONG_NGHE_VALLEY.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_DONG_NGHE_VALLEY_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Thung Lũng Hồ Đồng Nghệ – Hòa Khương (Lòng hồ Đồng Nghệ uốn lượn giữa dãy núi Hòa Vang phía Tây Nam thành phố.) lên chi tiết 1:1 khớp biên địa hình T_W01_S02.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_HAI_VAN_NORTH_CURVE",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Cua Tay Áo Đèo Hải Vân Bắc & Cầu Vòm Đồn Cả",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_HAI_VAN_NORTH_CURVE",
+      "parent_tile_id": "T_E00_N01",
+      "bounds": {
+        "x_min": -2852.92,
+        "x_max": -1852.92,
+        "z_min": -10799.46,
+        "z_max": -9799.46
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_HAI_VAN_NORTH_CURVE.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_HAI_VAN_NORTH_CURVE_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Cua Tay Áo Đèo Hải Vân Bắc & Cầu Vòm Đồn Cả (Đoạn đèo Hải Vân khúc khuỷu hướng vịnh Lăng Cô với cầu đường sắt cổ ẩn dưới tán rừng.) lên chi tiết 1:1 khớp biên địa hình T_E00_N01.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_THANG_LONG_RIVERWALK",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Công Viên Ven Sông Thăng Long – Cầu Hòa Xuân",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_THANG_LONG_RIVERWALK",
+      "parent_tile_id": "T_E01_S01",
+      "bounds": {
+        "x_min": 7788.68,
+        "x_max": 8788.68,
+        "z_min": 6233.8,
+        "z_max": 7233.8
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_THANG_LONG_RIVERWALK.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_THANG_LONG_RIVERWALK_qa.json"
+      ],
+      "brief": "Nâng cấp tiểu khu 1×1km Công Viên Ven Sông Thăng Long – Cầu Hòa Xuân (Dải công viên cây xanh, biệt thự đảo Cồn Dầu và bờ kè sông Hàn khu vực Hòa Cường Nam.) lên chi tiết 1:1 khớp biên địa hình T_E01_S01.",
       "approved_stop": false,
       "orchestrator_note": "",
       "version": 0
