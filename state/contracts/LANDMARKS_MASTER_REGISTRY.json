@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "total_landmarks": 16,
+  "total_landmarks": 22,
   "landmarks": [
     {
       "id": "cau_rong",
@@ -384,6 +384,150 @@
       "glb_rel": "landmarks/cang_tien_sa_hai_dang_son_tra.glb",
       "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
       "spec_rel": "01_DATA_REFS/research_1to1/cang_tien_sa_hai_dang_son_tra_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_nguyen_van_troi",
+      "name": "Cầu Nguyễn Văn Trỗi (Sông Hàn)",
+      "category": "bridges",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0518,
+      "lon": 108.2286,
+      "x": 8406.33,
+      "ground_y": 0.05,
+      "z": 5921.4,
+      "height_m": 18.0,
+      "span_m": [
+        513.8,
+        10.5
+      ],
+      "cutout_radius_m": 260.0,
+      "priority": 2,
+      "depends_on_research": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+      "arch_spec_summary": "Cầu vòm giàn thép Poni màu vàng rực lịch sử gồm 14 nhịp dài 513.8m, cầu đi bộ ngắm sông Hàn.",
+      "glb_rel": "landmarks/cau_nguyen_van_troi.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_nguyen_van_troi_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cap_treo_bana",
+      "name": "Ga & Tuyến Cáp Treo Bà Nà – Suối Mơ",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_W02_S01",
+      "lat": 15.9958,
+      "lon": 107.991,
+      "x": -17005.17,
+      "ground_y": 1404.77,
+      "z": 12152.75,
+      "height_m": 42.0,
+      "span_m": [
+        280.0,
+        95.0
+      ],
+      "cutout_radius_m": 140.0,
+      "priority": 2,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Tổ hợp nhà ga L'Indochine / Morin, trụ tháp cáp treo vượt thác Tóc Tiên và các cabin treo trên đỉnh Bà Nà.",
+      "glb_rel": "landmarks/cap_treo_bana.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/cap_treo_bana_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "lau_dai_mat_trang_bana",
+      "name": "Lâu Đài Mặt Trăng & Quảng Trường Nhật Thực",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_W02_S01",
+      "lat": 15.9988,
+      "lon": 107.9855,
+      "x": -17593.4,
+      "ground_y": 1474.25,
+      "z": 11818.97,
+      "height_m": 52.0,
+      "span_m": [
+        190.0,
+        145.0
+      ],
+      "cutout_radius_m": 130.0,
+      "priority": 2,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Quảng trường Nhật Thực mái nón kính xanh lam cùng tòa Lâu đài Mặt Trăng phong cách Phục Hưng mái vòm nhọn.",
+      "glb_rel": "landmarks/lau_dai_mat_trang_bana.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/lau_dai_mat_trang_bana_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "thanh_dien_hai_cho_han",
+      "name": "Thành Điện Hải Cổ & Chợ Hàn Trung Tâm",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0778,
+      "lon": 108.2216,
+      "x": 7657.67,
+      "ground_y": 8.5,
+      "z": 3027.68,
+      "height_m": 18.0,
+      "span_m": [
+        210.0,
+        180.0
+      ],
+      "cutout_radius_m": 130.0,
+      "priority": 2,
+      "depends_on_research": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+      "arch_spec_summary": "Quần thể di tích quốc gia đặc biệt Thành Điện Hải tường gạch đá ong vuông có hào nước và Chợ Hàn 2 tầng mái ngói.",
+      "glb_rel": "landmarks/thanh_dien_hai_cho_han.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/thanh_dien_hai_cho_han_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "m_landmark_times_square",
+      "name": "Tổ Hợp M Landmark & Times Square Đà Nẵng",
+      "category": "cbd_skyscrapers",
+      "tile_id": "T_E01_N00",
+      "lat": 16.068,
+      "lon": 108.2238,
+      "x": 7892.97,
+      "ground_y": 11.8,
+      "z": 4118.44,
+      "height_m": 189.0,
+      "span_m": [
+        110.0,
+        75.0
+      ],
+      "cutout_radius_m": 70.0,
+      "priority": 2,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Tháp đôi M Landmark 45 tầng mặt kính vát xiên bên bờ Tây sông Hàn (58 Bạch Đằng).",
+      "glb_rel": "landmarks/m_landmark_times_square.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+      "spec_rel": "01_DATA_REFS/research_1to1/m_landmark_times_square_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cang_lien_chieu",
+      "name": "Cảng Nước Sâu Liên Chiểu (Chân Đèo Hải Vân)",
+      "category": "heritage_infra",
+      "tile_id": "T_E00_N00",
+      "lat": 16.143,
+      "lon": 108.133,
+      "x": -1818.16,
+      "ground_y": 94.47,
+      "z": -4230.55,
+      "height_m": 35.0,
+      "span_m": [
+        680.0,
+        260.0
+      ],
+      "cutout_radius_m": 320.0,
+      "priority": 2,
+      "depends_on_research": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+      "arch_spec_summary": "Khu bến cảng nước sâu mũi Nam Hải Vân, đê chắn sóng dài hơn 1.1km, cần trục cẩu container và bãi hậu cần.",
+      "glb_rel": "landmarks/cang_lien_chieu.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/cang_lien_chieu_spec_1to1.json",
       "status": "pending_1to1"
     }
   ]

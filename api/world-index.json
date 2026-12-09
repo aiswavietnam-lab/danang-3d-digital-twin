@@ -2,7 +2,7 @@
   "project": "DANANG_3D_DIGITAL_TWIN",
   "title": "TP. Đà Nẵng 3D · Bản Sao Số Địa Hình & Đô Thị 2.400 km²",
   "viewer_engine_version": "1.0.0-danang-blendmax",
-  "generated_at_utc": "2026-12-09T04:37:27.635241+00:00",
+  "generated_at_utc": "2026-12-09T05:01:49.485908+00:00",
   "origin": {
     "origin_name": "Tâm Vịnh Đà Nẵng Master Anchor (16.1050°N, 108.1500°E)",
     "origin_wgs84": {
@@ -1346,6 +1346,150 @@
       "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
       "spec_rel": "01_DATA_REFS/research_1to1/cang_tien_sa_hai_dang_son_tra_spec_1to1.json",
       "status": "pending_1to1"
+    },
+    {
+      "id": "cau_nguyen_van_troi",
+      "name": "Cầu Nguyễn Văn Trỗi (Sông Hàn)",
+      "category": "bridges",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0518,
+      "lon": 108.2286,
+      "x": 8406.33,
+      "ground_y": 0.05,
+      "z": 5921.4,
+      "height_m": 18.0,
+      "span_m": [
+        513.8,
+        10.5
+      ],
+      "cutout_radius_m": 260.0,
+      "priority": 2,
+      "depends_on_research": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+      "arch_spec_summary": "Cầu vòm giàn thép Poni màu vàng rực lịch sử gồm 14 nhịp dài 513.8m, cầu đi bộ ngắm sông Hàn.",
+      "glb_rel": "landmarks/cau_nguyen_van_troi.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_nguyen_van_troi_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cap_treo_bana",
+      "name": "Ga & Tuyến Cáp Treo Bà Nà – Suối Mơ",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_W02_S01",
+      "lat": 15.9958,
+      "lon": 107.991,
+      "x": -17005.17,
+      "ground_y": 1404.77,
+      "z": 12152.75,
+      "height_m": 42.0,
+      "span_m": [
+        280.0,
+        95.0
+      ],
+      "cutout_radius_m": 140.0,
+      "priority": 2,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Tổ hợp nhà ga L'Indochine / Morin, trụ tháp cáp treo vượt thác Tóc Tiên và các cabin treo trên đỉnh Bà Nà.",
+      "glb_rel": "landmarks/cap_treo_bana.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/cap_treo_bana_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "lau_dai_mat_trang_bana",
+      "name": "Lâu Đài Mặt Trăng & Quảng Trường Nhật Thực",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_W02_S01",
+      "lat": 15.9988,
+      "lon": 107.9855,
+      "x": -17593.4,
+      "ground_y": 1474.25,
+      "z": 11818.97,
+      "height_m": 52.0,
+      "span_m": [
+        190.0,
+        145.0
+      ],
+      "cutout_radius_m": 130.0,
+      "priority": 2,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Quảng trường Nhật Thực mái nón kính xanh lam cùng tòa Lâu đài Mặt Trăng phong cách Phục Hưng mái vòm nhọn.",
+      "glb_rel": "landmarks/lau_dai_mat_trang_bana.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/lau_dai_mat_trang_bana_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "thanh_dien_hai_cho_han",
+      "name": "Thành Điện Hải Cổ & Chợ Hàn Trung Tâm",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0778,
+      "lon": 108.2216,
+      "x": 7657.67,
+      "ground_y": 8.5,
+      "z": 3027.68,
+      "height_m": 18.0,
+      "span_m": [
+        210.0,
+        180.0
+      ],
+      "cutout_radius_m": 130.0,
+      "priority": 2,
+      "depends_on_research": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+      "arch_spec_summary": "Quần thể di tích quốc gia đặc biệt Thành Điện Hải tường gạch đá ong vuông có hào nước và Chợ Hàn 2 tầng mái ngói.",
+      "glb_rel": "landmarks/thanh_dien_hai_cho_han.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/thanh_dien_hai_cho_han_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "m_landmark_times_square",
+      "name": "Tổ Hợp M Landmark & Times Square Đà Nẵng",
+      "category": "cbd_skyscrapers",
+      "tile_id": "T_E01_N00",
+      "lat": 16.068,
+      "lon": 108.2238,
+      "x": 7892.97,
+      "ground_y": 11.8,
+      "z": 4118.44,
+      "height_m": 189.0,
+      "span_m": [
+        110.0,
+        75.0
+      ],
+      "cutout_radius_m": 70.0,
+      "priority": 2,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Tháp đôi M Landmark 45 tầng mặt kính vát xiên bên bờ Tây sông Hàn (58 Bạch Đằng).",
+      "glb_rel": "landmarks/m_landmark_times_square.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+      "spec_rel": "01_DATA_REFS/research_1to1/m_landmark_times_square_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cang_lien_chieu",
+      "name": "Cảng Nước Sâu Liên Chiểu (Chân Đèo Hải Vân)",
+      "category": "heritage_infra",
+      "tile_id": "T_E00_N00",
+      "lat": 16.143,
+      "lon": 108.133,
+      "x": -1818.16,
+      "ground_y": 94.47,
+      "z": -4230.55,
+      "height_m": 35.0,
+      "span_m": [
+        680.0,
+        260.0
+      ],
+      "cutout_radius_m": 320.0,
+      "priority": 2,
+      "depends_on_research": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+      "arch_spec_summary": "Khu bến cảng nước sâu mũi Nam Hải Vân, đê chắn sóng dài hơn 1.1km, cần trục cẩu container và bãi hậu cần.",
+      "glb_rel": "landmarks/cang_lien_chieu.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/cang_lien_chieu_spec_1to1.json",
+      "status": "pending_1to1"
     }
   ],
   "microblocks": [
@@ -1500,6 +1644,82 @@
       "description": "Khu đô thị vịnh biển Xuân Hà – Thuận Phước và cửa sông Hàn ra vịnh.",
       "glb_url": "./assets/microblocks/MB_DN_NGUYEN_TAT_THANH.glb",
       "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_TRAN_HUNG_DAO",
+      "title": "Bờ Đông Sông Hàn – Trần Hưng Đạo – Cầu Tình Yêu",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.0628,
+      "lon": 108.232,
+      "center_x": 8769.96,
+      "center_z": 4697.18,
+      "ground_y": 8.86,
+      "bounds": {
+        "x_min": 8269.96,
+        "x_max": 9269.96,
+        "z_min": 4197.18,
+        "z_max": 5197.18
+      },
+      "description": "Tuyến đi bộ bờ Đông sông Hàn, Cầu Tình Yêu, tượng Cá Chép Hóa Rồng và dãy khách sạn mặt sông.",
+      "glb_url": "./assets/microblocks/MB_DN_TRAN_HUNG_DAO.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_NON_NUOC_RESORT",
+      "title": "Dải Resort Biển Trường Sa – Bãi Tắm Non Nước",
+      "parent_tile_id": "T_E01_S01",
+      "lat": 16.012,
+      "lon": 108.268,
+      "center_x": 12620.19,
+      "center_z": 10350.29,
+      "ground_y": -0.3,
+      "bounds": {
+        "x_min": 12120.19,
+        "x_max": 13120.19,
+        "z_min": 9850.29,
+        "z_max": 10850.29
+      },
+      "description": "Chuỗi khu nghỉ dưỡng 5 sao ven biển Non Nước, biệt thự mái ngói hướng biển và hàng dừa.",
+      "glb_url": "./assets/microblocks/MB_DN_NON_NUOC_RESORT.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_HOA_XUAN_RIVER",
+      "title": "Khu Đô Thị Sinh Thái Đảo Hòa Xuân – Sông Cẩm Lệ",
+      "parent_tile_id": "T_E01_S01",
+      "lat": 16.0185,
+      "lon": 108.2295,
+      "center_x": 8502.58,
+      "center_z": 9627.04,
+      "ground_y": 1.43,
+      "bounds": {
+        "x_min": 8002.58,
+        "x_max": 9002.58,
+        "z_min": 9127.04,
+        "z_max": 10127.04
+      },
+      "description": "Khu đô thị quy hoạch bàn cờ trên bán đảo Hòa Xuân, Sân vận động Hòa Xuân và cầu Hòa Xuân.",
+      "glb_url": "./assets/microblocks/MB_DN_HOA_XUAN_RIVER.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_LIEN_CHIEU_BAY",
+      "title": "Vịnh Liên Chiểu – Cảng Liên Chiểu – Nam Hải Vân",
+      "parent_tile_id": "T_E00_N00",
+      "lat": 16.143,
+      "lon": 108.133,
+      "center_x": -1818.16,
+      "center_z": -4230.55,
+      "ground_y": 94.47,
+      "bounds": {
+        "x_min": -2318.16,
+        "x_max": -1318.16,
+        "z_min": -4730.55,
+        "z_max": -3730.55
+      },
+      "description": "Mũi đất chân Đèo Hải Vân phía Nam, đê chắn sóng cảng Liên Chiểu và mặt vịnh nước sâu.",
+      "glb_url": "./assets/microblocks/MB_DN_LIEN_CHIEU_BAY.glb",
+      "status": "pending"
     }
   ],
   "camera_presets": [
@@ -1607,10 +1827,10 @@
     "total_highrise": 165,
     "total_lowrise": 273090,
     "total_trees": 95188,
-    "landmarks_total": 16,
+    "landmarks_total": 22,
     "landmarks_ready": 0,
-    "microblocks_total": 8,
+    "microblocks_total": 12,
     "microblocks_ready": 0,
-    "total_tasks": 28
+    "total_tasks": 40
   }
 }
