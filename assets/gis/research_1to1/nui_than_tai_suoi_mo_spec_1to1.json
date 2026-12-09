@@ -1,0 +1,476 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_11_BANA_HOAVANG_ECOLOGY",
+  "worker_id": "lt05_b4c8",
+  "lane": "DATA_RESEARCH_1TO1",
+  "downstream_consumers": [
+    "HERO_1TO1_NUI_THAN_TAI_SUOI_MO"
+  ],
+  "landmark_id": "nui_than_tai_suoi_mo",
+  "official_name": "Khu Du Lịch Công Viên Suối Khoáng Nóng Núi Thần Tài (Hot Spring Park – DHC Suối Đôi)",
+  "administrative_location": "Thôn Phú Túc, xã Hòa Phú, huyện Hòa Vang, TP. Đà Nẵng (Khu bảo tồn thiên nhiên Bà Nà – Núi Chúa, dọc Quốc lộ 14G)",
+  "tile_id": "T_W01_S02",
+  "wgs84": {
+    "lat": 15.9668,
+    "lon": 108.0205,
+    "altitude_asl_m": 49.41,
+    "sub_anchors_wgs84": {
+      "wave_pool_waterpark_center": {
+        "lat": 15.9668,
+        "lon": 108.0205,
+        "elevation_m": 49.41
+      },
+      "onsen_pagoda_tower_beppu": {
+        "lat": 15.96745,
+        "lon": 108.02118,
+        "elevation_m": 58.2
+      },
+      "huyet_long_ho_hot_spring_source": {
+        "lat": 15.96792,
+        "lon": 108.02175,
+        "elevation_m": 64.5
+      },
+      "ebisu_onsen_resort_4star": {
+        "lat": 15.9682,
+        "lon": 108.02235,
+        "elevation_m": 72.0
+      },
+      "den_than_tai_spiritual_plaza": {
+        "lat": 15.970913,
+        "lon": 108.018172,
+        "elevation_m": 112.0,
+        "plus_code": "X2C9+977"
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "tile_id": "T_W01_S02",
+    "x": -13850.12,
+    "y": 49.41,
+    "ground_y": 49.41,
+    "z": 15379.01,
+    "cutout_radius_m": 210.0,
+    "bearing_deg": 42.0,
+    "gltf_rotation_y_rad": 0.83776,
+    "orientation_note": "Trục thung lũng Suối Đôi – Đồi Thanh Long / Bạch Hổ chạy hướng Tây Nam – Đông Bắc (bearing 42.0° tính từ Bắc theo chiều kim đồng hồ); mặt tiền Công viên nước & Hồ tạo sóng mở hướng Đông Nam (132.0°) nhìn xuống suối Luông Đông."
+  },
+  "dimensions_real_m": {
+    "hero_model_span_x_m": 360.0,
+    "hero_model_span_z_m": 280.0,
+    "max_structural_height_m": 35.0,
+    "cutout_radius_m": 210.0,
+    "masterplan_total_area_ha": 160.0,
+    "phase1_core_developed_area_ha": 60.0,
+    "japanese_onsen_zone_area_ha": 16.55,
+    "den_than_tai_spiritual_zone_ha": 7.0,
+    "dong_song_tinh_yeu_ecozone_ha": 2.0,
+    "wave_pool_area_m2": 1532.0,
+    "wave_pool_length_m": 62.0,
+    "wave_pool_width_m": 42.0,
+    "bird_nest_waterplay_lagoon_m2": 1492.0,
+    "rainbow_slide_6lane_length_m": 92.0,
+    "rainbow_slide_drop_height_m": 15.0,
+    "thach_long_mountain_slide_length_m": 235.0,
+    "onsen_octagonal_tower_diameter_m": 24.0,
+    "onsen_octagonal_tower_height_m": 22.5,
+    "ebisu_hotel_wing_length_m": 96.0,
+    "ebisu_hotel_wing_width_m": 22.0,
+    "ebisu_hotel_height_m": 18.5,
+    "than_tai_main_statue_height_m": 5.2,
+    "natural_cooling_stream_pool_m2": 200.0
+  },
+  "elevation_profile_m": {
+    "local_origin_ground_y_m": 49.41,
+    "min_foundation_local_y_m": -0.8,
+    "suoi_doi_cold_stream_bed_asl_m": 46.2,
+    "wave_pool_deck_asl_m": 49.41,
+    "onsen_tower_terrace_asl_m": 58.2,
+    "huyet_long_ho_emergence_asl_m": 64.5,
+    "ebisu_resort_upper_terrace_asl_m": 72.0,
+    "hero_summit_roof_asl_m": 84.41,
+    "den_than_tai_hilltop_asl_m": 112.0
+  },
+  "stories_or_spans": {
+    "onsen_tower_stories": 3,
+    "onsen_tower_form": "Tháp bát giác 3 tầng phong cách Nhật Bản (tiêu chuẩn Beppu Onsen), mái ngói Kawara giật 3 tầng đao cong, chia 2 phân khu tắm khoáng lộ thiên Nam/Nữ độc lập",
+    "ebisu_onsen_resort_stories": 3,
+    "ebisu_onsen_resort_rooms": 93,
+    "ebisu_onsen_resort_form": "Khách sạn 4 sao 3 lầu bám sườn đồi kiến trúc Phố cổ Hội An, dẫn khoáng nóng trực tiếp vào bồn đá nguyên khối trong 93 phòng",
+    "rainbow_water_slide_lanes": 6,
+    "functional_masterplan_zones": 5,
+    "small_than_tai_statues_count": 800,
+    "geothermal_water_temp_emergence_c": 65.0,
+    "geothermal_lower_pool_temp_c": 32.0
+  },
+  "site_masterplan_zones": [
+    {
+      "zone_code": "PK1_WELCOME_GATE_BUGGY",
+      "name": "Phân khu 1 – Cổng đón, Cầu Suối Đôi & Trạm xe điện Buggy",
+      "local_offset_gltf_m": [
+        -135.0,
+        -2.5,
+        95.0
+      ],
+      "footprint_m": [
+        68.0,
+        44.0
+      ],
+      "bearing_deg": 42.0
+    },
+    {
+      "zone_code": "PK2_ONSEN_HUYET_LONG_HO",
+      "name": "Phân khu 2 – Tháp Onsen Nhật Bản 3 tầng, Huyệt Long Hồ, Khu tắm bùn/trà/rượu & Động Long Tiên",
+      "local_offset_gltf_m": [
+        48.0,
+        8.79,
+        -52.0
+      ],
+      "footprint_m": [
+        130.0,
+        95.0
+      ],
+      "bearing_deg": 42.0
+    },
+    {
+      "zone_code": "PK3_MOUNTAIN_WATER_PARK",
+      "name": "Phân khu 3 – Công viên nước triền núi: Hồ tạo sóng 1.532 m², Khu Tổ Chim 1.492 m², Đường trượt Cầu Vồng 6 làn (92 m) & Thạch Long (235 m)",
+      "local_offset_gltf_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "footprint_m": [
+        165.0,
+        125.0
+      ],
+      "bearing_deg": 132.0
+    },
+    {
+      "zone_code": "PK4_JURA_PARK_DEN_THAN_TAI",
+      "name": "Phân khu 4 – Đền Thần Tài (tượng 5,2 m + 800 tượng nhỏ), Công viên Khủng Long Jura Park & Dòng Sông Tình Yêu",
+      "local_offset_gltf_m": [
+        -115.0,
+        18.5,
+        -88.0
+      ],
+      "footprint_m": [
+        120.0,
+        90.0
+      ],
+      "extended_hilltop_gltf": [
+        -14099.1,
+        112.0,
+        14921.47
+      ],
+      "bearing_deg": 155.0
+    },
+    {
+      "zone_code": "PK5_EBISU_RESORT_RONG_DO",
+      "name": "Phân khu 5 – Khách sạn 4 sao Ebisu Onsen Resort (3 tầng, 93 phòng) & Nhà hàng Rồng Đỏ",
+      "local_offset_gltf_m": [
+        118.0,
+        22.59,
+        -96.0
+      ],
+      "footprint_m": [
+        110.0,
+        56.0
+      ],
+      "bearing_deg": 38.0
+    }
+  ],
+  "materials_palette": [
+    {
+      "material_id": "mat_kawara_dark_roof",
+      "label": "Ngói âm dương Kawara Nhật Bản (Tháp Onsen bát giác 3 tầng)",
+      "base_color_hex": "#2D3136",
+      "metallic": 0.08,
+      "roughness": 0.58
+    },
+    {
+      "material_id": "mat_hinoki_cedar_timber",
+      "label": "Gỗ thông Hinoki & hệ cột kèo gỗ sơn bảo vệ (Tháp Onsen & Bungalow)",
+      "base_color_hex": "#8B5A2B",
+      "metallic": 0.0,
+      "roughness": 0.65
+    },
+    {
+      "material_id": "mat_hoian_ochre_wall",
+      "label": "Tường vữa vàng Hội An (Khách sạn Ebisu Onsen Resort & Nhà hàng Rồng Đỏ)",
+      "base_color_hex": "#E3B448",
+      "metallic": 0.0,
+      "roughness": 0.82
+    },
+    {
+      "material_id": "mat_terracotta_yinyang_tile",
+      "label": "Ngói đất nung đỏ nâu truyền thống (Mái Ebisu Resort, Nhà hàng Rồng Đỏ & Đền Thần Tài)",
+      "base_color_hex": "#9E3B24",
+      "metallic": 0.02,
+      "roughness": 0.72
+    },
+    {
+      "material_id": "mat_basalt_hotspring_boulder",
+      "label": "Đá cuội bazan & bồn đá nguyên khối Huyệt Long Hồ / suối khoáng bùn",
+      "base_color_hex": "#4A4D50",
+      "metallic": 0.04,
+      "roughness": 0.76
+    },
+    {
+      "material_id": "mat_geothermal_turquoise_water",
+      "label": "Mặt nước Hồ tạo sóng 1.532 m² & Dòng sông Lười Động Long Tiên",
+      "base_color_hex": "#27A8B8",
+      "metallic": 0.12,
+      "roughness": 0.14
+    },
+    {
+      "material_id": "mat_rainbow_fiberglass_slides",
+      "label": "Máng trượt composite 6 làn Cầu Vồng (Đỏ #E53935, Cam #FB8C00, Vàng #FDD835, Lục #43A047, Lam #1E88E5, Tím #8E24AA)",
+      "base_color_hex": "#FB8C00",
+      "secondary_colors_hex": [
+        "#E53935",
+        "#FDD835",
+        "#43A047",
+        "#1E88E5",
+        "#8E24AA"
+      ],
+      "metallic": 0.15,
+      "roughness": 0.24
+    },
+    {
+      "material_id": "mat_gilded_bronze_thantai",
+      "label": "Đồng mạ vàng tượng Thần Tài cao 5,2 m",
+      "base_color_hex": "#D4AF37",
+      "metallic": 0.88,
+      "roughness": 0.26
+    },
+    {
+      "material_id": "mat_bana_tropical_canopy",
+      "label": "Thảm rừng nguyên sinh Bà Nà – Núi Chúa & bãi cát trắng ven hồ tạo sóng",
+      "base_color_hex": "#3B5E34",
+      "secondary_colors_hex": [
+        "#E6D7B9"
+      ],
+      "metallic": 0.0,
+      "roughness": 0.88
+    }
+  ],
+  "night_lighting_spec": {
+    "has_emissive_map": true,
+    "primary_kelvin": 2700,
+    "secondary_kelvin": 4200,
+    "emissive_zones": [
+      {
+        "part": "Tháp Onsen bát giác 3 tầng & lồng đèn gỗ Nhật Bản",
+        "color_hex": "#FFB35C",
+        "kelvin": 2700,
+        "intensity_nit_equiv": 3.2,
+        "pattern": "Hắt sáng ấm dưới diềm mái đao 3 tầng và chuỗi đèn lồng dọc lối đá lên Huyệt Long Hồ"
+      },
+      {
+        "part": "Khách sạn Ebisu Onsen Resort & Nhà hàng Rồng Đỏ",
+        "color_hex": "#FFD28A",
+        "kelvin": 2800,
+        "intensity_nit_equiv": 2.8,
+        "pattern": "Ô cửa sổ 3 tầng sáng ấm xen kẽ đèn lồng Hội An dọc ban công sườn đồi"
+      },
+      {
+        "part": "Hồ tạo sóng 1.532 m² & Dòng sông Lười Động Long Tiên",
+        "color_hex": "#3CE0F0",
+        "kelvin": 5000,
+        "intensity_nit_equiv": 2.2,
+        "pattern": "Đèn LED âm nước xanh ngọc lam dọc thành bể tạo sóng và vòm hang Động Long Tiên"
+      },
+      {
+        "part": "Quảng trường Đền Thần Tài (Tượng 5,2 m)",
+        "color_hex": "#FFE082",
+        "kelvin": 3000,
+        "intensity_nit_equiv": 3.6,
+        "pattern": "Đèn pha chiếu rọi tôn tượng Thần Tài mạ vàng nổi bật trên nền rừng đêm Hòa Phú"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "VALLEY_TERRAIN_TERRACES_SUOI_DOI",
+      "description": "Địa hình thung lũng giật cấp 360×280 m ôm hai bên bờ Suối Đôi, đá cuội tự nhiên, bãi cát hồ tạo sóng, bậc thang đá dẫn lên Huyệt Long Hồ (chân móng min_y = -0.80 m)",
+      "local_bbox_m": {
+        "x": [
+          -180.0,
+          180.0
+        ],
+        "y": [
+          -0.8,
+          26.0
+        ],
+        "z": [
+          -140.0,
+          140.0
+        ]
+      },
+      "recommended_tris": [
+        8500,
+        14000
+      ],
+      "material_id": "mat_bana_tropical_canopy"
+    },
+    {
+      "mesh_name": "ONSEN_OCTAGONAL_PAGODA_TOWER_3F",
+      "description": "Tháp tắm Onsen bát giác 3 tầng đường kính 24 m cao 22,5 m, mái ngói Kawara đao cong 3 cấp, cột gỗ Hinoki và cụm bể đá khoáng nóng lộ thiên Nam/Nữ",
+      "local_bbox_m": {
+        "x": [
+          34.0,
+          62.0
+        ],
+        "y": [
+          8.2,
+          31.3
+        ],
+        "z": [
+          -66.0,
+          -38.0
+        ]
+      },
+      "recommended_tris": [
+        7000,
+        13000
+      ],
+      "material_id": "mat_kawara_dark_roof"
+    },
+    {
+      "mesh_name": "MOUNTAIN_WAVE_POOL_AND_LAZY_RIVER",
+      "description": "Hồ tạo sóng triền núi 62×42 m (1.532 m²), Khu Tổ Chim (1.492 m²), Động Long Tiên & Dòng sông Lười uốn quanh ghềnh đá",
+      "local_bbox_m": {
+        "x": [
+          -65.0,
+          65.0
+        ],
+        "y": [
+          -0.4,
+          4.5
+        ],
+        "z": [
+          -45.0,
+          65.0
+        ]
+      },
+      "recommended_tris": [
+        5500,
+        9500
+      ],
+      "material_id": "mat_geothermal_turquoise_water"
+    },
+    {
+      "mesh_name": "RAINBOW_6LANE_AND_THACH_LONG_SLIDES",
+      "description": "Đường trượt Cầu Vồng 6 làn dài 92 m chênh cao 15 m, đường trượt Thạch Long uốn theo sườn núi dài 235 m, phễu trượt Lốc Xoáy & Hố Đen Vũ Trụ kèm hệ trụ đỡ thép",
+      "local_bbox_m": {
+        "x": [
+          -95.0,
+          45.0
+        ],
+        "y": [
+          0.0,
+          19.5
+        ],
+        "z": [
+          10.0,
+          120.0
+        ]
+      },
+      "recommended_tris": [
+        9000,
+        18000
+      ],
+      "material_id": "mat_rainbow_fiberglass_slides"
+    },
+    {
+      "mesh_name": "EBISU_ONSEN_RESORT_AND_RONG_DO_RESTAURANT",
+      "description": "Khối khách sạn 4 sao Ebisu Onsen Resort 3 tầng (96×22 m, cao 18,5 m) kiến trúc Hội An tường vàng mái ngói đỏ và Nhà hàng Rồng Đỏ mái cổ truyền",
+      "local_bbox_m": {
+        "x": [
+          70.0,
+          172.0
+        ],
+        "y": [
+          16.0,
+          35.0
+        ],
+        "z": [
+          -128.0,
+          -60.0
+        ]
+      },
+      "recommended_tris": [
+        6500,
+        12000
+      ],
+      "material_id": "mat_hoian_ochre_wall"
+    },
+    {
+      "mesh_name": "HUYET_LONG_HO_MUD_BATH_AND_THAN_TAI_SHRINE",
+      "description": "Phiến đá long huyệt Huyệt Long Hồ bốc hơi khoáng nóng 65°C, cụm bồn đá/trứng tắm bùn – trà – cà phê và cụm tượng Thần Tài mạ vàng cao 5,2 m",
+      "local_bbox_m": {
+        "x": [
+          -150.0,
+          90.0
+        ],
+        "y": [
+          6.0,
+          28.5
+        ],
+        "z": [
+          -125.0,
+          -35.0
+        ]
+      },
+      "recommended_tris": [
+        5500,
+        10500
+      ],
+      "material_id": "mat_basalt_hotspring_boulder"
+    }
+  ],
+  "pbr_modeling_constraints": {
+    "target_triangle_budget": [
+      20000,
+      95000
+    ],
+    "recommended_optimal_tris": 56000,
+    "max_draw_calls": 24,
+    "max_glb_mb": 15.0,
+    "min_uv_coverage_pct": 80.0,
+    "local_origin_rule": "Local Origin (0,0,0) đặt tại tâm Hồ Tạo Sóng Công Viên Nước (-13850.12, 49.41, 15379.01), Y-up glTF 2.0, min_y thuộc [-1.0, 0.0] m, 0 NaN/Inf."
+  },
+  "reference_sources": [
+    {
+      "title": "Trang chủ Công viên Suối khoáng nóng Núi Thần Tài – Giới thiệu quy hoạch 160 ha (DHC Suối Đôi)",
+      "url": "https://nuithantai.vn/gioi-thieu-nui-than-tai/",
+      "verified_facts": "Chủ đầu tư Công ty CP DHC Suối Đôi, thôn Phú Túc, xã Hòa Phú, huyện Hòa Vang; tổng diện tích hơn 160 ha giữa Khu bảo tồn Bà Nà – Núi Chúa, hai đồi Thanh Long – Bạch Hổ."
+    },
+    {
+      "title": "Thông số kỹ thuật hạng mục Công Viên Nước Núi Thần Tài – DHC Suối Đôi",
+      "url": "https://nuithantai.vn/cong-vien-nuoc/",
+      "verified_facts": "Hồ tạo sóng triền núi 1.532 m² (62×42 m), Khu Tổ Chim 1.492 m², đường trượt Thạch Long dài 235 m, đường trượt Cầu Vồng 6 làn dài 92 m chênh cao 15 m."
+    },
+    {
+      "title": "Khu tâm linh Đền Thần Tài & Dòng Sông Tình Yêu – Núi Thần Tài",
+      "url": "https://nuithantai.vn/kham-pha/",
+      "verified_facts": "Tượng Thần Tài cao 5,2 m cùng 800 tượng Thần Tài nhỏ trong khuôn viên 7 ha (Plus Code X2C9+977); Dòng Sông Tình Yêu rộng 2 ha."
+    },
+    {
+      "title": "HVC Group – Bàn giao khu Onsen & thiết bị suối khoáng nóng Núi Thần Tài (16,55 ha)",
+      "url": "https://hvcgroup.net/du-an-cong-vien-suoi-khoang-nong-nui-than-tai-tp-da-nang/",
+      "verified_facts": "Phân khu suối khoáng nóng 16,55 ha kiến trúc Nhật Bản, nhiệt độ mỏ nước khoáng nóng trung bình 65°C."
+    },
+    {
+      "title": "Báo Đà Nẵng – Tháp tắm Onsen bát giác 3 tầng tiêu chuẩn Nhật Bản tại Núi Thần Tài",
+      "url": "https://baodanang.vn/thuong-thuc-van-hoa-tam-onsen-nhat-ban-ngay-tai-khu-du-lich-nui-than-tai-3289149.html",
+      "verified_facts": "Tháp Onsen mô hình bát giác 3 tầng chuẩn Beppu Nhật Bản, tách biệt khu Nam/Nữ với bồn đá tự nhiên dẫn khoáng trực tiếp."
+    },
+    {
+      "title": "Thông số Khách sạn 4 sao Ebisu Onsen Resort (93 phòng, 3 tầng)",
+      "url": "https://daivietourist.vn/khach-san-nui-than-tai-ebisu/",
+      "verified_facts": "Khách sạn Ebisu Onsen Resort gồm 93 phòng, cao 3 lầu trên sườn đồi theo kiến trúc Phố cổ Hội An, bồn tắm đá nguyên khối."
+    }
+  ]
+}

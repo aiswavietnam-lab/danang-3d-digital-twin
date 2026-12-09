@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_07_HAI_CHAU_CORE_STREETS",
+  "worker_id": "lt01_7a3c",
+  "landmark_id": "cau_tuyen_son",
+  "official_name": "Cầu Tiên Sơn (Tên lịch sử 2004–2010: Cầu Tuyên Sơn – Quốc lộ 14B vượt Sông Hàn)",
+  "category": "bridges",
+  "tile_id": "T_E01_S01",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+  "downstream_hero_task_id": "HERO_1TO1_CAU_TUYEN_SON",
+  "wgs84": {
+    "lat": 16.0342,
+    "lon": 108.2345,
+    "wikipedia_ref_lat": 16.035466,
+    "wikipedia_ref_lon": 108.236068,
+    "datum": "WGS84",
+    "anchor_description": "Tâm nhịp chính Cầu Tiên Sơn trên sông Hàn nối phường Hòa Cường Nam (Hải Châu) và phường Mỹ An (Ngũ Hành Sơn)"
+  },
+  "world_anchor_gltf": {
+    "x": 9037.34,
+    "y": 0.05,
+    "z": 7880.02,
+    "tile_id": "T_E01_S01",
+    "cutout_radius_m": 280.0,
+    "local_origin_rule": "Local Origin (0,0,0) tại mặt nước sông Hàn y=+0.05m dưới tâm cầu; chân trụ ngập âm min_y trong [-1.0, 0.0] m"
+  },
+  "dimensions_real_m": {
+    "length_total_as_built_m": 529.1,
+    "length_with_abutments_m": 529.8,
+    "registry_span_m": [
+      528.0,
+      24.5
+    ],
+    "width_total_m": 25.0,
+    "carriageway_4_lanes_width_m": 18.0,
+    "median_divider_width_m": 1.5,
+    "pedestrian_sidewalk_each_m": 2.25,
+    "railing_and_curb_each_m": 0.5,
+    "height_max_above_water_m": 22.0,
+    "deck_crown_elevation_m": 11.8,
+    "navigable_vertical_clearance_m": 6.0,
+    "box_girder_depth_at_pier_m": 5.2,
+    "box_girder_depth_at_midspan_m": 2.4,
+    "pier_cap_width_m": 16.5
+  },
+  "stories_or_spans": {
+    "structural_type": "Cầu dầm hộp bê tông cốt thép dự ứng lực liên tục thi công đúc hẫng cân bằng kết hợp nhịp dẫn Super-T",
+    "total_spans": 9,
+    "span_arrangement_detail": "3 nhịp chính đúc hẫng cân bằng vượt luồng sông Hàn (65m + 105m + 65m = 235m) + 6 nhịp dẫn dầm Super-T hai bờ (~7 x 42m / 6 x 49m tổng 294.1m)",
+    "traffic_lanes": "4 làn xe cơ giới tải trọng nặng (container hành lang kinh tế Đông – Tây EWEC / QL14B) + 2 lề bộ hành",
+    "construction_timeline": "Khởi công 02/2002, hợp long 23/11/2003, khánh thành 19/02/2004 (CIENCO1 & CIENCO5 thi công, vốn ODA JBIC Nhật Bản 150,3–159 tỷ VNĐ)"
+  },
+  "orientation": {
+    "start_wgs84": {
+      "lat": 16.033,
+      "lon": 108.2321
+    },
+    "end_wgs84": {
+      "lat": 16.0354,
+      "lon": 108.2369
+    },
+    "start_gltf_xz": [
+      8780.66,
+      8013.55
+    ],
+    "end_gltf_xz": [
+      9294.02,
+      7746.48
+    ],
+    "bearing_deg_clockwise_from_north": 62.51,
+    "gltf_rotation_y_rad": -1.09109,
+    "planar_chord_m": 578.68
+  },
+  "abutment_endpoints_1to1": {
+    "west_hai_chau_abutment": {
+      "name": "Mố Tây Cầu Tiên Sơn (hướng nút 2 Tháng 9 – Xô Viết Nghệ Tĩnh)",
+      "wgs84": {
+        "lat": 16.033,
+        "lon": 108.2321
+      },
+      "gltf_xyz": {
+        "x": 8780.66,
+        "y": 5.4,
+        "z": 8013.55
+      },
+      "tile_id": "T_E01_S01"
+    },
+    "east_ngu_hanh_son_abutment": {
+      "name": "Mố Đông Cầu Tiên Sơn (hướng nút Hồ Xuân Hương – Lê Văn Hiến – Ngũ Hành Sơn)",
+      "wgs84": {
+        "lat": 16.0354,
+        "lon": 108.2369
+      },
+      "gltf_xyz": {
+        "x": 9294.02,
+        "y": 5.6,
+        "z": 7746.48
+      },
+      "tile_id": "T_E01_S01"
+    }
+  },
+  "materials_palette": [
+    {
+      "part": "prestressed_box_girder_and_piers",
+      "material_name": "Bê tông cốt thép dự ứng lực cường độ cao xám sáng chịu muối biển",
+      "base_color_hex": "#C8CCD0",
+      "roughness": 0.78,
+      "metallic": 0.02
+    },
+    {
+      "part": "asphalt_deck_heavy_duty",
+      "material_name": "Mặt đường bê tông nhựa polymer chịu tải xe container cảng Tiên Sa",
+      "base_color_hex": "#33363B",
+      "roughness": 0.82,
+      "metallic": 0.02
+    },
+    {
+      "part": "pedestrian_walkway_concrete",
+      "material_name": "Lề bộ hành bê tông xi măng xám nhạt hai bên cánh dầm",
+      "base_color_hex": "#AEB4BA",
+      "roughness": 0.74,
+      "metallic": 0.0
+    },
+    {
+      "part": "steel_guardrail_and_lamp_poles",
+      "material_name": "Lan can thép mạ kẽm sơn xanh xám bạc & dải hộ lan tôn sóng",
+      "base_color_hex": "#7D8B99",
+      "roughness": 0.38,
+      "metallic": 0.8
+    },
+    {
+      "part": "median_jersey_barrier_markings",
+      "material_name": "Dải phân cách cứng bê tông sơn phản quang trắng – đỏ vàng",
+      "base_color_hex": "#E6A822",
+      "roughness": 0.55,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_character": "Chiếu sáng giao thông vận tải huyết mạch (không dùng LED trình diễn đổi màu cầu kỳ như Cầu Rồng)",
+    "high_pressure_sodium_led_poles": {
+      "pole_rows": 2,
+      "pole_height_above_deck_m": 10.2,
+      "pole_spacing_m": 32.0,
+      "color_temp_k": 3000,
+      "emissive_hex": "#FFB84D",
+      "emissive_intensity": 3.8
+    },
+    "navigation_channel_lights": {
+      "midspan_green_hex": "#00E676",
+      "pier_warning_red_hex": "#FF3D00",
+      "emissive_intensity": 4.5
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "BRIDGE_BOX_GIRDER_CANTILEVER_MAIN",
+      "description": "Dầm hộp BTCT dự ứng lực thay đổi chiều cao dạng parabol (5.2m tại đỉnh trụ -> 2.4m giữa nhịp) dài 528–529.1m rộng 24.5–25m",
+      "recommended_tris": [
+        10000,
+        24000
+      ]
+    },
+    {
+      "mesh_name": "BRIDGE_RIVER_PIERS_AND_PILE_CAPS",
+      "description": "8 trụ cầu bê tông thân đặc bo đầu tròn chống va tàu + bệ cọc khoan nhồi neo xuống cao độ min_y = -0.95m",
+      "recommended_tris": [
+        5000,
+        12000
+      ]
+    },
+    {
+      "mesh_name": "BRIDGE_DECK_LANES_AND_BARRIERS",
+      "description": "Mặt đường nhựa 4 làn container, vạch kẻ, dải phân cách giữa và 2 lề đi bộ rộng 2.25m",
+      "recommended_tris": [
+        4000,
+        10000
+      ]
+    },
+    {
+      "mesh_name": "BRIDGE_RAILINGS_AND_LIGHT_POLES",
+      "description": "Lan can thép hai bên cầu, hệ cột đèn cao áp 10.2m và đèn báo hiệu thông thuyền xanh/đỏ",
+      "recommended_tris": [
+        6000,
+        18000
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Wikipedia tiếng Việt – Cầu Tiên Sơn (dài 529,1m, rộng 25m, CIENCO1 & CIENCO5, khánh thành 19/02/2004)",
+      "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Ti%C3%AAn_S%C6%A1n"
+    },
+    {
+      "title": "Báo Tuổi Trẻ – Những nhịp cầu phát triển Đà Nẵng Kỳ 6: Cầu Tiên Sơn (cầu Tuyên Sơn cũ) trên hành lang xuyên Á",
+      "url": "https://tuoitre.vn/nhung-nhip-cau-phat-trien-da-nang-ky-6-gach-noi-tren-hanh-lang-xuyen-a-20190413094950959.htm"
+    },
+    {
+      "title": "MIA.vn – Thông số Cầu Tiên Sơn Đà Nẵng (529,8m × 25,05m, đúc hẫng cân bằng, đổi tên tháng 12/2010)",
+      "url": "https://mia.vn/cam-nang-du-lich/cau-tien-son-da-nang-18916"
+    },
+    {
+      "title": "SunWorld – Thiết kế tĩnh không thông thuyền 6m của Cầu Tiên Sơn",
+      "url": "https://sunworld.vn/vi/cam-nang-du-lich/top-9-cay-cau-o-da-nang-bieu-tuong-cua-su-ket-noi-6075"
+    }
+  ]
+}

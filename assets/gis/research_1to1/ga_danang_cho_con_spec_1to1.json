@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_10_THANH_KHE_LIEN_CHIEU_BAY",
+  "worker_id": "lt04_c81f",
+  "landmark_id": "ga_danang_cho_con",
+  "official_name": "Ga Đường Sắt Đà Nẵng (Hải Phòng) & Khu Thương Mại Chợ Cồn (Hùng Vương – Ông Ích Khiêm)",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_N00",
+  "wgs84": {
+    "lat": 16.0716,
+    "lon": 108.213,
+    "sub_landmarks_wgs84": {
+      "ga_da_nang_terminal": {
+        "lat": 16.0716,
+        "lon": 108.2092
+      },
+      "cho_con_market_center": {
+        "lat": 16.0691,
+        "lon": 108.2144
+      }
+    },
+    "districts": [
+      "Thanh Khê",
+      "Hải Châu"
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 6737.9,
+    "y": 10.66,
+    "z": 3717.76,
+    "ground_y": 10.66,
+    "tile_id": "T_E01_N00",
+    "cutout_radius_m": 150.0,
+    "bearing_primary_axis_deg": 92.0,
+    "rotation_gltf_y_rad": -1.605703,
+    "ong_ich_khiem_axis_bearing_deg": 1.5,
+    "hung_vuong_axis_bearing_deg": 91.5,
+    "sub_anchors_gltf": {
+      "ga_da_nang_terminal": {
+        "x": 6331.48,
+        "y": 10.66,
+        "z": 3717.76
+      },
+      "cho_con_market_center": {
+        "x": 6887.63,
+        "y": 10.45,
+        "z": 3996.01
+      }
+    }
+  },
+  "dimensions_real_m": {
+    "hero_model_span_x_m": 260.0,
+    "hero_model_span_z_m": 160.0,
+    "hero_max_height_m": 28.0,
+    "station_total_managed_land_area_m2": 113000.0,
+    "station_main_building_length_m": 118.0,
+    "station_main_building_depth_m": 24.0,
+    "station_central_hall_height_m": 14.8,
+    "station_side_wing_height_m": 8.5,
+    "station_forecourt_plaza_m": [
+      95.0,
+      42.0
+    ],
+    "station_canopy_platform_length_m": 320.0,
+    "station_canopy_platform_width_m": 6.5,
+    "station_canopy_height_m": 5.2,
+    "steam_locomotive_mikado_length_m": 16.4,
+    "steam_locomotive_mikado_width_m": 2.85,
+    "steam_locomotive_mikado_height_m": 3.95,
+    "railway_gauge_m": 1.0,
+    "cho_con_land_area_m2": 13714.0,
+    "cho_con_built_footprint_m2": 12644.0,
+    "cho_con_hung_vuong_frontage_m": 132.0,
+    "cho_con_ong_ich_khiem_frontage_m": 105.0,
+    "cho_con_front_3story_block_height_m": 13.5,
+    "cho_con_corner_clock_sign_tower_height_m": 18.5,
+    "cho_con_inner_pavilion_height_m": 8.6,
+    "signal_radio_mast_height_m": 28.0
+  },
+  "stories_or_spans": {
+    "ga_da_nang": "Ga hạng 1 khu đoạn Bắc – Nam (Km 791+400, khánh thành 1902, cải tạo hiện đại pha Pháp thuộc): khối sảnh chính 2 tầng + mái đón sảnh lớn, 2 cánh nhà điều hành – phòng chờ 1–2 tầng, 3 ke ga hành khách có mái che, 8 đường ray khổ 1.000mm và 1 đầu máy hơi nước Mikado cổ trưng bày ngoài trời.",
+    "cho_con": "Khánh thành công trình tái thiết 29/03/1985 trên diện tích 13.714 m2 (mật độ XD 92.2%, 2.011 hộ kinh doanh): gồm dãy khối mặt tiền thương mại chữ L cao 3 tầng dọc đường Hùng Vương & Ông Ích Khiêm (kèm khối vát góc biểu tượng tại ngã tư) bao bọc 9 đình nhà lồng chợ khung thép mái tôn bên trong."
+  },
+  "elevation_profile_m": {
+    "terrain_base_world_y_m": 10.66,
+    "local_foundation_min_y_m": -0.6,
+    "rail_track_bed_local_y_m": 0.15,
+    "passenger_platform_local_y_m": 0.65,
+    "platform_canopy_top_local_y_m": 5.4,
+    "station_wing_roof_local_y_m": 8.5,
+    "cho_con_pavilion_ridge_local_y_m": 8.6,
+    "cho_con_3story_parapet_local_y_m": 13.5,
+    "station_central_hall_crest_local_y_m": 14.8,
+    "cho_con_corner_rotunda_crest_local_y_m": 18.5,
+    "station_telecom_tower_apex_local_y_m": 28.0
+  },
+  "footprint_plan": {
+    "shape_archetype": "dual_civic_heritage_complex_railway_terminus_and_L_wing_market",
+    "local_bbox_m": {
+      "x_min": -130.0,
+      "x_max": 130.0,
+      "y_min": -0.6,
+      "y_max": 28.0,
+      "z_min": -80.0,
+      "z_max": 80.0
+    },
+    "hero_layout_arrangement": "Phía Tây cụm (-130m..+10m theo trục X) bố trí Nhà ga Đà Nẵng, sân trưng bày đầu máy hơi nước Mikado, tháp thông tin đường sắt 28m và hệ ke ga/đường ray hướng Đông-Tây; phía Đông Nam cụm (+18m..+130m theo trục X) bố trí tổ hợp mặt tiền chữ L 3 tầng & nhà lồng Chợ Cồn."
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_colonial_ochre_stucco",
+      "usage": "Tường mặt đứng Nhà ga Đà Nẵng & dãy thương mại 3 tầng Chợ Cồn sơn vàng kem ấm truyền thống",
+      "base_color_hex": "#E8D2A6",
+      "roughness": 0.72,
+      "metallic": 0.0,
+      "trim_white_hex": "#F7F5F0"
+    },
+    {
+      "material_id": "mat_terracotta_and_corrugated_roof",
+      "usage": "Mái ngói đỏ cam khối sảnh ga và mái tôn lượn sóng sơn xanh/đỏ các đình nhà lồng Chợ Cồn",
+      "base_color_hex": "#B84A32",
+      "secondary_canopy_blue_hex": "#2F5D8A",
+      "roughness": 0.55,
+      "metallic": 0.18
+    },
+    {
+      "material_id": "mat_steam_locomotive_iron",
+      "usage": "Thân nồi hơi gang thép đen bóng & khung gầm bánh xe sơn đỏ đầu máy hơi nước Mikado trưng bày",
+      "base_color_hex": "#1E2024",
+      "wheel_chassis_red_hex": "#B8292F",
+      "brass_accent_hex": "#C89D3C",
+      "roughness": 0.34,
+      "metallic": 0.88
+    },
+    {
+      "material_id": "mat_rail_track_and_ballast",
+      "usage": "Thanh ray thép khổ 1.000mm, tà vẹt bê tông và nền đá dăm xám sân ga",
+      "base_color_hex": "#5E6268",
+      "rail_steel_hex": "#9AA0A6",
+      "roughness": 0.82,
+      "metallic": 0.35
+    },
+    {
+      "material_id": "mat_glazing_and_signboards",
+      "usage": "Cửa kính sảnh đợi tàu, lam chắn nắng mặt đứng Chợ Cồn và bảng chữ nổi đỏ GA ĐÀ NẴNG / CHỢ CỒN",
+      "base_color_hex": "#3B5366",
+      "signboard_red_hex": "#D62828",
+      "roughness": 0.2,
+      "metallic": 0.15
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_name": "Warm Railway Terminus & Bustling Night Food-Market Glow",
+    "station_sign_emissive": {
+      "text": "GA ĐÀ NẴNG",
+      "color_hex": "#FF2A2A",
+      "emissive_strength": 4.0,
+      "placement": "Bộ chữ LED đỏ nổi trên đỉnh mái mặt tiền sảnh chính hướng đường Hải Phòng"
+    },
+    "platform_canopy_fluorescents": {
+      "color_hex": "#EAEFF5",
+      "color_temp_k": 5000,
+      "emissive_strength": 2.5,
+      "placement": "Dãy đèn tuýp LED trắng dọc dưới mái che 3 ke ga và đèn cột cao áp bãi ray"
+    },
+    "locomotive_display_spotlights": {
+      "color_hex": "#FFD28A",
+      "emissive_strength": 2.6,
+      "placement": "4 đèn pha LED vàng ấm chiếu hắt đầu máy hơi nước Mikado tại quảng trường ga"
+    },
+    "cho_con_facade_and_foodcourt": {
+      "color_hex": "#FFB74D",
+      "sign_color_hex": "#FF3B30",
+      "emissive_strength": 3.0,
+      "placement": "Biển sáng CHỢ CỒN tại khối góc vát ngã tư và ánh sáng vàng ấm tỏa ra từ khu ẩm thực đêm tầng trệt"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "GA_DANANG_MAIN_TERMINAL",
+      "description": "Khối nhà ga hành khách chính 2 tầng dài 118m (thu gọn tỷ lệ 1:1 phần sảnh trung tâm & 2 cánh), mái đón sảnh lớn, cột hiên đôi và bảng chữ nổi GA ĐÀ NẴNG",
+      "target_tris": [
+        6500,
+        13000
+      ],
+      "material_id": "mat_colonial_ochre_stucco"
+    },
+    {
+      "part_id": "MIKADO_STEAM_LOCOMOTIVE_MONUMENT",
+      "description": "Đầu máy xe lửa hơi nước cổ kiểu Pháp Mikado (dài 16.4m, cao 3.95m, ống khói, nồi hơi trụ, buồng lái, bánh thanh truyền đỏ) trên bệ ray quảng trường trước ga",
+      "target_tris": [
+        5500,
+        11000
+      ],
+      "material_id": "mat_steam_locomotive_iron"
+    },
+    {
+      "part_id": "PLATFORMS_CANOPIES_AND_TRACKS",
+      "description": "Hệ đường ray khổ 1.0m, tà vẹt, 3 ke ga có mái che kèo thép chữ Y, toa tàu khách Bắc – Nam đỗ tại ke số 1 và tháp ăng-ten tín hiệu cao 28m",
+      "target_tris": [
+        6000,
+        12500
+      ],
+      "material_id": "mat_rail_track_and_ballast"
+    },
+    {
+      "part_id": "CHO_CON_L_SHAPED_3STORY_FACADE",
+      "description": "Hai dãy nhà thương mại 3 tầng cao 13.5m chạy vuông góc hình chữ L kèm khối tháp góc vát cao 18.5m gắn biển hiệu CHỢ CỒN và hệ lam bê tông chắn nắng kiểu thập niên 1985",
+      "target_tris": [
+        7500,
+        15000
+      ],
+      "material_id": "mat_colonial_ochre_stucco"
+    },
+    {
+      "part_id": "CHO_CON_INNER_MARKET_PAVILIONS",
+      "description": "Cụm đình nhà lồng chợ bên trong (mái kèo thép cửa trời thông gió cao 8.6m) và dãy mái bạt sạp ẩm thực đường Hùng Vương – Ông Ích Khiêm",
+      "target_tris": [
+        4500,
+        9500
+      ],
+      "material_id": "mat_terracotta_and_corrugated_roof"
+    },
+    {
+      "part_id": "FORECOURT_PLAZA_TREES_AND_LIGHTS",
+      "description": "Mặt nền sân quảng trường (chân đế y=-0.6m), cổng rào sắt, cột đèn chiếu sáng sân ga và dải đèn đêm khu chợ",
+      "target_tris": [
+        3000,
+        6500
+      ],
+      "material_id": "mat_glazing_and_signboards"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "VnExpress — Hiện trạng ga đường sắt Đà Nẵng (21/10/2024)",
+      "url": "https://vnexpress.net/hien-trang-ga-duong-sat-da-nang-4797860.html",
+      "verified_facts": "Khánh thành năm 1902 trên đường Hải Phòng (quận Thanh Khê), cách Hà Nội 791 km và TP.HCM 935 km; tổng diện tích ngành đường sắt quản lý hơn 11,3 ha, gồm 3 khu chức năng: ga hành khách, ga hàng và ga tác nghiệp kỹ thuật."
+    },
+    {
+      "title": "Wikipedia tiếng Việt — Ga Đà Nẵng",
+      "url": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_N%E1%BA%B5ng",
+      "verified_facts": "Tọa độ nhà ga 16.0716°N, 108.2092°E, số 791 (cũ 202) Hải Phòng, lý trình Km 791+400, tiêu chuẩn ga hạng 1 miền Trung."
+    },
+    {
+      "title": "VTC News — Tàu lửa hơi nước tuyến Huế - Đà Nẵng & Đầu máy hơi nước trưng bày tại Ga Đà Nẵng",
+      "url": "https://vtcnews.vn/tau-lua-hoi-nuoc-tuyen-hue-da-nang-duoc-chay-kiem-tra-ky-thuat-ar1043383.html",
+      "verified_facts": "Đầu máy tàu lửa hơi nước cổ kiểu Pháp (dòng Mikado thập niên 1960) trưng bày tại khuôn viên Ga Đà Nẵng."
+    },
+    {
+      "title": "Hồ sơ Thi tuyển Phương án Quy hoạch, Kiến trúc Chợ Cồn Đà Nẵng",
+      "url": "https://tuvanthituyen.vn/cuoc-thi-cho-con/",
+      "verified_facts": "Địa chỉ 290 Hùng Vương; tổng diện tích đất 13.714 m2, đất xây dựng 12.644 m2 (mật độ 92,2%), khối nhà 3 tầng mặt tiền Hùng Vương – Ông Ích Khiêm và 9 khu nhà cấp 4 phía sau, 2.011 hộ kinh doanh, khánh thành 29/03/1985."
+    },
+    {
+      "title": "Báo Nhân Dân — Ngôi chợ đi cùng thành phố Đà Nẵng (27/03/2025)",
+      "url": "https://nhandan.vn/ngoi-cho-di-cung-thanh-pho-da-nang-post868004.html",
+      "verified_facts": "Hai dãy nhà cao 2–3 tầng liền nhau chạy dài theo đường Hùng Vương và Ông Ích Khiêm bao bọc các dãy nhà lồng bên trong trên diện tích ~14.000 m2, mang tên Trung tâm Thương nghiệp Đà Nẵng."
+    }
+  ]
+}

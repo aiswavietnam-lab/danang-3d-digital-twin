@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_12_HAIVAN_SONTRA_ECOLOGY",
+  "worker_id": "lt06_8f3a",
+  "landmark_id": "dinh_ban_co_tram_rada",
+  "official_name": "Đỉnh Bàn Cờ & Trạm Rađa 29 Sơn Trà (Mắt Thần Đông Dương)",
+  "category": "bana_sontra_haivan",
+  "downstream_hero_task_id": "HERO_1TO1_DINH_BAN_CO_TRAM_RADA",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+  "glb_rel": "landmarks/dinh_ban_co_tram_rada.glb",
+  "wgs84": {
+    "lat": 16.1205,
+    "lon": 108.2738,
+    "ground_elevation_asl_m": 494.13,
+    "peak_topographic_reference_asl_m": 696.0,
+    "radar_29_station_reference_asl_m": 621.0,
+    "datum": "WGS84 / Terrarium DEM Z13 (y=494.13m khớp bề mặt lưới DEM Z13 tại tâm neo cụm Đỉnh Bàn Cờ - Trạm Rada)"
+  },
+  "world_anchor_gltf": {
+    "tile_id": "T_E01_N00",
+    "x": 13240.5,
+    "y": 494.13,
+    "z": -1725.52,
+    "local_origin_rule": "Local Origin (0,0,0) tại tâm bệ đá sống núi cụm Đỉnh Bàn Cờ & Trạm Rađa 29 khớp cao độ DEM 494.13m của ô T_E01_N00, min_y ∈ [-0.85, 0.00] m, Y-up glTF 2.0",
+    "orientation_bearing_deg": 235.0,
+    "gltf_rotation_y_rad": 2.182,
+    "cutout_radius_m": 95.0
+  },
+  "dimensions_real_m": {
+    "hero_footprint_span_m": [
+      110.0,
+      90.0
+    ],
+    "total_model_height_m": 18.0,
+    "ban_co_summit_platform_diameter_m": 16.5,
+    "access_stone_stairway_length_m": 38.0,
+    "de_thich_statue_seated_height_m": 2.15,
+    "stone_chessboard_table_m": [
+      1.6,
+      1.4,
+      0.85
+    ],
+    "primary_radome_sphere_diameter_m": 11.5,
+    "secondary_radome_sphere_diameter_m": 8.8,
+    "radar_concrete_pedestal_tower_height_m": 7.5,
+    "radar_surveillance_range_km": 300.0
+  },
+  "stories_or_spans": {
+    "structure_type": "Cụm danh thắng đỉnh núi ngắm cảnh (sân đá Đỉnh Bàn Cờ & tượng Tiên Ông Đế Thích) kết hợp cụm tháp vòm cầu composite trắng Trạm Rađa 29 (Trung đoàn 290, Sư đoàn Phòng không 375)",
+    "radome_spheres_count": 2,
+    "auxiliary_antenna_masts_count": 2,
+    "radar_pedestal_stories": 2,
+    "stone_stair_flights": 3,
+    "historical_origin": "Trạm Radar Sơn Trà xây dựng từ thập niên 1960 ở cao độ thực tế 621m, bán kính quét sóng 300km bao quát Vịnh Bắc Bộ & Đông Dương; Đỉnh Bàn Cờ là đỉnh cao nhất bán đảo Sơn Trà (~696-700m)"
+  },
+  "site_plan_footprint": {
+    "plan_geometry": "Bố cục hai cao điểm nối nhau dọc sống núi đá granite Sơn Trà hướng Tây Nam nhìn trọn vịnh Đà Nẵng và cầu Thuận Phước (bearing 235°): mũi mỏm đá phía Tây Nam là sân tròn Đỉnh Bàn Cờ có lan can giả thân cây, bàn cờ tướng khắc đá và tượng Đế Thích ngồi suy tư; bậc đồi liền kề phía Đông Bắc là khuôn viên tường bảo vệ và 2 tháp vòm cầu radome trắng nổi bật giữa mây mù",
+    "sub_anchors": [
+      {
+        "name": "Mom_Da_Dinh_Ban_Co_Tuong_De_Thich",
+        "role": "Sân ngắm cảnh mỏm đá Đỉnh Bàn Cờ, bàn cờ đá & tượng Tiên Ông Đế Thích",
+        "wgs84": {
+          "lat": 16.12032,
+          "lon": 108.27355,
+          "elevation_asl_m": 496.5
+        },
+        "gltf_xyz": {
+          "x": 13213.77,
+          "y": 496.5,
+          "z": -1705.48
+        },
+        "tile_id": "T_E01_N00"
+      },
+      {
+        "name": "Tam_Neo_Song_Nui_Ban_Co_Rada",
+        "role": "Tâm sống núi kết nối bậc thang lên Đỉnh Bàn Cờ và lối rẽ Trạm Rađa 29 (Master Anchor)",
+        "wgs84": {
+          "lat": 16.1205,
+          "lon": 108.2738,
+          "elevation_asl_m": 494.13
+        },
+        "gltf_xyz": {
+          "x": 13240.5,
+          "y": 494.13,
+          "z": -1725.52
+        },
+        "tile_id": "T_E01_N00"
+      },
+      {
+        "name": "Cum_Vom_Cau_Trang_Tram_Rada_29",
+        "role": "Khuôn viên tháp bê tông và 2 quả cầu radome composite trắng Trạm Rađa 29",
+        "wgs84": {
+          "lat": 16.12072,
+          "lon": 108.27408,
+          "elevation_asl_m": 495.8
+        },
+        "gltf_xyz": {
+          "x": 13270.45,
+          "y": 495.8,
+          "z": -1750.01
+        },
+        "tile_id": "T_E01_N00"
+      }
+    ],
+    "ecology_context": "Sống núi cao lộng gió mây phủ quanh năm của Khu bảo tồn thiên nhiên Sơn Trà, thảm cây bụi núi cao thấp tán, cỏ lau và rừng nguyên sinh sườn dốc đứng"
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_radome_geodesic_white_composite",
+      "part_usage": "Hai quả cầu vòm che ăng-ten radar bằng vật liệu composite sợi thủy tinh ghép mảnh đa diện tam giác/lục giác",
+      "base_color_hex": "#F5F7FA",
+      "secondary_variation_hex": "#DCE2E8",
+      "roughness": 0.34,
+      "metallic": 0.04,
+      "normal_detail": "Mạng đường ghép tấm geodesic đa diện nổi gờ nhẹ, chống bám nước và phản sáng nổi bật từ xa"
+    },
+    {
+      "material_id": "mat_military_tower_ochre_concrete",
+      "part_usage": "Thân tháp bệ đỡ radar 2 tầng hình trụ/bát giác, nhà trực kỹ thuật và tường rào khuôn viên trạm",
+      "base_color_hex": "#D9CEB2",
+      "secondary_variation_hex": "#7D8480",
+      "roughness": 0.8,
+      "metallic": 0.0,
+      "normal_detail": "Bê tông sơn vàng kem quốc phòng pha xám đá, cửa chớp thông gió kỹ thuật"
+    },
+    {
+      "material_id": "mat_de_thich_marble_bronze_statue",
+      "part_usage": "Tượng Tiên Ông Đế Thích ngồi chống cằm bên bàn cờ tướng, quân cờ nổi và ghế đôn đá",
+      "base_color_hex": "#D8D2C5",
+      "secondary_variation_hex": "#A67C52",
+      "roughness": 0.55,
+      "metallic": 0.12,
+      "normal_detail": "Đá mỹ nghệ Non Nước trắng ngà chạm nếp áo chùng và bàn cờ khắc rãnh đỏ đen"
+    },
+    {
+      "material_id": "mat_sontra_summit_granite_and_steps",
+      "part_usage": "Mỏm đá tảng tự nhiên đỉnh núi, bậc thang đá dẫn lên đỉnh, cột mốc độ cao và lan can bê tông giả gỗ",
+      "base_color_hex": "#7A766E",
+      "secondary_variation_hex": "#5E493A",
+      "roughness": 0.9,
+      "metallic": 0.0,
+      "normal_detail": "Đá granite xám nâu sần sùi điểm rêu xanh núi cao (#4E6342) và lan can giả vân gỗ nâu"
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_regime": "Đèn cảnh báo hàng không đỏ trên đỉnh vòm cầu Rađa 29 và đèn an ninh khuôn viên công trình kỹ thuật trên đỉnh núi (khu vực mỏm đá Đỉnh Bàn Cờ giữ tối tự nhiên ban đêm)",
+    "active_emissive_elements": [
+      {
+        "element": "Đèn cảnh báo chướng ngại vật hàng không (Aviation Obstruction Beacons) trên đỉnh 2 vòm cầu radome và cột thu lôi",
+        "color_hex": "#FF2A2A",
+        "kelvin": 1800,
+        "emissive_intensity": 3.5,
+        "placement": "Đỉnh cực Bắc của 2 quả cầu radome trắng ở cao độ y_local=+18.0m và +15.2m, nhìn thấy rõ từ vịnh Đà Nẵng"
+      },
+      {
+        "element": "Đèn pha bảo vệ vòng ngoài & cửa sổ phòng trực kỹ thuật Trạm Rađa 29",
+        "color_hex": "#FFE7B3",
+        "kelvin": 3200,
+        "emissive_intensity": 1.5,
+        "placement": "Quanh bệ tháp bê tông y_local=+4.5m và cổng trạm trực"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "Summit_Granite_Outcrop_And_Stairway",
+      "target_tris": [
+        5500,
+        10000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -55.0,
+          55.0
+        ],
+        "y": [
+          -0.85,
+          6.5
+        ],
+        "z": [
+          -45.0,
+          45.0
+        ]
+      },
+      "description": "Mỏm đá tảng đỉnh Sơn Trà, đường đèo tiếp cận, 3 nhịp bậc thang đá uốn theo sườn dốc và lan can bảo vệ giả gỗ"
+    },
+    {
+      "part_name": "Ban_Co_Platform_Chessboard_And_DeThich_Statue",
+      "target_tris": [
+        5000,
+        9500
+      ],
+      "local_bbox_m": {
+        "x": [
+          -42.0,
+          -14.0
+        ],
+        "y": [
+          2.0,
+          7.2
+        ],
+        "z": [
+          10.0,
+          36.0
+        ]
+      },
+      "description": "Sân ngắm cảnh mỏm Tây Nam nhìn về trung tâm Đà Nẵng, cột mốc Đỉnh Bàn Cờ, bàn cờ đá khắc quân cờ và tượng Tiên Ông Đế Thích ngồi trầm tư"
+    },
+    {
+      "part_name": "Radar29_Twin_Geodesic_Radomes_And_Towers",
+      "target_tris": [
+        7500,
+        14000
+      ],
+      "local_bbox_m": {
+        "x": [
+          6.0,
+          48.0
+        ],
+        "y": [
+          0.0,
+          18.0
+        ],
+        "z": [
+          -38.0,
+          8.0
+        ]
+      },
+      "description": "Hai tháp bệ bê tông bát giác/trụ tròn nâng 2 quả cầu radome composite trắng ghép lưới đa diện (D=11.5m và D=8.8m) kèm kim thu sét và đèn báo đỏ"
+    },
+    {
+      "part_name": "Station_Tech_Buildings_Masts_And_Perimeter",
+      "target_tris": [
+        3000,
+        6500
+      ],
+      "local_bbox_m": {
+        "x": [
+          2.0,
+          52.0
+        ],
+        "y": [
+          -0.5,
+          14.5
+        ],
+        "z": [
+          -42.0,
+          14.0
+        ]
+      },
+      "description": "Nhà trực kỹ thuật 1-2 tầng, nhà vọng cảnh lân cận, 2 cột ăng-ten thông tin phụ trợ và tường rào bảo vệ trạm"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Happy Vivu - Khám phá bán đảo Sơn Trà (Đỉnh Bàn Cờ cao ~700m, Trạm Rada 29 cao 621m quét sóng bán kính 300km 'Mắt thần Đông Dương')",
+      "url": "https://happyvivu.com/review-du-lich/kham-pha-ban-dao-son-tra/"
+    },
+    {
+      "title": "Gia Huy / Du lịch Đà Nẵng - Trạm Rada 29 Sơn Trà (Trung đoàn rađa 290, Sư đoàn PKKQ 375, quả cầu composite sơn trắng cao 621m)",
+      "url": "https://giahuy.org/tram-rada-son-tra-da-nang/"
+    },
+    {
+      "title": "VnGuide & 2Trip - Tuyến Đỉnh Bàn Cờ tượng Đế Thích & khối tháp Trạm Radar Sơn Trà",
+      "url": "https://vnguide.vn/entertainment/son-tra-radar-station"
+    }
+  ]
+}

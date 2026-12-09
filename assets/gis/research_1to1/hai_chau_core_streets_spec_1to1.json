@@ -1,0 +1,441 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_07_HAI_CHAU_CORE_STREETS",
+  "worker_id": "lt01_7a3c",
+  "landmark_id": "hai_chau_core_streets",
+  "official_name": "Mạng Lưới Trục Đường Cốt Lõi Hải Châu (Bạch Đằng – Trần Phú – Lê Duẩn)",
+  "category": "urban_corridor_network",
+  "tile_id": "T_E01_N00",
+  "secondary_tile_ids": [
+    "T_E01_S01"
+  ],
+  "related_microblocks": [
+    "MB_DN_BACH_DANG",
+    "MB_DN_HAI_CHAU_CBD"
+  ],
+  "wgs84": {
+    "lat": 16.0683,
+    "lon": 108.2238,
+    "datum": "WGS84",
+    "anchor_description": "Tâm mạng lưới trục Bạch Đằng – Trần Phú khu vực Chợ Hàn (bờ Tây sông Hàn, quận Hải Châu)"
+  },
+  "world_anchor_gltf": {
+    "x": 7892.97,
+    "y": 8.65,
+    "z": 4085.05,
+    "tile_id": "T_E01_N00",
+    "water_plane_y_m": 0.05,
+    "elevation_range_dem_m": [
+      1.35,
+      11.8
+    ]
+  },
+  "dimensions_real_m": {
+    "corridor_extent_ns_m": 3750.0,
+    "corridor_extent_ew_m": 1820.0,
+    "bach_dang_main_length_m": 2550.0,
+    "bach_dang_walking_extension_m": 1200.0,
+    "bach_dang_carriageway_width_m": 15.0,
+    "bach_dang_riverside_promenade_width_m": 6.5,
+    "bach_dang_west_sidewalk_width_m": 5.0,
+    "bach_dang_total_row_m": 26.5,
+    "tran_phu_length_m": 2690.0,
+    "tran_phu_carriageway_width_m": 14.0,
+    "tran_phu_sidewalk_each_m": 4.5,
+    "tran_phu_underpass_zone_length_m": 350.0,
+    "tran_phu_underpass_closed_box_m": 40.0,
+    "tran_phu_underpass_ramps_m": [
+      115.0,
+      100.0
+    ],
+    "tran_phu_underpass_lane_width_m": 7.5,
+    "le_duan_total_length_m": 1800.0,
+    "le_duan_fashion_street_segment_m": 1100.0,
+    "le_duan_carriageway_width_m": 15.0,
+    "le_duan_sidewalk_each_m": 5.0,
+    "curb_beveled_height_m": 0.15,
+    "riverwall_parapet_height_m": 1.05
+  },
+  "stories_or_spans": {
+    "street_corridors_count": 3,
+    "underpass_levels": 2,
+    "bach_dang_lanes": "4 làn cơ giới một chiều (Nam -> Bắc đoạn 2/9 đến 3/2) + tuyến phố đi bộ ven sông 1.2 km (Cầu Rồng -> Cầu Trần Thị Lý)",
+    "tran_phu_lanes": "3–4 làn cơ giới một chiều (Bắc -> Nam từ 3/2 về 2/9) + hầm chui nút Lê Duẩn – Cầu Sông Hàn",
+    "le_duan_lanes": "4 làn cơ giới hai chiều (Đông <-> Tây nối Cầu Sông Hàn với Ông Ích Khiêm – Công viên 29/3)",
+    "frontage_building_stories_typical": "Nhà phố thương mại 3–7 tầng xen kẽ cao ốc 15–45 tầng (TTHC 34 tầng, Novotel 37 tầng, M Landmark 45 tầng, Filmore 25 tầng, The Royal 29 tầng)"
+  },
+  "orientation": {
+    "bach_dang_north_south_axis": {
+      "start_wgs84": {
+        "lat": 16.0845,
+        "lon": 108.2218
+      },
+      "end_wgs84": {
+        "lat": 16.0608,
+        "lon": 108.2242
+      },
+      "start_gltf_xz": [
+        7679.06,
+        2281.93
+      ],
+      "end_gltf_xz": [
+        7935.75,
+        4919.77
+      ],
+      "bearing_deg_clockwise_from_north": 174.44,
+      "gltf_rotation_y_rad": -3.04459,
+      "planar_chord_m": 2650.3
+    },
+    "bach_dang_night_walking_street_axis": {
+      "start_wgs84": {
+        "lat": 16.0608,
+        "lon": 108.2242
+      },
+      "end_wgs84": {
+        "lat": 16.0505,
+        "lon": 108.2249
+      },
+      "start_gltf_xz": [
+        7935.75,
+        4919.77
+      ],
+      "end_gltf_xz": [
+        8010.61,
+        6066.08
+      ],
+      "bearing_deg_clockwise_from_north": 176.26,
+      "gltf_rotation_y_rad": -3.07638,
+      "planar_chord_m": 1148.75
+    },
+    "tran_phu_north_south_axis": {
+      "start_wgs84": {
+        "lat": 16.0842,
+        "lon": 108.2202
+      },
+      "end_wgs84": {
+        "lat": 16.0604,
+        "lon": 108.2224
+      },
+      "start_gltf_xz": [
+        7507.94,
+        2315.32
+      ],
+      "end_gltf_xz": [
+        7743.23,
+        4964.29
+      ],
+      "bearing_deg_clockwise_from_north": 174.92,
+      "gltf_rotation_y_rad": -3.053,
+      "planar_chord_m": 2659.4
+    },
+    "le_duan_west_east_axis": {
+      "start_wgs84": {
+        "lat": 16.0698,
+        "lon": 108.2098
+      },
+      "end_wgs84": {
+        "lat": 16.072,
+        "lon": 108.2248
+      },
+      "start_gltf_xz": [
+        6395.65,
+        3918.1
+      ],
+      "end_gltf_xz": [
+        7999.92,
+        3673.24
+      ],
+      "bearing_deg_clockwise_from_north": 81.32,
+      "gltf_rotation_y_rad": -1.41934,
+      "planar_chord_m": 1622.85
+    }
+  },
+  "corridor_waypoints_1to1": [
+    {
+      "name": "Nút giao Bạch Đằng – 3 Tháng 2 – Như Nguyệt",
+      "wgs84": {
+        "lat": 16.0845,
+        "lon": 108.2218
+      },
+      "gltf_xyz": {
+        "x": 7679.06,
+        "y": 7.8,
+        "z": 2281.93
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Đầu Tây Cầu Sông Hàn – Ngã ba Bạch Đằng – Lê Duẩn",
+      "wgs84": {
+        "lat": 16.072,
+        "lon": 108.2248
+      },
+      "gltf_xyz": {
+        "x": 7999.92,
+        "y": 8.4,
+        "z": 3673.24
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Mặt tiền Đông Chợ Hàn – Bạch Đằng",
+      "wgs84": {
+        "lat": 16.0683,
+        "lon": 108.2244
+      },
+      "gltf_xyz": {
+        "x": 7957.14,
+        "y": 9.2,
+        "z": 4085.05
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Nút giao Bạch Đằng – Đầu Tây Cầu Rồng – Bảo tàng Chăm",
+      "wgs84": {
+        "lat": 16.0608,
+        "lon": 108.2242
+      },
+      "gltf_xyz": {
+        "x": 7935.75,
+        "y": 7.6,
+        "z": 4919.77
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Phố đi bộ Bạch Đằng – Khu Bình Minh 5 / The Filmore",
+      "wgs84": {
+        "lat": 16.0585,
+        "lon": 108.2245
+      },
+      "gltf_xyz": {
+        "x": 7967.83,
+        "y": 1.45,
+        "z": 5175.75
+      },
+      "tile_id": "T_E01_S01"
+    },
+    {
+      "name": "Cuối tuyến Bạch Đằng nối dài – Chân Cầu Trần Thị Lý",
+      "wgs84": {
+        "lat": 16.0505,
+        "lon": 108.2249
+      },
+      "gltf_xyz": {
+        "x": 8010.61,
+        "y": 1.6,
+        "z": 6066.08
+      },
+      "tile_id": "T_E01_S01"
+    },
+    {
+      "name": "Nút giao Trần Phú – 3 Tháng 2 – Đống Đa",
+      "wgs84": {
+        "lat": 16.0842,
+        "lon": 108.2202
+      },
+      "gltf_xyz": {
+        "x": 7507.94,
+        "y": 8.9,
+        "z": 2315.32
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Trung tâm Hành chính TP. Đà Nẵng (24 Trần Phú)",
+      "wgs84": {
+        "lat": 16.0772,
+        "lon": 108.2225
+      },
+      "gltf_xyz": {
+        "x": 7753.93,
+        "y": 10.29,
+        "z": 3094.47
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Hầm chui nút Trần Phú – Lê Duẩn",
+      "wgs84": {
+        "lat": 16.0717,
+        "lon": 108.2233
+      },
+      "gltf_xyz": {
+        "x": 7839.49,
+        "y": 8.85,
+        "z": 3706.63
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Nhà thờ Chính tòa Con Gà (156 Trần Phú)",
+      "wgs84": {
+        "lat": 16.0667,
+        "lon": 108.2233
+      },
+      "gltf_xyz": {
+        "x": 7839.49,
+        "y": 9.8,
+        "z": 4263.13
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Nút giao Trần Phú – Nguyễn Văn Linh – Trưng Nữ Vương – 2 Tháng 9",
+      "wgs84": {
+        "lat": 16.0604,
+        "lon": 108.2224
+      },
+      "gltf_xyz": {
+        "x": 7743.23,
+        "y": 8.68,
+        "z": 4964.29
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Nút giao Lê Duẩn – Ông Ích Khiêm (Đầu Tây Phố thời trang)",
+      "wgs84": {
+        "lat": 16.0702,
+        "lon": 108.2145
+      },
+      "gltf_xyz": {
+        "x": 6898.32,
+        "y": 10.4,
+        "z": 3873.58
+      },
+      "tile_id": "T_E01_N00"
+    },
+    {
+      "name": "Nút giao Lê Duẩn – Điện Biên Phủ – Lý Thái Tổ",
+      "wgs84": {
+        "lat": 16.0698,
+        "lon": 108.2098
+      },
+      "gltf_xyz": {
+        "x": 6395.65,
+        "y": 10.55,
+        "z": 3918.1
+      },
+      "tile_id": "T_E01_N00"
+    }
+  ],
+  "materials_palette": [
+    {
+      "part": "asphalt_carriageway",
+      "material_name": "Bê tông nhựa nóng chặt hạt mịn mặt đường đô thị",
+      "base_color_hex": "#2F3237",
+      "roughness": 0.84,
+      "metallic": 0.02
+    },
+    {
+      "part": "road_markings_smart_parking",
+      "material_name": "Sơn dẻo nhiệt phản quang trắng & vạch đỗ xe Smart Parking",
+      "base_color_hex": "#F1F3F4",
+      "roughness": 0.55,
+      "metallic": 0.0
+    },
+    {
+      "part": "riverside_terrazzo_acdoa_paving",
+      "material_name": "Đá tự nhiên Acdoa, gạch con sâu và gạch Terrazzo lát vỉa hè Bạch Đằng – Lê Duẩn",
+      "base_color_hex": "#B8ADA0",
+      "roughness": 0.76,
+      "metallic": 0.0
+    },
+    {
+      "part": "granite_curb_and_promenade_accent",
+      "material_name": "Đá granite xám hồng bó vỉa vát 15 cm & ô điểm nhấn quảng trường ven sông",
+      "base_color_hex": "#9E8D84",
+      "roughness": 0.48,
+      "metallic": 0.04
+    },
+    {
+      "part": "han_river_revetment_railing",
+      "material_name": "Kè bê tông bờ Tây sông Hàn kết hợp lan can inox/thép sơn tĩnh điện",
+      "base_color_hex": "#CED4DA",
+      "roughness": 0.35,
+      "metallic": 0.78
+    },
+    {
+      "part": "taiwan_almond_tree_canopy_frp_grate",
+      "material_name": "Hàng cây bàng Đài Loan (đường kính thân 10–15 cm) & nắp hố cây composite-FRP",
+      "base_color_hex": "#3B6E38",
+      "roughness": 0.82,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "street_lamps": {
+      "pole_height_m": 8.5,
+      "spacing_m": 28.0,
+      "fixture_type": "Trụ đèn thép mạ kẽm thẩm mỹ 2 cần LED kép (1 cần chiếu lòng đường 150W, 1 cần thấp 4.5m chiếu lối bộ hành vỉa hè 60W)",
+      "color_temp_k": 3500,
+      "emissive_hex": "#FFD28E",
+      "emissive_intensity": 3.2
+    },
+    "riverside_promenade_and_walking_street": {
+      "bollard_and_revetment_led_hex": "#4FC3F7",
+      "decorative_arch_warm_hex": "#FFB74D",
+      "active_hours_local": "18:00–24:00 (Phố đi bộ Bạch Đằng hoạt động cao điểm 15:00–24:00 cuối tuần)",
+      "underpass_tunnel_led_hex": "#FFF3E0"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "ROAD_BACH_DANG_CARRIAGEWAY_AND_PROMENADE",
+      "description": "Dải lòng đường 15m + vỉa hè đi bộ bờ Tây sông Hàn rộng 5–8m + bờ kè chắn sóng cao độ +1.37..+8.80m",
+      "recommended_tris": [
+        14000,
+        26000
+      ]
+    },
+    {
+      "mesh_name": "ROAD_TRAN_PHU_AND_HAN_BRIDGE_UNDERPASS",
+      "description": "Tuyến Trần Phú dài 2.69km rộng 14m kèm hầm chui bê tông nút giao Lê Duẩn (40m hầm kín + 215m hầm hở + 2 đường gom 7.5m)",
+      "recommended_tris": [
+        12000,
+        22000
+      ]
+    },
+    {
+      "mesh_name": "ROAD_LE_DUAN_FASHION_BOULEVARD",
+      "description": "Trục Đông-Tây Lê Duẩn rộng 15m + vỉa hè Terrazzo 5m mỗi bên, bó vỉa vát 15cm, hố cây FRP",
+      "recommended_tris": [
+        8000,
+        15000
+      ]
+    },
+    {
+      "mesh_name": "STREET_FURNITURE_TREES_AND_DUAL_LED_POLES",
+      "description": "Hệ thống trụ đèn LED kép, ghế đá ven sông Hàn, lan can bờ sông và dải cây bàng Đài Loan instanced",
+      "recommended_tris": [
+        10000,
+        20000
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Tạp chí Giao thông Xây dựng – Quy mô & vật liệu vỉa hè đường Bạch Đằng (2.550m, vỉa hè 5–8m, lòng đường 15m)",
+      "url": "https://giaothong.tapchixaydung.vn/khong-can-gach-cao-cap-via-he-duong-bach-dang-20-nam-van-ben-dep-18325808.htm"
+    },
+    {
+      "title": "MIA.vn – Phố đi bộ Bạch Đằng Đà Nẵng dài 1,2 km từ Cầu Rồng đến Cầu Trần Thị Lý",
+      "url": "https://mia.vn/cam-nang-du-lich/review-pho-di-bo-da-nang-17895"
+    },
+    {
+      "title": "CafeF – Thông số kỹ thuật hầm chui phía Tây cầu Sông Hàn (nút Trần Phú – Lê Duẩn)",
+      "url": "https://cafef.vn/can-canh-du-an-ham-chui-phia-tay-cau-song-han-sap-dua-vao-hoat-dong-ngay-30-4-20170420053056433.chn"
+    },
+    {
+      "title": "Cổng TT Du lịch Đà Nẵng – Thiết kế kỹ thuật Phố chuyên doanh đường Lê Duẩn (1,1 km, bó vỉa 15cm, gạch Terrazzo, đèn LED kép)",
+      "url": "https://danangfantasticity.com/pho-chuyen-doanh-duong-le-duan-duoc-xay-dung-ra-sao"
+    },
+    {
+      "title": "Vietnammoi – Hồ sơ tuyến đường Trần Phú quận Hải Châu (dài 2,69 km từ 3 Tháng 2 đến 2 Tháng 9)",
+      "url": "https://vietnammoi.vn/gia-dat-duong-tran-phu-hai-chau-da-nang-20210318180355225.htm"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_11_BANA_HOAVANG_ECOLOGY",
+  "worker_id": "lt05_b4c8",
+  "lane": "DATA_RESEARCH_1TO1",
+  "downstream_consumers": [
+    "MICRO_1TO1_MB_DN_DONG_NGHE_VALLEY"
+  ],
+  "landmark_id": "dong_nghe_valley_spec",
+  "official_name": "Thung Lũng Sinh Thái & Hồ Chứa Nước Đồng Nghệ – Đồng Xanh (Hòa Khương – Hòa Tiến)",
+  "administrative_location": "Thôn Phước Sơn, xã Hòa Khương & xã Hòa Tiến, huyện Hòa Vang, TP. Đà Nẵng (thượng nguồn nhánh sông Túy Loan – Vu Gia)",
+  "tile_id": "T_W01_S02",
+  "wgs84": {
+    "lat": 15.966,
+    "lon": 108.078,
+    "altitude_asl_m": 57.16,
+    "sub_anchors_wgs84": {
+      "microblock_contract_center_MB_DN_DONG_NGHE_VALLEY": {
+        "lat": 15.966,
+        "lon": 108.078,
+        "elevation_m": 57.16,
+        "note": "Tâm ô tiểu khu 1×1 km MB_DN_DONG_NGHE_VALLEY trong LOD3_PBR_HERO_CONTRACT.json (sườn thung lũng phía Bắc Hồ Đồng Nghệ)"
+      },
+      "main_earthfill_dam_center": {
+        "lat": 15.9516,
+        "lon": 108.0818,
+        "elevation_m": 37.65,
+        "gltf_xz": [
+          -7294.04,
+          17069.83
+        ]
+      },
+      "dong_nghe_rowing_kayak_club": {
+        "lat": 15.949388,
+        "lon": 108.085359,
+        "elevation_m": 24.5,
+        "plus_code": "W3XP+Q45",
+        "gltf_xz": [
+          -6913.4,
+          17315.88
+        ]
+      },
+      "lower_dong_nghe_water_basin_center": {
+        "lat": 15.9505,
+        "lon": 108.0725,
+        "elevation_m": 33.3,
+        "gltf_xz": [
+          -8288.68,
+          17192.19
+        ]
+      },
+      "khe_ngang_narrows_dong_xanh_gateway": {
+        "lat": 15.9472,
+        "lon": 108.0595,
+        "elevation_m": 33.5,
+        "note": "Eo hẹp Khe Ngang phân định vùng hạ lưu Đồng Nghệ và vùng thượng nguồn suối đá Đồng Xanh"
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "tile_id": "T_W01_S02",
+    "x": -7700.45,
+    "y": 57.16,
+    "ground_y": 57.16,
+    "z": 15468.01,
+    "microblock_id": "MB_DN_DONG_NGHE_VALLEY",
+    "microblock_bounds_gltf": {
+      "x_min": -8200.45,
+      "x_max": -7200.45,
+      "z_min": 14968.01,
+      "z_max": 15968.01
+    },
+    "reservoir_water_center_gltf": {
+      "tile_id": "T_W01_S02",
+      "x": -8288.68,
+      "y": 33.3,
+      "z": 17192.19
+    },
+    "main_dam_center_gltf": {
+      "tile_id": "T_W01_S02",
+      "x": -7294.04,
+      "y": 37.65,
+      "z": 17069.83
+    },
+    "bearing_deg": 144.5,
+    "dam_downstream_normal_bearing_deg": 54.5,
+    "valley_thalweg_bearing_deg": 78.0,
+    "gltf_rotation_y_rad": 2.522,
+    "orientation_note": "Đập đất ngăn thung lũng Đồng Nghệ chạy hướng Tây Bắc – Đông Nam (bearing 144,5° trên ảnh vệ tinh T_W01_S02), mặt đập phủ cỏ xanh hướng Đông Bắc (54,5°) về phía Hòa Tiến / Hòa Khương; lòng hồ dài ~3,8 km uốn lượn theo khe núi hướng Tây Tây Nam – Đông Đông Bắc (bearing 78,0°)."
+  },
+  "dimensions_real_m": {
+    "microblock_width_x_m": 1000.0,
+    "microblock_depth_z_m": 1000.0,
+    "tourism_masterplan_1to2000_total_ha": 562.6,
+    "water_sports_and_basin_conservation_zone_ha": 241.4,
+    "reservoir_water_surface_area_km2": 2.4,
+    "reservoir_water_surface_area_ha": 240.0,
+    "drainage_catchment_area_km2": 28.0,
+    "valley_reservoir_total_length_m": 3800.0,
+    "valley_reservoir_max_width_m": 920.0,
+    "rowing_course_straight_lane_length_m": 2000.0,
+    "main_earthfill_dam_length_m": 645.0,
+    "main_earthfill_dam_crest_width_m": 5.0,
+    "main_earthfill_dam_structural_height_m": 24.5,
+    "practical_ogee_spillway_width_m": 70.0,
+    "total_storage_capacity_million_m3": 17.17,
+    "effective_storage_capacity_million_m3": 16.5,
+    "dead_storage_capacity_million_m3": 0.67,
+    "designed_irrigation_area_ha": 1500.0
+  },
+  "elevation_profile_m": {
+    "microblock_anchor_ground_y_m": 57.16,
+    "downstream_toe_rowing_club_asl_m": 21.5,
+    "dead_water_level_mnc_asl_m": 20.8,
+    "pre_2012_normal_pool_asl_m": 31.3,
+    "current_normal_pool_mndbt_asl_m": 33.3,
+    "surcharge_flood_level_mndgc_asl_m": 35.62,
+    "main_dam_crest_asl_m": 37.65,
+    "valley_rim_hills_min_asl_m": 85.0,
+    "western_watershed_ridge_max_asl_m": 340.0
+  },
+  "stories_or_spans": {
+    "construction_and_upgrade_timeline": "Đưa vào khai thác 1995–1998, nâng cấp sửa chữa lớn năm 2012",
+    "tourism_masterplan_subzones_count": 6,
+    "masterplan_1to2000_breakdown": [
+      "1. Khu dịch vụ thể thao mặt nước & bảo tồn lòng hồ: 241,4 ha",
+      "2. Khu du lịch sinh thái thể thao mạo hiểm & nghỉ dưỡng cao cấp: 125,6 ha",
+      "3. Khu tổ hợp vui chơi giải trí, nghỉ dưỡng & hội nghị: 99,6 ha",
+      "4. Vườn bách thảo: 38,6 ha",
+      "5. Khu văn hóa tưởng niệm & di tích Căn cứ Huyện ủy Hòa Vang: 34,1 ha",
+      "6. Khu nông nghiệp dã ngoại sinh thái: 23,3 ha"
+    ],
+    "natural_valley_divisions": 2,
+    "valley_division_names": "Hạ nguồn Khe Ngang là Hồ Đồng Nghệ (mặt hồ rộng tập đua thuyền); thượng nguồn Khe Ngang là Đồng Xanh (suối đá và trang trại rừng)"
+  },
+  "site_masterplan_zones": [
+    {
+      "zone_code": "DN1_GRASS_COVERED_MAIN_DAM_645M",
+      "name": "Đập đất chính Hồ Đồng Nghệ dài ~645 m phủ thảm cỏ xanh đặc trưng, cao trình đỉnh +37,65 m",
+      "gltf_center": [
+        -7294.04,
+        37.65,
+        17069.83
+      ],
+      "span_m": [
+        90.0,
+        645.0
+      ],
+      "bearing_deg": 144.5
+    },
+    {
+      "zone_code": "DN2_SPILLWAY_70M_AND_VALVE_HOUSES",
+      "name": "Tràn thực dụng rộng 70 m bên vai phải đập & cụm nhà vận hành điều tiết lũ",
+      "gltf_center": [
+        -7125.0,
+        33.5,
+        17310.0
+      ],
+      "span_m": [
+        85.0,
+        70.0
+      ],
+      "bearing_deg": 144.5
+    },
+    {
+      "zone_code": "DN3_ROWING_KAYAK_TRAINING_CENTER",
+      "name": "Câu lạc bộ & Bến tập luyện Đua thuyền Kayak/Rowing Đà Nẵng (Plus Code W3XP+Q45) kèm phao phân làn 2.000 m",
+      "gltf_center": [
+        -6913.4,
+        24.5,
+        17315.88
+      ],
+      "span_m": [
+        140.0,
+        95.0
+      ],
+      "bearing_deg": 54.5
+    },
+    {
+      "zone_code": "DN4_LOWER_DONG_NGHE_DEEP_BASIN",
+      "name": "Lòng hồ chính Đồng Nghệ 2,4 km² cao trình +33,30 m kẹp giữa hai sườn núi rừng Hòa Khương",
+      "gltf_center": [
+        -8288.68,
+        33.3,
+        17192.19
+      ],
+      "span_m": [
+        2100.0,
+        920.0
+      ],
+      "bearing_deg": 78.0
+    },
+    {
+      "zone_code": "DN5_MICROBLOCK_MB_DN_DONG_NGHE_NORTH_VALLEY",
+      "name": "Ô tiểu khu 1×1 km MB_DN_DONG_NGHE_VALLEY: triền đồi rừng keo, khe suối nhánh Bắc và đường lâm sinh dẫn xuống lòng hồ",
+      "gltf_center": [
+        -7700.45,
+        57.16,
+        15468.01
+      ],
+      "span_m": [
+        1000.0,
+        1000.0
+      ],
+      "bearing_deg": 0.0
+    }
+  ],
+  "materials_palette": [
+    {
+      "material_id": "mat_dongnghe_deep_teal_water",
+      "label": "Mặt nước hồ sâu xanh lục đậm phản chiếu rừng núi Hòa Khương (cao trình +33,30 m)",
+      "base_color_hex": "#254447",
+      "secondary_colors_hex": [
+        "#315B5E"
+      ],
+      "metallic": 0.1,
+      "roughness": 0.11
+    },
+    {
+      "material_id": "mat_dam_turf_emerald_slope",
+      "label": "Thảm cỏ xanh rì phủ kín mái hạ lưu đập ngăn nước Đồng Nghệ",
+      "base_color_hex": "#5E8E3E",
+      "metallic": 0.0,
+      "roughness": 0.85
+    },
+    {
+      "material_id": "mat_spillway_weathered_concrete",
+      "label": "Bê tông cốt thép ngưỡng tràn thực dụng 70 m & kè đá hộc thượng lưu",
+      "base_color_hex": "#939792",
+      "metallic": 0.03,
+      "roughness": 0.82
+    },
+    {
+      "material_id": "mat_hoakhuong_forest_canopy",
+      "label": "Thảm rừng tự nhiên & rừng trồng keo/thông sườn thung lũng phía Tây Nam",
+      "base_color_hex": "#354F2D",
+      "metallic": 0.0,
+      "roughness": 0.9
+    },
+    {
+      "material_id": "mat_khengang_granite_stream_rock",
+      "label": "Đá cuội suối & vách đá granit tự nhiên khu vực eo Khe Ngang – Đồng Xanh",
+      "base_color_hex": "#6E6B63",
+      "metallic": 0.04,
+      "roughness": 0.78
+    }
+  ],
+  "night_lighting_spec": {
+    "has_emissive_map": false,
+    "ambient_sky_class": "Thung lũng rừng phòng hộ tối tự nhiên (Bortle 3–4), hạn chế chiếu sáng công nghiệp",
+    "primary_kelvin": 2700,
+    "emissive_zones": [
+      {
+        "part": "Nhà vận hành tràn xả lũ & Câu lạc bộ đua thuyền Đồng Nghệ (W3XP+Q45)",
+        "color_hex": "#FFD591",
+        "kelvin": 3000,
+        "intensity_nit_equiv": 1.8,
+        "pattern": "Đèn pha an ninh công suất vừa tại sân bến thuyền và hai đầu đập chính"
+      },
+      {
+        "part": "Bãi cắm trại ven thượng nguồn Đồng Xanh – Khe Ngang",
+        "color_hex": "#FF8A3D",
+        "kelvin": 2200,
+        "intensity_nit_equiv": 1.3,
+        "pattern": "Đốm lửa trại nhỏ ven bãi bồi thượng nguồn vào cuối tuần"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "TERRAIN_MB_DN_DONG_NGHE_VALLEY",
+      "description": "Mesh địa hình tiểu khu 1×1 km giữ nguyên chuỗi TERRAIN, khớp biên 0,000 m với tile cha T_W01_S02 (x ∈ [-8200.45, -7200.45], z ∈ [14968.01, 15968.01]), thể hiện thung lũng khe suối và sườn đồi Hòa Khương",
+      "local_bbox_m": {
+        "x": [
+          -500.0,
+          500.0
+        ],
+        "y": [
+          -1.0,
+          72.0
+        ],
+        "z": [
+          -500.0,
+          500.0
+        ]
+      },
+      "recommended_tris": [
+        18000,
+        42000
+      ],
+      "material_id": "mat_hoakhuong_forest_canopy"
+    },
+    {
+      "mesh_name": "DONG_NGHE_RESERVOIR_WATER_AND_ROWING_LANES",
+      "description": "Mặt nước lòng hồ Đồng Nghệ 2,4 km² tại cao trình MNDBT +33,30 m, tích hợp dải phao tiêu chuẩn tuyến đua thuyền Kayak/Rowing 2.000 m và khe suối dẫn",
+      "local_bbox_m": {
+        "x": [
+          -500.0,
+          500.0
+        ],
+        "y": [
+          -24.0,
+          2.0
+        ],
+        "z": [
+          -500.0,
+          500.0
+        ]
+      },
+      "recommended_tris": [
+        4500,
+        12000
+      ],
+      "material_id": "mat_dongnghe_deep_teal_water"
+    },
+    {
+      "mesh_name": "GRASS_EARTHFILL_DAM_645M_AND_70M_SPILLWAY",
+      "description": "Đập ngăn nước phủ cỏ xanh dài ~645 m cao trình đỉnh +37,65 m (bearing 144,5°), ngưỡng tràn thực dụng rộng 70 m bên vai phải và nhà điều hành",
+      "local_bbox_m": {
+        "x": [
+          -325.0,
+          325.0
+        ],
+        "y": [
+          0.0,
+          24.5
+        ],
+        "z": [
+          -55.0,
+          55.0
+        ]
+      },
+      "recommended_tris": [
+        6500,
+        15000
+      ],
+      "material_id": "mat_dam_turf_emerald_slope"
+    },
+    {
+      "mesh_name": "VALLEY_FOREST_BOULDERS_AND_BOATHOUSE",
+      "description": "Nhà thuyền CLB đua thuyền Đồng Nghệ, cầu tàu nổi kayak, cụm đá cuội Khe Ngang và tán rừng nhiệt đới nhiều tầng bám sườn thung lũng",
+      "local_bbox_m": {
+        "x": [
+          -490.0,
+          490.0
+        ],
+        "y": [
+          0.0,
+          45.0
+        ],
+        "z": [
+          -490.0,
+          490.0
+        ]
+      },
+      "recommended_tris": [
+        9000,
+        32000
+      ],
+      "material_id": "mat_khengang_granite_stream_rock"
+    }
+  ],
+  "pbr_modeling_constraints": {
+    "target_triangle_budget": [
+      15000,
+      180000
+    ],
+    "recommended_optimal_tris": 72000,
+    "max_draw_calls": 18,
+    "max_glb_mb": 18.0,
+    "terrain_seam_rule": "Bắt buộc giữ tên mesh chứa chuỗi TERRAIN (TERRAIN_MB_DN_DONG_NGHE_VALLEY) và khóa cứng cao độ các đỉnh biên khớp 0.000 m với lưới T_W01_S02."
+  },
+  "reference_sources": [
+    {
+      "title": "Quyết định 4107/QĐ-UBND năm 2026 của UBND TP. Đà Nẵng – Thông số công trình Hồ chứa nước Đồng Nghệ",
+      "url": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Quyet-dinh-4107-QD-UBND-2026-ke-hoach-phong-chong-thien-tai-Da-Nang-2026-2030-725675.aspx",
+      "verified_facts": "Xây dựng năm 1998, nâng cấp sửa chữa năm 2012; tổng dung tích 17,17 triệu m³; tưới thiết kế 1.500 ha nông nghiệp, tạo mặt nước phục vụ đua thuyền và phòng lũ hạ du."
+    },
+    {
+      "title": "Tạp chí Khoa học & Công nghệ Đại học Đà Nẵng (JST-UD) – Thông số kỹ thuật cao trình Hồ Đồng Nghệ & Hồ Hòa Trung",
+      "url": "https://jst-ud.vn/jst-ud/article/download/1174/1174/5268",
+      "verified_facts": "Hồ Đồng Nghệ: MNDBT +33,30 m, MNC +20,80 m, MNDGC +35,62 m, dung tích toàn bộ 17,17 triệu m³, cao trình đỉnh đập +37,65 m."
+    },
+    {
+      "title": "Viện Khoa học Thủy lợi Việt Nam (VAWR) – Diện tích lưu vực và dung tích hiệu dụng Hồ Đồng Nghệ",
+      "url": "https://vawr.org.vn/images/file/Dao%20tao/2018/Toan%20van%20LA%20(Nguyen%20Thi%20Kim%20Dung).pdf",
+      "verified_facts": "Diện tích lưu vực 28 km², dung tích hiệu dụng 16,50 triệu m³."
+    },
+    {
+      "title": "Kỷ yếu Khoa học Công nghệ Đà Nẵng – Thông số ngưỡng tràn thực dụng 70 m Hồ Đồng Nghệ",
+      "url": "https://startupdanang.vn/uploads/files/20221205%20KY-YEU-2021%2016X24%20trang%20doi.pdf",
+      "verified_facts": "Đoạn ngưỡng tràn thực dụng hiện trạng dài 70 m, hai bên vai tràn bố trí nhà vận hành điều tiết nước."
+    },
+    {
+      "title": "Đồ án Quy hoạch phân khu TL 1/2000 Khu du lịch Khu vực hồ Đồng Nghệ (562,6 ha)",
+      "url": "https://dff.vn/da-nang-de-xuat-quy-hoach-khu-du-lich-ho-dong-nghe-hon-560-ha-p1782187470552.html",
+      "verified_facts": "Quy mô 562,6 ha gồm 6 phân khu chức năng: thể thao mặt nước & bảo tồn lòng hồ 241,4 ha, sinh thái mạo hiểm 125,6 ha, giải trí hội nghị 99,6 ha, vườn bách thảo 38,6 ha, di tích Căn cứ Huyện ủy Hòa Vang 34,1 ha, nông nghiệp sinh thái 23,3 ha."
+    },
+    {
+      "title": "Cổng thông tin Du lịch Đà Nẵng – Khu du lịch Đồng Xanh – Đồng Nghệ (2,4 km² mặt nước)",
+      "url": "https://danangxanh.vn/ho-tro-dich-vu-du-lich/khu-du-lich-dong-xanh-dong-nghe-894.html",
+      "verified_facts": "Đập ngăn nước phủ cỏ xanh và lòng hồ diện tích mặt nước 2,4 km² tại thôn Phước Sơn, xã Hòa Khương."
+    }
+  ]
+}

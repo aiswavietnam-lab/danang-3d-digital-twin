@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_12_HAIVAN_SONTRA_ECOLOGY",
+  "worker_id": "lt06_8f3a",
+  "landmark_id": "intercontinental_son_tra",
+  "official_name": "Quần Thể InterContinental Danang Sun Peninsula Resort (Vịnh Bãi Bắc, Sơn Trà)",
+  "category": "bana_sontra_haivan",
+  "downstream_hero_task_id": "HERO_1TO1_INTERCONTINENTAL_SON_TRA",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+  "glb_rel": "landmarks/intercontinental_son_tra.glb",
+  "wgs84": {
+    "lat": 16.1195,
+    "lon": 108.3035,
+    "ground_elevation_asl_m": 211.29,
+    "datum": "WGS84 / Terrarium DEM Z13"
+  },
+  "world_anchor_gltf": {
+    "tile_id": "T_E02_N00",
+    "x": 16416.94,
+    "y": 211.29,
+    "z": -1614.19,
+    "local_origin_rule": "Local Origin (0,0,0) tại trục trung tâm ga cáp treo Nam Trâm / khối sảnh chính bám sườn đồi vịnh Bãi Bắc, min_y ∈ [-1.00, 0.00] m, Y-up glTF 2.0",
+    "orientation_bearing_deg": 38.0,
+    "gltf_rotation_y_rad": -2.478,
+    "cutout_radius_m": 240.0
+  },
+  "dimensions_real_m": {
+    "hero_footprint_span_m": [
+      420.0,
+      310.0
+    ],
+    "max_single_building_height_m": 32.0,
+    "total_resort_estate_area_ha": 39.0,
+    "private_crescent_beach_length_m": 700.0,
+    "citron_non_la_terrace_altitude_asl_m": 100.0,
+    "citron_inverted_cone_diameter_m": 5.2,
+    "nam_tram_funicular_track_length_m": 195.0,
+    "long_bar_pavilion_length_m": 50.0,
+    "long_infinity_pool_length_m": 50.0,
+    "long_pool_width_m": 15.0,
+    "la_maison_1888_mansion_span_m": [
+      34.0,
+      22.0
+    ],
+    "typical_pavilion_wing_span_m": [
+      48.0,
+      16.0
+    ]
+  },
+  "stories_or_spans": {
+    "structure_type": "Quần thể nghỉ dưỡng sinh thái 5 sao giật 4 tầng địa hình (Heaven - Sky - Earth - Sea) thiết kế bởi KTS Bill Bensley (khai trương 06/2012)",
+    "terraced_levels_count": 4,
+    "terraced_levels_names": [
+      "Heaven (Thiên Đường - Sảnh đón cung đình & Nhà hàng Citron bàn Nón Lá lơ lửng cao ~100m)",
+      "Sky (Bầu Trời - Dãy phòng suite cánh cung & Outsider Gallery)",
+      "Earth (Mặt Đất - Biệt thự La Maison 1888 Pháp cổ & khối hội nghị The Summit)",
+      "Sea (Biển Cả - L_O_N_G Bar 50m, hồ bơi vô cực L_O_N_G Pool 50m, Barefoot & các biệt thự ghềnh đá Bãi Bắc)"
+    ],
+    "total_keys_rooms_villas": 201,
+    "room_categories_count": 15,
+    "inclined_funicular_lines": 1,
+    "individual_building_stories": "1 đến 3 tầng mỗi khối pavilion để ẩn dưới tán rừng nguyên sinh Sơn Trà"
+  },
+  "site_plan_footprint": {
+    "plan_geometry": "Mặt bằng hình quạt giật cấp bậc thang bám sườn thung lũng dốc hướng Đông Bắc (bearing 38°) nhìn ra vòng cung cát trắng dài 700m của vịnh Bãi Bắc; trục xương sống trung tâm là tuyến đường ray cáp treo nghiêng Nam Trâm kết nối thẳng từ tầng Heaven xuống tầng Sea",
+    "sub_anchors": [
+      {
+        "name": "Heaven_Citron_Non_La_Terrace",
+        "role": "Tầng Thiên Đường: Sảnh đón mái đao & ban công Nón Lá ngược nhà hàng Citron",
+        "wgs84": {
+          "lat": 16.11905,
+          "lon": 108.30315,
+          "elevation_asl_m": 226.5
+        },
+        "gltf_xyz": {
+          "x": 16379.51,
+          "y": 226.5,
+          "z": -1564.09
+        },
+        "tile_id": "T_E02_N00"
+      },
+      {
+        "name": "Nam_Tram_Funicular_Spine_Mid",
+        "role": "Tâm tuyến tàu leo núi Nam Trâm nối 4 tầng Heaven-Sky-Earth-Sea (Master Anchor)",
+        "wgs84": {
+          "lat": 16.1195,
+          "lon": 108.3035,
+          "elevation_asl_m": 211.29
+        },
+        "gltf_xyz": {
+          "x": 16416.94,
+          "y": 211.29,
+          "z": -1614.19
+        },
+        "tile_id": "T_E02_N00"
+      },
+      {
+        "name": "La_Maison_1888_Earth_Level",
+        "role": "Tầng Mặt Đất: Dinh thự Pháp cổ La Maison 1888 (1 sao Michelin)",
+        "wgs84": {
+          "lat": 16.11995,
+          "lon": 108.30392,
+          "elevation_asl_m": 198.4
+        },
+        "gltf_xyz": {
+          "x": 16461.86,
+          "y": 198.4,
+          "z": -1664.29
+        },
+        "tile_id": "T_E02_N00"
+      },
+      {
+        "name": "Sea_Level_Long_Bar_And_Pool",
+        "role": "Tầng Biển Cả: Quầy L_O_N_G Bar dài 50m & hồ bơi vô cực L_O_N_G Pool 50m",
+        "wgs84": {
+          "lat": 16.12048,
+          "lon": 108.30435,
+          "elevation_asl_m": 184.2
+        },
+        "gltf_xyz": {
+          "x": 16507.85,
+          "y": 184.2,
+          "z": -1723.29
+        },
+        "tile_id": "T_E02_N00"
+      }
+    ],
+    "ecology_context": "Nằm trong vùng đệm bảo tồn bán đảo Sơn Trà với thảm rừng nhiệt đới rậm rạp bao quanh từng mái ngói, hành lang sinh thái tự nhiên của Voọc chà vá chân nâu (Pygathrix nemaeus), khỉ vàng và hơn 100 loài chim"
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_yin_yang_glazed_dark_roof_tile",
+      "part_usage": "Hệ mái ngói âm dương nhiều tầng chồng diềm uốn cong đầu đao kiểu cung đình Huế & chùa cổ Bắc Bộ",
+      "base_color_hex": "#26282B",
+      "secondary_variation_hex": "#3C4045",
+      "roughness": 0.54,
+      "metallic": 0.06,
+      "normal_detail": "Sóng ngói ống âm dương xếp khít, diềm mái chạm hoa văn gốm xám than"
+    },
+    {
+      "material_id": "mat_bensley_white_temple_stucco",
+      "part_usage": "Tường hồi vôi trắng, hàng cột tròn L_O_N_G Bar, vòm cuốn La Maison 1888 và lan can con tiện",
+      "base_color_hex": "#F4F1EA",
+      "secondary_variation_hex": "#DED8CC",
+      "roughness": 0.72,
+      "metallic": 0.0,
+      "normal_detail": "Vữa trát mịn trắng kem tương phản mạnh Âm-Dương với khung gỗ đen"
+    },
+    {
+      "material_id": "mat_black_lacquered_timber",
+      "part_usage": "Hệ cột kèo gỗ, lam chớp cửa Hội An, viền mái đao và cabin tàu gỗ Nam Trâm",
+      "base_color_hex": "#1B1A18",
+      "secondary_variation_hex": "#3A2E25",
+      "roughness": 0.36,
+      "metallic": 0.05,
+      "normal_detail": "Gỗ sơn mài đen bóng mờ phong cách truyền thống Á Đông"
+    },
+    {
+      "material_id": "mat_citron_non_la_bamboo_ochre",
+      "part_usage": "5 cụm bàn ăn hình Nón Lá lật ngược vươn ra ngoài sườn núi tại nhà hàng Citron và điểm nhấn nội thất vàng chanh",
+      "base_color_hex": "#D8B36A",
+      "secondary_variation_hex": "#C5D93D",
+      "roughness": 0.64,
+      "metallic": 0.0,
+      "normal_detail": "Nan tre đan đồng tâm hình nón đường kính 5.2m kèm đệm ghế xanh chanh - vàng đặc trưng Citron"
+    },
+    {
+      "material_id": "mat_emerald_pool_and_bay_stone",
+      "part_usage": "Mặt nước hồ bơi vô cực L_O_N_G Pool 50m và kè đá tảng granite tự nhiên ven ghềnh Bãi Bắc",
+      "base_color_hex": "#1B7F79",
+      "secondary_variation_hex": "#8E877D",
+      "roughness": 0.14,
+      "metallic": 0.05,
+      "normal_detail": "Mặt nước xanh ngọc lục bảo phản chiếu mái đao và đá tảng tự nhiên ven biển"
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_regime": "Chiếu sáng nghỉ dưỡng sinh thái ấm áp, kiểm soát chống ô nhiễm ánh sáng lên tán rừng Voọc chà vá chân nâu (chỉ hắt ấm dưới hiên mái và đèn lồng Hội An)",
+    "active_emissive_elements": [
+      {
+        "element": "Đèn lồng lụa Hội An & đèn hắt ấm dưới 5 phễu Nón Lá ngược nhà hàng Citron",
+        "color_hex": "#FFB84D",
+        "kelvin": 2400,
+        "emissive_intensity": 2.3,
+        "placement": "Tầng Heaven (y_local=+14m..+24m) tạo chuỗi nón sáng vàng ấm lơ lửng giữa sườn núi đêm"
+      },
+      {
+        "element": "Đèn khung cửa vòm Pháp cổ La Maison 1888 và dãy phòng cánh cung Sky/Earth",
+        "color_hex": "#FFD699",
+        "kelvin": 2700,
+        "emissive_intensity": 1.6,
+        "placement": "Các dãy cửa sổ song gỗ chia tầng giật cấp dọc sườn đồi hướng Đông Bắc"
+      },
+      {
+        "element": "Đèn âm nước xanh ngọc L_O_N_G Pool 50m và đường ray cáp Nam Trâm",
+        "color_hex": "#4FD1C5",
+        "kelvin": 4200,
+        "emissive_intensity": 1.8,
+        "placement": "Tầng Sea và dải đèn dẫn hướng thấp dọc cầu cạn cáp treo Nam Trâm dài 195m"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "Heaven_Reception_And_Citron_NonLa_Pavilions",
+      "target_tris": [
+        8500,
+        16000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -85.0,
+          85.0
+        ],
+        "y": [
+          10.0,
+          32.0
+        ],
+        "z": [
+          45.0,
+          145.0
+        ]
+      },
+      "description": "Cụm sảnh đón mái chồng diềm cung đình và nhà hàng Citron với 5 đài ngắm cảnh hình Nón Lá ngược đường kính 5.2m vươn khỏi vách đồi"
+    },
+    {
+      "part_name": "Nam_Tram_Funicular_Track_And_Cabin",
+      "target_tris": [
+        3500,
+        6500
+      ],
+      "local_bbox_m": {
+        "x": [
+          -12.0,
+          12.0
+        ],
+        "y": [
+          -1.0,
+          22.0
+        ],
+        "z": [
+          -95.0,
+          95.0
+        ]
+      },
+      "description": "Hệ dầm cầu cạn nghiêng theo sườn dốc dài 195m, 4 trạm dừng gỗ mái ngói và 2 cabin tàu gỗ hình thuyền Nam Trâm"
+    },
+    {
+      "part_name": "Sky_And_Earth_Terraced_Wings_LaMaison1888",
+      "target_tris": [
+        11000,
+        24000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -190.0,
+          190.0
+        ],
+        "y": [
+          -0.5,
+          20.0
+        ],
+        "z": [
+          -45.0,
+          65.0
+        ]
+      },
+      "description": "Các dãy khối phòng nghỉ 2-3 tầng đen-trắng bám đường đồng mức và dinh thự Pháp cổ La Maison 1888 mái vòm trắng"
+    },
+    {
+      "part_name": "Sea_Level_LongBar_50mPool_And_Rock_Villas",
+      "target_tris": [
+        7500,
+        15000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -210.0,
+          210.0
+        ],
+        "y": [
+          -1.0,
+          11.0
+        ],
+        "z": [
+          -155.0,
+          -45.0
+        ]
+      },
+      "description": "Khối L_O_N_G Bar dài 50m hàng cột trắng, hồ bơi vô cực L_O_N_G Pool 50m×15m, các biệt thự ghềnh đá Bãi Bắc và bậc thềm cảnh quan"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "InterContinental Danang Official Highlights PDF (Tông đen-trắng Âm Dương Bill Bensley, bàn Nón Lá Citron cao 100m, L_O_N_G Bar dài 50m, Voọc chà vá chân nâu)",
+      "url": "https://www.danang.intercontinental.com/wp-content/uploads/2025/09/IC-Danang-Resort-Highlights-VN-0925.pdf"
+    },
+    {
+      "title": "Cẩm nang InterContinental Đà Nẵng (Quy mô 39 ha, bãi biển riêng 700m tại vịnh Bãi Bắc, 201 phòng/suite/biệt thự chia 15 hạng, mở cửa 06/2012)",
+      "url": "https://intercontinentaldanang.com.vn/cam-nang/intercontinental-da-nang-cua-ai-may-sao/"
+    },
+    {
+      "title": "Danang Fantasticity - InterContinental Danang Sun Peninsula Resort (Bãi Bắc Sơn Trà, thiết kế Bill Bensley)",
+      "url": "https://danangfantasticity.com/intercontinental-danang-sun-peninsula-resort-4"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project_name": "DANANG_3D_DIGITAL_TWIN",
-  "updated_at_utc": "2026-12-09T06:26:23.892210+00:00",
+  "updated_at_utc": "2026-12-09T07:57:52.206227+00:00",
   "total_tasks": 70,
   "tasks": [
     {
@@ -125,7 +125,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Cầu Rồng (Sông Hàn)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 1,
       "depends_on": [
         "DATA_01_BRIDGES_WATERFRONT"
@@ -155,7 +155,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Cầu Trần Thị Lý",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 1,
       "depends_on": [
         "DATA_01_BRIDGES_WATERFRONT"
@@ -605,7 +605,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Trục Bạch Đằng – Trần Phú – Cầu Rồng (Hải Châu)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_BACH_DANG",
@@ -1189,7 +1189,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "DATA_RESEARCH_1TO1",
       "title": "Thu thập hồ sơ 1:1 trục Hải Châu cốt lõi (Bạch Đằng, Trần Phú, Lê Duẩn, Cầu Tiên Sơn, Filmore, SVĐ Hòa Xuân)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 1,
       "depends_on": [],
       "target_ids": [
@@ -1218,7 +1218,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "DATA_RESEARCH_1TO1",
       "title": "Thu thập hồ sơ 1:1 trục Sơn Trà – An Hải (Võ Nguyên Giáp, Phạm Văn Đồng, Hilton/Azura, Công viên Biển Đông)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 1,
       "depends_on": [],
       "target_ids": [
@@ -1245,7 +1245,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "DATA_RESEARCH_1TO1",
       "title": "Thu thập hồ sơ 1:1 dải resort Ngũ Hành Sơn (Furama – Ariyana, Chùa Quán Thế Âm, dải Trường Sa – Non Nước)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 1,
       "depends_on": [],
       "target_ids": [
@@ -1272,7 +1272,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "DATA_RESEARCH_1TO1",
       "title": "Thu thập hồ sơ 1:1 Thanh Khê – Liên Chiểu (Nút giao Ngã Ba Huế, Ga Đà Nẵng – Chợ Cồn, KCN Hòa Khánh)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 1,
       "depends_on": [],
       "target_ids": [
@@ -1299,7 +1299,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "DATA_RESEARCH_1TO1",
       "title": "Thu thập hồ sơ 1:1 sinh thái Bà Nà – Hòa Vang (Núi Thần Tài, Hồ Hòa Trung, Thung lũng Đồng Nghệ)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 1,
       "depends_on": [],
       "target_ids": [
@@ -1326,7 +1326,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "DATA_RESEARCH_1TO1",
       "title": "Thu thập hồ sơ 1:1 sinh thái Đèo Hải Vân & Sơn Trà (Cầu Vòm Đồn Cả, Hầm Hải Vân cửa Nam, InterContinental Bãi Bắc, Đỉnh Bàn Cờ)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 1,
       "depends_on": [],
       "target_ids": [
@@ -1355,7 +1355,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Nút Giao Khác Mức Ngã Ba Huế (3 Tầng)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_10_THANH_KHE_LIEN_CHIEU_BAY"
@@ -1385,7 +1385,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Cầu Tiên Sơn (Sông Hàn – Hải Châu / Ngũ Hành Sơn)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_07_HAI_CHAU_CORE_STREETS"
@@ -1415,7 +1415,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Cầu Vòm Đồn Cả & Đường Sắt Đèo Hải Vân",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_12_HAIVAN_SONTRA_ECOLOGY"
@@ -1445,7 +1445,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Quần Thể InterContinental Danang Sun Peninsula (Bãi Bắc)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_12_HAIVAN_SONTRA_ECOLOGY"
@@ -1475,7 +1475,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Đỉnh Bàn Cờ & Trạm Rada 29 Sơn Trà",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_12_HAIVAN_SONTRA_ECOLOGY"
@@ -1505,7 +1505,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Cụm Furama Resort & Cung Hội Nghị Ariyana Đà Nẵng",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_09_NGU_HANH_SON_COAST_RESORTS"
@@ -1535,7 +1535,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Tổ Hợp Hilton Danang & Tháp Azura 34 Tầng",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_08_SON_TRA_AN_HAI_STREETS"
@@ -1565,7 +1565,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Tổ Hợp The Filmore & The Royal Bạch Đằng",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_07_HAI_CHAU_CORE_STREETS"
@@ -1595,7 +1595,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Sân Vận Động Hòa Xuân (20.500 Chỗ) & Khu Thể Thao",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_07_HAI_CHAU_CORE_STREETS"
@@ -1625,7 +1625,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Ga Đường Sắt Đà Nẵng & Khu Thương Mại Chợ Cồn",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_10_THANH_KHE_LIEN_CHIEU_BAY"
@@ -1655,7 +1655,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Cửa Nam Hầm Đường Bộ Hải Vân 1 & 2 (Hòa Hiệp Bắc)",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_12_HAIVAN_SONTRA_ECOLOGY"
@@ -1685,7 +1685,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Khu Du Lịch Núi Thần Tài & Công Viên Nước Khoáng Nóng",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_11_BANA_HOAVANG_ECOLOGY"
@@ -1715,7 +1715,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Chùa Quán Thế Âm & Bảo Tàng Phật Giáo Ngũ Hành Sơn",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_09_NGU_HANH_SON_COAST_RESORTS"
@@ -1745,7 +1745,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "LANDMARK_3D_HERO",
       "title": "Dựng mô hình PBR 1:1: Công Viên Biển Đông – Tượng Mẹ Âu Cơ & Quảng Trường Biển",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [
         "DATA_08_SON_TRA_AN_HAI_STREETS"
@@ -1775,7 +1775,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Khu Phố Tây An Thượng – Bãi Tắm Mỹ An",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_AN_THUONG_PHOBIEN",
@@ -1804,7 +1804,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Cụm Đô Thị Thuận Phước Tây – Đường Như Nguyệt",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_THUAN_PHUOC_WEST",
@@ -1833,7 +1833,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Vịnh Bãi Bắc Sơn Trà – InterContinental Peninsula",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_SON_TRA_BAI_BAC",
@@ -1862,7 +1862,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Mũi Nghê – Cực Đông Bán Đảo Sơn Trà",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_SON_TRA_MUI_NGHE",
@@ -1891,7 +1891,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Khu Đô Thị Cầu Cẩm Lệ – Cách Mạng Tháng Tám",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_CAM_LE_BRIDGE",
@@ -1920,7 +1920,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Khu Công Nghệ Cao & Cụm Đô Thị Hòa Khánh",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_HOA_KHANH_TECH",
@@ -1949,7 +1949,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Hồ Hòa Trung – Thảo Nguyên Xanh Hòa Liên",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_HOA_TRUNG_LAKE",
@@ -1978,7 +1978,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Thung Lũng Hồ Đồng Nghệ – Hòa Khương",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_DONG_NGHE_VALLEY",
@@ -2007,7 +2007,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Cua Tay Áo Đèo Hải Vân Bắc & Cầu Vòm Đồn Cả",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_HAI_VAN_NORTH_CURVE",
@@ -2036,7 +2036,7 @@
       "phase": "PHASE_1_1TO1_REFINEMENT",
       "lane": "TILE_LOD3_MICROBLOCK",
       "title": "Tinh chỉnh 1:1 tiểu khu Công Viên Ven Sông Thăng Long – Cầu Hòa Xuân",
-      "status": "pending",
+      "status": "ready_for_qa",
       "priority": 2,
       "depends_on": [],
       "block_id": "MB_DN_THANG_LONG_RIVERWALK",

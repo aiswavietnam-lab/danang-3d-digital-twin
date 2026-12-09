@@ -1,0 +1,455 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_08_SON_TRA_AN_HAI_STREETS",
+  "worker_id": "lt02_8f3a",
+  "landmark_id": "son_tra_an_hai_streets",
+  "target_id": "son_tra_an_hai_streets",
+  "official_name": "Mạng Lưới Trục Đại Lộ Sơn Trà – An Hải (Võ Nguyên Giáp – Phạm Văn Đồng – Võ Văn Kiệt – Ngô Quyền – Trần Hưng Đạo)",
+  "category": "urban_arterial_corridors",
+  "tile_id": "T_E01_N00",
+  "covered_tiles": [
+    "T_E01_N00",
+    "T_E01_S01"
+  ],
+  "wgs84": {
+    "lat": 16.0687,
+    "lon": 108.2391,
+    "corridor_bbox": {
+      "lat_min": 16.0518,
+      "lat_max": 16.1062,
+      "lon_min": 108.2255,
+      "lon_max": 108.2475
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 9529.31,
+    "y": 6.45,
+    "z": 4040.53,
+    "ground_y": 6.45,
+    "tile_id": "T_E01_N00",
+    "crs_origin_wgs84": [
+      16.105,
+      108.15
+    ]
+  },
+  "dimensions_real_m": {
+    "corridor_extent_ew_m": 2350.0,
+    "corridor_extent_ns_m": 6050.0,
+    "vo_nguyen_giap": {
+      "total_length_m": 8090.0,
+      "son_tra_an_hai_segment_length_m": 3420.0,
+      "right_of_way_width_m": 48.0,
+      "carriageway_width_m": 30.0,
+      "carriageway_configuration": "2x15.0m tại đoạn trung tâm Công viên Biển Đông (Phạm Văn Đồng - Võ Văn Kiệt); 15.0m-21.0m tại đoạn tiêu chuẩn",
+      "sidewalk_width_each_m": 9.0,
+      "intersections_count": 22
+    },
+    "pham_van_dong": {
+      "total_length_m": 1600.0,
+      "right_of_way_width_m": 56.0,
+      "min_clear_width_m": 48.0,
+      "lanes_total": 8,
+      "carriageway_each_side_m": 16.0,
+      "central_median_width_m": 6.0,
+      "sidewalk_width_each_m": 9.0
+    },
+    "vo_van_kiet": {
+      "total_length_m": 1670.0,
+      "ngo_quyen_to_sea_segment_m": 1240.0,
+      "right_of_way_width_m": 47.0,
+      "lanes_total": 8,
+      "carriageway_each_side_m": 14.0,
+      "central_median_width_m": 5.0,
+      "sidewalk_width_each_m": 7.0
+    },
+    "ngo_quyen": {
+      "total_length_m": 6200.0,
+      "combined_ngo_quyen_ngu_hanh_son_m": 7841.0,
+      "right_of_way_width_m": 48.0,
+      "central_median_width_m": 2.0,
+      "main_auto_carriageway_each_m": 10.5,
+      "outer_separator_each_m": 2.0,
+      "service_frontage_road_each_m": 6.0,
+      "sidewalk_width_each_m": 4.5
+    },
+    "tran_hung_dao": {
+      "total_length_m": 5400.0,
+      "an_hai_core_segment_m": 2250.0,
+      "right_of_way_width_m": 27.0,
+      "carriageway_width_m": 15.0,
+      "east_sidewalk_width_m": 5.0,
+      "riverwalk_promenade_width_m": 12.0,
+      "cau_tinh_yeu_pier_length_m": 68.0,
+      "cau_tinh_yeu_pier_width_m": 6.0
+    }
+  },
+  "stories_or_spans": {
+    "corridor_count": 5,
+    "grade_type": "Đường đô thị đồng mức kết nối 2 đầu cầu lớn (Cầu Sông Hàn, Cầu Rồng) và quảng trường biển",
+    "frontage_building_profile": {
+      "vo_nguyen_giap_hotel_wall_floors": "20-57 tầng (cao 72m - 196m: Wyndham Soleil, Times Square, Sala, Nalod, À La Carte, Chicland)",
+      "pham_van_dong_commercial_floors": "5-28 tầng (khách sạn biển, nhà hàng hải sản, dịch vụ du lịch)",
+      "tran_hung_dao_riverfront_floors": "4-36 tầng (Azura 34 tầng, Meliá Vinpearl Riverfront 36 tầng, Wink Riverside 25 tầng, shophouse 3-5 tầng)",
+      "ngo_quyen_arterial_floors": "3-9 tầng (Vincom Plaza 910A Ngô Quyền cao 32.95m, nhà phố thương mại)"
+    },
+    "elevation_dem_profile_m": {
+      "riverbank_tran_hung_dao_y_m": [
+        2.2,
+        8.86
+      ],
+      "ngo_quyen_ridge_y_m": [
+        6.5,
+        9.2
+      ],
+      "pham_van_dong_axis_y_m": [
+        9.9,
+        4.5
+      ],
+      "vo_nguyen_giap_coastal_crest_y_m": [
+        4.5,
+        9.17
+      ],
+      "beach_sand_toe_y_m": [
+        0.04,
+        1.8
+      ]
+    }
+  },
+  "orientation_and_centerlines_gltf": [
+    {
+      "street_id": "vo_nguyen_giap",
+      "name": "Đại lộ Võ Nguyên Giáp (Trục Ven Biển Hoàng Sa – Trường Sa)",
+      "bearing_clockwise_from_north_deg": 180.0,
+      "gltf_rotation_y_deg": -90.0,
+      "waypoints": [
+        {
+          "label": "Ngã 3 Hoàng Sa – Nguyễn Huy Chương",
+          "lat": 16.0858,
+          "lon": 108.2464,
+          "x": 10310.05,
+          "y": 5.1,
+          "z": 2137.23,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Nút giao Phạm Văn Đồng – Công viên Biển Đông",
+          "lat": 16.0668,
+          "lon": 108.2463,
+          "x": 10299.36,
+          "y": 4.2,
+          "z": 4252.0,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Nút giao Võ Văn Kiệt – Bãi tắm Mỹ Khê",
+          "lat": 16.0612,
+          "lon": 108.2458,
+          "x": 10245.88,
+          "y": 6.6,
+          "z": 4875.26,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Nút giao Nguyễn Văn Thoại (Phố Tây An Thượng)",
+          "lat": 16.0552,
+          "lon": 108.2464,
+          "x": 10310.05,
+          "y": 7.3,
+          "z": 5543.02,
+          "tile_id": "T_E01_S01"
+        },
+        {
+          "label": "Ngã 3 Trường Sa – Minh Mạng (Điểm cuối toàn tuyến)",
+          "lat": 16.0218,
+          "lon": 108.2543,
+          "x": 11154.96,
+          "y": 4.8,
+          "z": 9259.84,
+          "tile_id": "T_E01_S01"
+        }
+      ]
+    },
+    {
+      "street_id": "pham_van_dong",
+      "name": "Đại lộ Phạm Văn Đồng (Trục Cầu Sông Hàn – Công Viên Biển Đông)",
+      "bearing_clockwise_from_north_deg": 105.36,
+      "gltf_rotation_y_deg": -15.36,
+      "chord_length_gltf_m": 1597.11,
+      "waypoints": [
+        {
+          "label": "Vòng xuyến Ngô Quyền – Đông Cầu Sông Hàn",
+          "lat": 16.0706,
+          "lon": 108.2319,
+          "x": 8759.27,
+          "y": 7.1,
+          "z": 3829.06,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Quảng trường Công viên Biển Đông – Võ Nguyên Giáp",
+          "lat": 16.0668,
+          "lon": 108.2463,
+          "x": 10299.36,
+          "y": 4.2,
+          "z": 4252.0,
+          "tile_id": "T_E01_N00"
+        }
+      ]
+    },
+    {
+      "street_id": "vo_van_kiet",
+      "name": "Đại lộ Võ Văn Kiệt (Trục Cầu Rồng – Biển Mỹ Khê)",
+      "bearing_clockwise_from_north_deg": 90.38,
+      "gltf_rotation_y_deg": -0.38,
+      "chord_length_gltf_m": 1668.47,
+      "waypoints": [
+        {
+          "label": "Đầu Đông Cầu Rồng – Nút Trần Hưng Đạo",
+          "lat": 16.0613,
+          "lon": 108.2302,
+          "x": 8577.45,
+          "y": 8.5,
+          "z": 4864.13,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Nút giao Ngô Quyền – Võ Văn Kiệt",
+          "lat": 16.0613,
+          "lon": 108.2342,
+          "x": 9005.25,
+          "y": 8.8,
+          "z": 4864.13,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Nút giao Võ Nguyên Giáp – Bãi biển Mỹ Khê",
+          "lat": 16.0612,
+          "lon": 108.2458,
+          "x": 10245.88,
+          "y": 6.6,
+          "z": 4875.26,
+          "tile_id": "T_E01_N00"
+        }
+      ]
+    },
+    {
+      "street_id": "ngo_quyen",
+      "name": "Trục Ngô Quyền (Hành Lang Vận Tải Cảng Tiên Sa – Ngũ Hành Sơn)",
+      "bearing_clockwise_from_north_deg": 179.79,
+      "gltf_rotation_y_deg": -89.79,
+      "waypoints": [
+        {
+          "label": "Nút giao Yết Kiêu (Thọ Quang – Cảng Tiên Sa)",
+          "lat": 16.1062,
+          "lon": 108.2366,
+          "x": 9261.94,
+          "y": 3.2,
+          "z": -133.58,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Vòng xuyến Đông Cầu Sông Hàn – Vincom Plaza",
+          "lat": 16.0706,
+          "lon": 108.2319,
+          "x": 8759.27,
+          "y": 7.1,
+          "z": 3829.06,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Ngã 3 Nguyễn Văn Thoại – Đường Ngũ Hành Sơn",
+          "lat": 16.0543,
+          "lon": 108.2368,
+          "x": 9283.33,
+          "y": 7.8,
+          "z": 5643.18,
+          "tile_id": "T_E01_S01"
+        }
+      ]
+    },
+    {
+      "street_id": "tran_hung_dao",
+      "name": "Đường Trần Hưng Đạo & Tuyến Đi Bộ Bờ Đông Sông Hàn",
+      "bearing_clockwise_from_north_deg": 173.1,
+      "gltf_rotation_y_deg": -83.1,
+      "waypoints": [
+        {
+          "label": "Đoạn Nại Hiên Đông – Lê Văn Duyệt",
+          "lat": 16.0915,
+          "lon": 108.2255,
+          "x": 8074.78,
+          "y": 2.4,
+          "z": 1502.76,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Chân Cầu Sông Hàn – Tháp Azura (339 Trần Hưng Đạo)",
+          "lat": 16.0717,
+          "lon": 108.2289,
+          "x": 8438.41,
+          "y": 5.97,
+          "z": 3706.63,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Bến Du Thuyền DHC – Cầu Tình Yêu & Cá Chép Hóa Rồng",
+          "lat": 16.0628,
+          "lon": 108.2296,
+          "x": 8513.28,
+          "y": 4.8,
+          "z": 4697.18,
+          "tile_id": "T_E01_N00"
+        },
+        {
+          "label": "Nút Cầu Nguyễn Văn Trỗi – Trần Thị Lý",
+          "lat": 16.0518,
+          "lon": 108.2305,
+          "x": 8609.54,
+          "y": 5.2,
+          "z": 5921.4,
+          "tile_id": "T_E01_S01"
+        }
+      ]
+    }
+  ],
+  "materials_palette": [
+    {
+      "part": "asphalt_roadway_wear_course",
+      "material_type": "Bê tông nhựa nóng chặt polime (Hot-mix Asphalt)",
+      "base_color_hex": "#2F3237",
+      "roughness": 0.84,
+      "metallic": 0.0
+    },
+    {
+      "part": "thermoplastic_lane_markings",
+      "material_type": "Sơn dẻo nhiệt phản quang trắng & vàng phân làn",
+      "base_color_hex": "#F3F4F6",
+      "accent_yellow_hex": "#F2B705",
+      "roughness": 0.45,
+      "metallic": 0.0
+    },
+    {
+      "part": "coastal_promenade_granite_pavers",
+      "material_type": "Đá granite xám hồng Bình Định & gạch terrazzo vỉa hè Võ Nguyên Giáp – Trần Hưng Đạo",
+      "base_color_hex": "#B9B2A8",
+      "accent_red_terrazzo_hex": "#B55245",
+      "roughness": 0.68,
+      "metallic": 0.0
+    },
+    {
+      "part": "curbstone_and_median_edging",
+      "material_type": "Bó vỉa đá granite xám trắng & dải phân cách bê tông đúc sẵn",
+      "base_color_hex": "#D2D5D9",
+      "roughness": 0.72,
+      "metallic": 0.0
+    },
+    {
+      "part": "median_tropical_foliage",
+      "material_type": "Dừa biển Võ Nguyên Giáp, cọ/chà là cảnh quan Võ Văn Kiệt – Phạm Văn Đồng & thảm cỏ lá gừng",
+      "base_color_hex": "#3B6E38",
+      "palm_trunk_hex": "#7C6A56",
+      "roughness": 0.78,
+      "metallic": 0.0
+    },
+    {
+      "part": "han_river_seawall_balustrade",
+      "material_type": "Bờ kè đá hộc ốp granite xám & lan can inox/gang đúc dọc Trần Hưng Đạo",
+      "base_color_hex": "#8D939B",
+      "roughness": 0.42,
+      "metallic": 0.55
+    }
+  ],
+  "night_lighting_spec": {
+    "street_poles_arterial": {
+      "pole_height_m": 11.0,
+      "spacing_m": 32.0,
+      "arrangement": "Cần đôi đối xứng trên dải phân cách giữa (Phạm Văn Đồng, Võ Văn Kiệt, Ngô Quyền) và bố trí hai bên vỉa hè (Võ Nguyên Giáp)",
+      "color_temp_kelvin": 4000,
+      "emissive_hex": "#FFE6B3",
+      "intensity_nit": 18.0
+    },
+    "riverwalk_decorative_lanterns": {
+      "location": "Vỉa hè bờ Đông Trần Hưng Đạo & Cầu Tình Yêu (cột đèn lồng trái tim đỏ đặc trưng)",
+      "pole_height_m": 4.2,
+      "spacing_m": 12.0,
+      "color_temp_kelvin": 2700,
+      "emissive_hex": "#FF4D4D",
+      "warm_promenade_hex": "#FFD28A"
+    },
+    "coastal_hotel_spill_light": {
+      "location": "Dải mặt tiền khách sạn cao tầng đường Võ Nguyên Giáp & Phạm Văn Đồng",
+      "emissive_palette_hex": [
+        "#FFF0C8",
+        "#7AD7FF",
+        "#FFB86B"
+      ],
+      "active_hours_local": "18:00-05:30"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "VO_NGUYEN_GIAP_COASTAL_BOULEVARD",
+      "geometry_guide": "Dải mặt đường nhựa rộng 30m (2x15m tại khu quảng trường) bám cao độ DEM y=4.2..7.3m, kèm vỉa hè lát đá rộng 9m mỗi bên, rặng dừa biển cách đều 8-10m phía Đông giáp bãi cát Mỹ Khê – Phạm Văn Đồng.",
+      "target_microblocks": [
+        "MB_DN_MY_KHE",
+        "MB_DN_AN_THUONG_PHOBIEN"
+      ]
+    },
+    {
+      "part_name": "PHAM_VAN_DONG_8LANE_AXIS",
+      "geometry_guide": "Đại lộ thẳng tắp dài 1.600m phương vị 105.7°, lộ giới 48-56m, 8 làn xe chia đôi bởi dải phân cách xanh 6m ở giữa, kết nối trực tiếp từ nút vòng xuyến Đông Cầu Sông Hàn ra tâm tượng Mẹ Âu Cơ.",
+      "target_microblocks": [
+        "MB_DN_MY_KHE"
+      ]
+    },
+    {
+      "part_name": "VO_VAN_KIET_DRAGON_AXIS",
+      "geometry_guide": "Đại lộ thẳng từ đuôi Cầu Rồng qua Ngô Quyền ra biển Mỹ Khê, lộ giới 47m, 8 làn xe (2x4 làn), dải phân cách giữa 5m trồng chà là tầng cao và tiểu cảnh hoa.",
+      "target_microblocks": [
+        "MB_DN_TRAN_HUNG_DAO",
+        "MB_DN_AN_THUONG_PHOBIEN"
+      ]
+    },
+    {
+      "part_name": "NGO_QUYEN_6LANE_PLUS_FRONTAGE",
+      "geometry_guide": "Mặt cắt chuẩn 48.0m gồm 4 phần xe chạy tách biệt: dải phân cách giữa 2.0m + 2 lòng đường chính ô tô 2x10.5m + 2 dải phân cách biên 2x2.0m + 2 đường gom dân sinh 2x6.0m + 2 vỉa hè 2x4.5m.",
+      "target_microblocks": [
+        "MB_DN_TRAN_HUNG_DAO"
+      ]
+    },
+    {
+      "part_name": "TRAN_HUNG_DAO_RIVERWALK_AND_LOVE_PIER",
+      "geometry_guide": "Tuyến đường sát mép nước bờ Đông sông Hàn rộng 15m kèm hành lang đi bộ lát đá rộng 8-15m, kè đứng bê tông đá hộc cốt đỉnh +2.4..+4.8m, tích hợp sàn ngắm cảnh Cầu Tình Yêu vươn ra sông dài 68m rộng 6m.",
+      "target_microblocks": [
+        "MB_DN_TRAN_HUNG_DAO"
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Đà Nẵng gắn tên đường Đại tướng Võ Nguyên Giáp (dài 8.090m, quy mô 2x15m, lề 2x9m tại nút Phạm Văn Đồng & Võ Văn Kiệt) – VnExpress",
+      "url": "https://vnexpress.net/da-nang-gan-ten-duong-dai-tuong-vo-nguyen-giap-2930008.html"
+    },
+    {
+      "title": "Đà Nẵng chính thức có đường Võ Nguyên Giáp (8.090m, 22 điểm giao cắt) – Báo Tiền Phong",
+      "url": "https://tienphong.vn/da-nang-chinh-thuc-co-duong-vo-nguyen-giap-post666038.tpo"
+    },
+    {
+      "title": "Cải tạo trục đường Ngô Quyền - Ngũ Hành Sơn (dài 7.841m, rộng 48m: DPC giữa 2m, đường chính 2x10.5m, DPC biên 2x2m, đường gom 2x6m, vỉa hè 2x4.5m) – Báo Đà Nẵng",
+      "url": "https://baodanang.vn/cai-tao-truc-duong-ngo-quyen-ngu-hanh-son-bao-dam-phat-trien-kinh-te-va-an-toan-giao-thong-3176676.html"
+    },
+    {
+      "title": "Đường Phạm Văn Đồng Đà Nẵng (dài 1,6km, rộng 48-56m, 8 làn xe) – Danang43 & VOV",
+      "url": "https://danang43.edu.vn/tin-tuc/duong-pham-van-dong-da-nang-3138.html"
+    },
+    {
+      "title": "Đà Nẵng chỉnh trang dải phân cách trục Nguyễn Văn Linh – Võ Văn Kiệt & cây chà là cảnh quan – Báo Tin Tức (12/2026)",
+      "url": "https://baotintuc.vn/da-nang-hon-40-ty-dong-chinh-trang-cua-ngo-du-lich-post1409624.html"
+    },
+    {
+      "title": "Cầu Tình Yêu đường Trần Hưng Đạo (dài 68m, rộng 6m, bờ Đông sông Hàn) – Nomado Travel",
+      "url": "https://www.nomadotravel.app/vi/attractions/love-bridge-da-nang"
+    }
+  ]
+}

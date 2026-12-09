@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_12_HAIVAN_SONTRA_ECOLOGY",
+  "worker_id": "lt06_8f3a",
+  "landmark_id": "ham_hai_van_cua_nam",
+  "official_name": "Cửa Nam Hầm Đường Bộ Hải Vân 1 & 2 (Hòa Hiệp Bắc, Liên Chiểu)",
+  "category": "heritage_infra",
+  "downstream_hero_task_id": "HERO_1TO1_HAM_HAI_VAN_CUA_NAM",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+  "glb_rel": "landmarks/ham_hai_van_cua_nam.glb",
+  "wgs84": {
+    "lat": 16.1538,
+    "lon": 108.1225,
+    "ground_elevation_asl_m": 97.78,
+    "datum": "WGS84 / Terrarium DEM Z13"
+  },
+  "world_anchor_gltf": {
+    "tile_id": "T_E00_N01",
+    "x": -2941.15,
+    "y": 97.78,
+    "z": -5433.06,
+    "local_origin_rule": "Local Origin (0,0,0) tại tâm dải phân cách giữa 2 cửa ống hầm Hải Vân 1 & Hải Vân 2, min_y ∈ [-0.90, 0.00] m, Y-up glTF 2.0",
+    "orientation_bearing_deg": 162.0,
+    "gltf_rotation_y_rad": -0.314,
+    "cutout_radius_m": 140.0
+  },
+  "dimensions_real_m": {
+    "hero_footprint_span_m": [
+      280.0,
+      120.0
+    ],
+    "total_model_height_m": 24.0,
+    "tunnel_1_full_length_m": 6280.0,
+    "tunnel_2_full_length_m": 6297.0,
+    "south_approach_highway_full_m": 4000.0,
+    "parallel_tube_center_spacing_m": 30.0,
+    "tube_excavation_outer_width_m": 11.9,
+    "tube_carriageway_width_m": 9.75,
+    "tube_lane_ pavement_width_m": 8.5,
+    "vehicle_vertical_clearance_m": 7.5,
+    "horseshoe_arch_crown_height_m": 9.2,
+    "portal_canopy_projection_m": 18.0,
+    "slope_retaining_headwall_height_m": 24.0,
+    "operations_building_footprint_m": [
+      42.0,
+      18.0
+    ],
+    "operations_building_height_m": 11.5
+  },
+  "stories_or_spans": {
+    "structure_type": "Cụm cửa hầm đôi xuyên núi Hải Vân (2 ống hầm song song cách tim 30m) kèm tường chắn taluy bậc cấp, quảng trường phân làn, nhà điều hành - cứu hộ PCCC và cầu dẫn vượt thung lũng Nam Hải Vân",
+    "tunnel_tubes_count": 2,
+    "lanes_per_tube": 2,
+    "ventilation_and_service_galleries": "Hầm thông gió dài 1.810m (8.2m × 5.3m) và chuỗi hầm ngang cứu nạn nối hai ống hầm",
+    "operations_center_floors": 3,
+    "approach_viaduct_visible_spans": 4,
+    "commissioning_years": "Hầm Hải Vân 1 khánh thành 06/2005; Hầm Hải Vân 2 khánh thành 01/2021 (Tập đoàn Đèo Cả)"
+  },
+  "site_plan_footprint": {
+    "plan_geometry": "Hai cửa vòm bê tông móng ngựa vát nghiêng hướng Nam Đông Nam (162°) đâm xuyên vào vách núi Nam Hải Vân, cách tim 30.0m; phía trước là sân quảng trường bê tông nhựa rộng 75m chuyển tiếp sang cầu cạn đôi dẫn xuống đường tránh Nam Hải Vân - Tạ Quang Bửu",
+    "sub_anchors": [
+      {
+        "name": "Cua_Nam_Ham_Hai_Van_1_Dong",
+        "role": "Vòm cửa Nam ống hầm Hải Vân 1 (chiều lưu thông Bắc -> Nam)",
+        "wgs84": {
+          "lat": 16.15384,
+          "lon": 108.12263,
+          "elevation_asl_m": 98.1
+        },
+        "gltf_xyz": {
+          "x": -2927.24,
+          "y": 98.1,
+          "z": -5437.51
+        },
+        "tile_id": "T_E00_N01"
+      },
+      {
+        "name": "Cua_Nam_Ham_Hai_Van_2_Tay",
+        "role": "Vòm cửa Nam ống hầm Hải Vân 2 cách tim 30m (chiều lưu thông Nam -> Bắc)",
+        "wgs84": {
+          "lat": 16.15376,
+          "lon": 108.12237,
+          "elevation_asl_m": 98.1
+        },
+        "gltf_xyz": {
+          "x": -2955.05,
+          "y": 98.1,
+          "z": -5428.61
+        },
+        "tile_id": "T_E00_N01"
+      },
+      {
+        "name": "Trung_Tam_Dieu_Hanh_Cuu_Ho_Nam",
+        "role": "Nhà điều hành, trực cứu hộ cứu nạn & PCCC phía Đông quảng trường cửa hầm",
+        "wgs84": {
+          "lat": 16.15315,
+          "lon": 108.12295,
+          "elevation_asl_m": 95.4
+        },
+        "gltf_xyz": {
+          "x": -2893.02,
+          "y": 95.4,
+          "z": -5360.68
+        },
+        "tile_id": "T_E00_N01"
+      },
+      {
+        "name": "Cau_Dan_Nam_Hai_Van_Nhip_Dau",
+        "role": "Mố Bắc cầu dẫn đôi vượt suối Hòa Hiệp Bắc",
+        "wgs84": {
+          "lat": 16.1524,
+          "lon": 108.12275,
+          "elevation_asl_m": 91.2
+        },
+        "gltf_xyz": {
+          "x": -2914.41,
+          "y": 91.2,
+          "z": -5277.17
+        },
+        "tile_id": "T_E00_N01"
+      }
+    ],
+    "ecology_context": "Sườn núi dốc đứng Hòa Hiệp Bắc gia cố lưới thép neo đá và bệ phun bê tông giật 3 cấp, bao quanh bởi thảm rừng thông và keo lá tràm tái sinh chân đèo Hải Vân"
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_portal_architectural_concrete",
+      "part_usage": "Hai vành vòm móng ngựa cửa hầm 1 & 2, mái đua chống đá lở dài 18m và tường chắn taluy giật cấp",
+      "base_color_hex": "#CFCBC2",
+      "secondary_variation_hex": "#9E9B93",
+      "roughness": 0.76,
+      "metallic": 0.0,
+      "normal_detail": "Bê tông cốt thép đúc tại chỗ chia khe co giãn 3m, gờ biển tên chữ nổi đỏ/xanh dương"
+    },
+    {
+      "material_id": "mat_tunnel_interior_lining_pvc",
+      "part_usage": "Vỏ vòm bên trong cửa hầm (độ sâu mô phỏng 35m vào lòng núi) ốp tấm phản quang trắng ngà và quạt phản lực",
+      "base_color_hex": "#E6E4DC",
+      "secondary_variation_hex": "#232528",
+      "roughness": 0.42,
+      "metallic": 0.08,
+      "normal_detail": "Tấm ốp thành hầm sáng bóng tầm cao 4.5m, vòm đỉnh bê tông xám sẫm tạo chiều sâu hút thị giác"
+    },
+    {
+      "material_id": "mat_highway_asphalt_and_markings",
+      "part_usage": "Mặt đường nhựa 4 làn xe chia đôi, sân phân làn quảng trường cửa hầm và mặt cầu dẫn",
+      "base_color_hex": "#2F3237",
+      "secondary_variation_hex": "#F2C94C",
+      "roughness": 0.85,
+      "metallic": 0.0,
+      "normal_detail": "Bê tông nhựa hạt mịn kèm vạch kẻ phân làn trắng (#F5F7FA), vạch biên vàng và dải phân cách cứng New Jersey"
+    },
+    {
+      "material_id": "mat_deoca_ops_building_facade",
+      "part_usage": "Nhà điều hành trung tâm & trạm trực cứu hộ PCCC 3 tầng phía Đông sân hầm, bảng hiệu HẦM HẢI VÂN",
+      "base_color_hex": "#F0F2F5",
+      "secondary_variation_hex": "#1B5E91",
+      "roughness": 0.52,
+      "metallic": 0.15,
+      "normal_detail": "Tường sơn trắng xám kết hợp lam nhôm xanh dương Đèo Cả và kính phản quang xanh sẫm (#2B4C65)"
+    },
+    {
+      "material_id": "mat_shotcrete_rock_slope",
+      "part_usage": "Mái dốc taluy đá cắt giật cơ cao 24m phía trên đỉnh hai ống hầm",
+      "base_color_hex": "#7D7A72",
+      "secondary_variation_hex": "#4A6138",
+      "roughness": 0.92,
+      "metallic": 0.0,
+      "normal_detail": "Lưới ô vuông dầm neo bê tông cốt thép giữ mái đá xen các ô trồng cỏ chống xói mòn"
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_regime": "Chiếu sáng giao thông cường độ cao 24/7 ở ngưỡng thích nghi mắt cửa hầm (threshold zone) và đèn cao áp quảng trường dẫn",
+    "active_emissive_elements": [
+      {
+        "element": "Dãy đèn LED liên tục ngưỡng cửa hầm (Tunnel Threshold Luminaires) bên trong 2 ống hầm",
+        "color_hex": "#FFE099",
+        "kelvin": 3500,
+        "emissive_intensity": 3.6,
+        "placement": "Hai dải đèn chạy dọc trần vòm y_local=+7.8m sâu 35m trong cả 2 ống hầm tạo hiệu ứng miệng hầm phát sáng rực"
+      },
+      {
+        "element": "Đèn biển báo điện tử VMS cổng chào & đèn tín hiệu làn xanh/đỏ trên trán vòm hầm",
+        "color_hex": "#27AE60",
+        "kelvin": 5000,
+        "emissive_intensity": 2.8,
+        "placement": "Khung giá long môn trước cửa hầm 45m và đỉnh trán vòm Hầm Hải Vân 1 & 2 (mũi tên xanh #27AE60 / chữ X đỏ #EB5757)"
+      },
+      {
+        "element": "Cột đèn cao áp LED kép dọc quảng trường phân làn và cầu cạn dẫn phía Nam",
+        "color_hex": "#FFF2CC",
+        "kelvin": 4000,
+        "emissive_intensity": 2.4,
+        "placement": "14 cột đèn cao 12m bố trí cách đều 25m dọc dải phân cách giữa và biên cầu dẫn"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "Twin_Horseshoe_Tunnel_Portals_And_35m_Bores",
+      "target_tris": [
+        10000,
+        18000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -32.0,
+          32.0
+        ],
+        "y": [
+          0.0,
+          13.5
+        ],
+        "z": [
+          -55.0,
+          -5.0
+        ]
+      },
+      "description": "Hai ống cửa hầm vòm móng ngựa cách tim 30.0m, rộng 11.9m, tĩnh không 7.5m, khoang rỗng sâu 35m kèm quạt jet-fan và gờ biển tên HẦM HẢI VÂN 1 / 2"
+    },
+    {
+      "part_name": "Terraced_Slope_Headwall_And_Rockfall_Canopy",
+      "target_tris": [
+        6500,
+        12000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -58.0,
+          58.0
+        ],
+        "y": [
+          -0.9,
+          24.0
+        ],
+        "z": [
+          -60.0,
+          10.0
+        ]
+      },
+      "description": "Tường chắn đất bê tông giật 3 cấp cao 24m, khung dầm neo taluy ô cờ chống sạt lở ôm sát địa hình núi T_E00_N01"
+    },
+    {
+      "part_name": "South_Plaza_Divided_Highway_And_Approach_Viaduct",
+      "target_tris": [
+        7500,
+        14000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -38.0,
+          38.0
+        ],
+        "y": [
+          -0.9,
+          4.5
+        ],
+        "z": [
+          -5.0,
+          220.0
+        ]
+      },
+      "description": "Quảng trường phân làn 4 làn xe, dải phân cách cứng, giá long môn VMS, trạm kiểm soát kỹ thuật và nhịp đầu cầu dẫn đôi vượt thung lũng"
+    },
+    {
+      "part_name": "Operations_Rescue_Station_And_Lighting_Poles",
+      "target_tris": [
+        4500,
+        9000
+      ],
+      "local_bbox_m": {
+        "x": [
+          24.0,
+          60.0
+        ],
+        "y": [
+          -0.5,
+          12.0
+        ],
+        "z": [
+          15.0,
+          75.0
+        ]
+      },
+      "description": "Tòa nhà điều hành & PCCC 3 tầng mái bằng lam xanh trắng, sân đỗ xe cứu hộ chuyên dụng và hệ cột đèn cao áp 12m"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Wikipedia - Hầm đường bộ Hải Vân (Hầm 1 dài 6.280m, Hầm 2 dài 6.297m, tĩnh không xe 7,5m, hầm thông gió 1.810m)",
+      "url": "https://vi.wikipedia.org/wiki/H%E1%BA%A7m_%C4%91%C6%B0%E1%BB%9Dng_b%E1%BB%99_H%E1%BA%A3i_V%C3%A2n"
+    },
+    {
+      "title": "Báo Đà Nẵng - Nghiệm thu hầm đường bộ Hải Vân 2 (Cách tim hầm 1 khoảng 30m, 2 làn xe rộng 9,75m, đường dẫn phía Nam 4km)",
+      "url": "https://baodanang.vn/vi-sao-ham-hai-van-2-da-hoan-thanh-nhung-chua-dua-vao-khai-thac-3179430.html"
+    },
+    {
+      "title": "HHV Đèo Cả - Dự án Hầm đường bộ Hải Vân 1 & 2 (Hai đường hầm cách nhau 30m, bề rộng 9,75m, vận tốc thiết kế 70-80km/h)",
+      "url": "https://hhv.com.vn/du-an/"
+    }
+  ]
+}

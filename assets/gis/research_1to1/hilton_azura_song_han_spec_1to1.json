@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_08_SON_TRA_AN_HAI_STREETS",
+  "worker_id": "lt02_8f3a",
+  "landmark_id": "hilton_azura_song_han",
+  "target_id": "hilton_azura_song_han",
+  "official_name": "Tổ Hợp Hilton Da Nang (Bạch Đằng Complex) & Tháp Căn Hộ Azura 34 Tầng (Hai Đầu Cầu Sông Hàn)",
+  "category": "cbd_skyscrapers",
+  "tile_id": "T_E01_N00",
+  "wgs84": {
+    "lat": 16.0715,
+    "lon": 108.2292,
+    "sub_sites": {
+      "azura_tower_339_tran_hung_dao": {
+        "lat": 16.071705,
+        "lon": 108.229389,
+        "address": "339 Trần Hưng Đạo, Phường An Hải, Quận Sơn Trà, TP. Đà Nẵng"
+      },
+      "hilton_bach_dang_complex_50_bach_dang": {
+        "lat": 16.072592,
+        "lon": 108.224403,
+        "address": "50 Bạch Đằng, Phường Hải Châu, Quận Hải Châu, TP. Đà Nẵng"
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 8470.5,
+    "y": 7.2,
+    "z": 3728.89,
+    "ground_y": 7.2,
+    "cutout_radius_m": 85.0,
+    "registry_span_m": [
+      120.0,
+      85.0
+    ],
+    "registry_height_m": 125.0,
+    "gis_verified_clusters": {
+      "azura_east_bank_gltf": {
+        "x": 8490.77,
+        "y_ground_m": 5.97,
+        "z": 3706.08,
+        "offset_from_world_anchor_m": [
+          20.27,
+          -1.23,
+          -22.81
+        ]
+      },
+      "hilton_west_bank_gltf": {
+        "x": 7957.48,
+        "y_ground_m": 8.71,
+        "z": 3607.4,
+        "offset_from_world_anchor_m": [
+          -513.02,
+          1.51,
+          -121.49
+        ],
+        "note": "Đối xứng qua Cầu Sông Hàn (8192.43, 0.05, 3662.11) cách Azura 543.5m về phía Tây Bắc Tây; khi đóng gói GLB đơn lẻ theo cutout_radius_m=85m quanh Local Origin (0,0,0), giữ tổng bao biên cụm trong 120.0m x 85.0m và chân móng min_y thuộc [-1.0, 0.0]m."
+      }
+    }
+  },
+  "dimensions_real_m": {
+    "azura_tower": {
+      "architectural_height_m": 122.5,
+      "gis_parapet_crown_height_m": 128.69,
+      "site_land_area_m2": 3238.0,
+      "tower_plan_length_m": 48.8,
+      "tower_plan_width_m": 24.6,
+      "gis_rotated_bbox_m": [
+        48.77,
+        44.18
+      ],
+      "podium_pool_length_m": 25.0,
+      "podium_pool_zone_area_m2": 375.0,
+      "typical_floor_to_floor_m": 3.45,
+      "lobby_ground_floor_height_m": 6.2
+    },
+    "hilton_bach_dang_complex": {
+      "hilton_hotel_tower_height_m": 101.3,
+      "gis_measured_hotel_height_m": 101.05,
+      "heritage_treasure_office_tower_height_m": 87.0,
+      "complex_podium_footprint_length_m": 72.3,
+      "complex_podium_footprint_width_m": 55.6,
+      "podium_height_m": 18.5,
+      "hilton_tower_plan_m": [
+        38.0,
+        22.5
+      ],
+      "heritage_tower_plan_m": [
+        34.0,
+        22.0
+      ],
+      "conference_ballroom_area_m2": 725.0
+    },
+    "hero_asset_envelope_m": {
+      "span_x_m": 120.0,
+      "span_z_m": 85.0,
+      "max_height_m": 125.0,
+      "foundation_min_y_m": -0.6
+    }
+  },
+  "stories_or_spans": {
+    "azura_stories_above_ground": 34,
+    "azura_basements": 1,
+    "azura_units_total": 225,
+    "azura_units_per_typical_floor": 7,
+    "azura_penthouse_units": 2,
+    "azura_completed_year": 2012,
+    "hilton_hotel_stories_above_ground": 29,
+    "hilton_operational_guest_floors": 28,
+    "hilton_guest_rooms": 220,
+    "heritage_treasure_stories_above_ground": 25,
+    "bach_dang_complex_basements": 2,
+    "bach_dang_complex_podium_stories": 4,
+    "bach_dang_complex_completed_year": 2018,
+    "orientation_bearings_deg": {
+      "azura_primary_river_facade_bearing_deg": 284.0,
+      "azura_long_axis_bearing_deg": 14.0,
+      "hilton_primary_river_facade_bearing_deg": 102.0,
+      "hilton_long_axis_bearing_deg": 12.0
+    }
+  },
+  "materials_palette": [
+    {
+      "part": "azura_curved_facade_spandrel_and_fins",
+      "material_type": "Tấm ốp nhôm composite & bê tông sơn trắng ngà chống muối biển tạo dải ban công lượn sóng",
+      "base_color_hex": "#ECEEF2",
+      "roughness": 0.42,
+      "metallic": 0.12
+    },
+    {
+      "part": "azura_tinted_vision_glass",
+      "material_type": "Kính cường lực xanh lam biển (Ocean-blue Low-E Glazing) kết hợp lan can kính ban công",
+      "base_color_hex": "#2F668A",
+      "roughness": 0.14,
+      "metallic": 0.35
+    },
+    {
+      "part": "hilton_curtain_wall_low_e_glass",
+      "material_type": "Mặt dựng kính hộp Low-E tràn viền xanh xám sẫm phản chiếu sông Hàn",
+      "base_color_hex": "#23445B",
+      "roughness": 0.11,
+      "metallic": 0.45
+    },
+    {
+      "part": "hilton_mullion_and_crown_frame",
+      "material_type": "Khung đố nhôm аноdized xám bạc & lam vương miện đỉnh tháp Hilton / Heritage Treasure",
+      "base_color_hex": "#AEB6BF",
+      "roughness": 0.32,
+      "metallic": 0.78
+    },
+    {
+      "part": "podium_stone_cladding",
+      "material_type": "Đá granite xám ấm & đá marble kem ốp khối đế thương mại 4 tầng",
+      "base_color_hex": "#C8C2B8",
+      "dark_base_plinth_hex": "#3B3E42",
+      "roughness": 0.52,
+      "metallic": 0.05
+    },
+    {
+      "part": "outdoor_pool_water_and_deck",
+      "material_type": "Mặt nước hồ bơi xanh ngọc & sàn gỗ ngoài trời khối đế",
+      "base_color_hex": "#1CA3B8",
+      "wood_deck_hex": "#8B6242",
+      "roughness": 0.18,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "azura_crown_and_residential_windows": {
+      "crown_signage_text": "AZURA",
+      "crown_emissive_hex": "#5CE1E6",
+      "balcony_warm_window_hex": "#FFE2A8",
+      "window_occupancy_ratio": 0.65,
+      "vertical_edge_strip_hex": "#DDF6FF"
+    },
+    "hilton_rooftop_and_facade": {
+      "crown_signage_text": "Hilton",
+      "crown_logo_emissive_hex": "#FFFFFF",
+      "the_sail_rooftop_bar_floor_28_hex": "#FFB35C",
+      "executive_lounge_floor_27_hex": "#FFD99B",
+      "facade_vertical_led_fins_hex": "#67B7FF",
+      "podium_canopy_downlights_hex": "#FFE4B5"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "AZURA_MAIN_CURVED_TOWER_34F",
+      "local_bbox_hint_m": [
+        48.8,
+        122.5,
+        24.6
+      ],
+      "geometry_guide": "Tháp 34 tầng mặt bằng hình thấu kính cong mềm (curved airfoil/sail footprint), hai đầu Bắc-Nam thuôn vát, hệ ban công chạy ngang liên tục sâu 1.4-2.2m tạo gờ sáng trắng xen kẽ dải kính xanh biển, tầng 33-34 là 2 căn Penthouse thông tầng kèm mái vòm kỹ thuật."
+    },
+    {
+      "part_name": "AZURA_PODIUM_AND_25M_POOL",
+      "local_bbox_hint_m": [
+        56.0,
+        6.5,
+        42.0
+      ],
+      "geometry_guide": "Khối đế sảnh lễ tân cao 6.2m mở ra đường Trần Hưng Đạo, sân vườn cảnh quan phía Nam-Đông tích hợp hồ bơi 25m (tổng khu hồ 375m²), mái che khu vui chơi trẻ em và lối ram dốc xuống hầm."
+    },
+    {
+      "part_name": "BACH_DANG_COMPLEX_PODIUM_4F",
+      "local_bbox_hint_m": [
+        72.3,
+        18.5,
+        55.6
+      ],
+      "geometry_guide": "Khối đế thương mại 4 tầng ốp đá granite kem-xám kết nối liên thông 2 tháp Hilton & Heritage Treasure, sảnh đón có mái canopy vươn rộng mặt đường Bạch Đằng, sân thượng tầng 4 bố trí hồ bơi ngoài trời nhìn ra Cầu Sông Hàn."
+    },
+    {
+      "part_name": "HILTON_HOTEL_TOWER_29F",
+      "local_bbox_hint_m": [
+        38.0,
+        101.3,
+        22.5
+      ],
+      "geometry_guide": "Tháp khách sạn 29 tầng (cao 101.3m từ cốt đường) vươn lên từ nửa phía Nam/Đông khối đế, hình khối hộp chữ nhật hiện đại vát khe đứng sắc nét, mặt dựng kính Low-E tràn viền với lưới đố nhôm mảnh, tầng 28 mở hốc logia quán bar thượng tầng The Sail và logo Hilton phát sáng trên trán mái."
+    },
+    {
+      "part_name": "HERITAGE_TREASURE_TOWER_25F",
+      "local_bbox_hint_m": [
+        34.0,
+        87.0,
+        22.0
+      ],
+      "geometry_guide": "Tháp văn phòng hạng A & căn hộ dịch vụ 25 tầng (cao 87.0m) đứng song hành trên cùng khối đế Bạch Đằng Complex, đồng bộ ngôn ngữ kính hộp Low-E xanh xám và khung lam đỉnh mái."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Danh sách tòa nhà cao nhất Đà Nẵng (Azura cao 122,5m - 34 tầng - 2012; Hilton Da Nang cao 101,3m - 29 tầng - 2018; Heritage Treasure Da Nang cao 87m - 25 tầng - 2018) – Wikipedia",
+      "url": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_t%C3%B2a_nh%C3%A0_cao_nh%E1%BA%A5t_%C4%90%C3%A0_N%E1%BA%B5ng"
+    },
+    {
+      "title": "Thông báo quy mô chính thức Bạch Đằng Complex (Hilton Danang Hotel 29 tầng & Heritage Treasure Danang 25 tầng tại 50 Bạch Đằng) – Bach Dang Complex",
+      "url": "http://bachdangcomplex.com.vn/en/tin-tuc-xem-thong-bao-cua-bach-dang-complex-ve-viec-cho-thue-can-ho-ngan-han-va-dai-han/"
+    },
+    {
+      "title": "Toà nhà văn phòng Hạng A Bạch Đằng Complex – Hilton Danang (50 Bạch Đằng, 29 tầng nổi, 2 tầng hầm, kính Low-E) – Property Da Nang",
+      "url": "https://propertydanang.com/danh-sach-toa-nha-van-phong-hang-a-tai-da-nang/"
+    },
+    {
+      "title": "Tổng quan Căn hộ cao cấp Azura (339 Trần Hưng Đạo, diện tích đất 3.238m², 34 tầng, 225 căn, hồ bơi 375m² dài 25m) – Batdongsan.com.vn",
+      "url": "https://batdongsan.com.vn/du-an-can-ho-chung-cu-son-tra-ddn/can-ho-cao-cap-azura-pj1015"
+    },
+    {
+      "title": "Phân tích kiến trúc & mặt bằng Azura Đà Nẵng (VinaCapital & Nordica Properties) – Betaviet",
+      "url": "https://betaviet.vn/chung-cu-azura-da-nang/"
+    },
+    {
+      "title": "Hilton Da Nang Official Hotel Profile (50 Bach Dang, 220 rooms, 28th-floor rooftop) – Hilton",
+      "url": "https://www.hilton.com/en/hotels/daddvhi-hilton-da-nang/?SEO_id=GMB-APAC-HI-DADDVHI"
+    }
+  ]
+}

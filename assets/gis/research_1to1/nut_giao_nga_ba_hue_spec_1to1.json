@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_10_THANH_KHE_LIEN_CHIEU_BAY",
+  "worker_id": "lt04_c81f",
+  "landmark_id": "nut_giao_nga_ba_hue",
+  "official_name": "Nút Giao Khác Mức Ngã Ba Huế (Cầu Vượt 3 Tầng Linga - Yoni)",
+  "category": "bridges",
+  "tile_id": "T_E00_N00",
+  "wgs84": {
+    "lat": 16.0604,
+    "lon": 108.1778,
+    "osm_tower_center_ref": {
+      "lat": 16.062029,
+      "lon": 108.178844
+    },
+    "districts": [
+      "Thanh Khê",
+      "Liên Chiểu",
+      "Cẩm Lệ"
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 2973.23,
+    "y": 10.58,
+    "z": 4964.29,
+    "ground_y": 10.58,
+    "tile_id": "T_E00_N00",
+    "cutout_radius_m": 210.0,
+    "bearing_primary_axis_deg": 128.5,
+    "rotation_gltf_y_rad": -2.242748,
+    "railway_axis_bearing_deg": 142.0,
+    "truong_chinh_branch_bearing_deg": 176.0,
+    "hoang_thi_loan_branch_bearing_deg": 38.0
+  },
+  "dimensions_real_m": {
+    "total_interchange_route_length_m": 2500.0,
+    "hero_model_span_x_m": 320.0,
+    "hero_model_span_z_m": 280.0,
+    "pylon_parabolic_height_from_ground_m": 65.0,
+    "pylon_height_from_pile_cap_m": 61.255,
+    "pylon_upper_hollow_box_section_m": [
+      2.5,
+      3.8
+    ],
+    "pylon_lower_solid_section_m": [
+      2.5,
+      4.4
+    ],
+    "level2_roundabout_outer_diameter_m": 150.0,
+    "level2_roundabout_inner_diameter_m": 120.0,
+    "level2_roundabout_deck_width_m": 15.0,
+    "level2_roundabout_circumference_m": 423.715,
+    "level2_ramp_single_width_m": 8.0,
+    "level2_ramp_paired_width_m": 16.0,
+    "level2_clearance_above_ground_m": 7.5,
+    "level3_cable_stayed_main_span_length_m": 180.0,
+    "level3_cable_stayed_deck_width_m": 19.8,
+    "level3_approach_1_ton_duc_thang_length_m": 160.0,
+    "level3_approach_2_dien_bien_phu_length_m": 215.0,
+    "level3_approach_deck_width_m": 17.0,
+    "level3_girder_depth_center_m": 1.8,
+    "level3_girder_depth_edge_m": 1.6,
+    "level3_deck_clearance_above_ground_m": 15.2,
+    "stay_cable_spacing_on_deck_m": 7.2,
+    "level1_service_road_width_m": 7.0,
+    "railway_gauge_m": 1.0,
+    "max_longitudinal_grade_pct": 5.0
+  },
+  "stories_or_spans": {
+    "levels_count": 3,
+    "total_bridge_spans": 50,
+    "piers_and_abutments_count": 57,
+    "bored_piles_count": 491,
+    "level_1_ground": "Đường gom 2 làn rộng 5.5m–7.0m rẽ phải không giao cắt đường sắt, tuyến đường sắt Bắc – Nam khổ 1.000mm xuyên tâm và 1 cầu bộ hành vượt đường sắt.",
+    "level_2_yoni_roundabout": "Vòng xuyến tròn trên cao đường kính ngoài 150m, rộng 15m (3 làn xe, 40 km/h), gồm 4 liên dầm hộp cong liên tục (122.715m + 90.0m + 90.5m + 120.5m) kết nối 4 nhánh dẫn Tôn Đức Thắng, Điện Biên Phủ, Trường Chinh và Hoàng Thị Loan.",
+    "level_3_linga_cable_stayed": "Cầu vượt dây văng 1 trụ tháp Parabol 65m cho trục ưu tiên Quốc lộ 1A – Tôn Đức Thắng đi Điện Biên Phủ (4 làn xe, 60 km/h): Liên dẫn 1 (2x30+2x35+30 = 160m) + Nhịp dây văng chính (2x90 = 180m, rộng 19.8m, 2 mặt phẳng dây văng) + Liên dẫn 2 (30+35+5x30 = 215m)."
+  },
+  "elevation_profile_m": {
+    "terrain_base_world_y_m": 10.58,
+    "local_foundation_min_y_m": -0.8,
+    "level_1_road_rail_local_y_m": 0.05,
+    "level_2_roundabout_soffit_local_y_m": 6.1,
+    "level_2_roundabout_deck_local_y_m": 7.6,
+    "level_3_main_span_soffit_local_y_m": 13.4,
+    "level_3_main_span_deck_local_y_m": 15.2,
+    "pylon_apex_local_y_m": 65.0,
+    "pylon_apex_world_y_m": 75.58
+  },
+  "footprint_plan": {
+    "shape_archetype": "concentric_ring_with_parabolic_central_pylon_and_4_radial_viaducts",
+    "local_bbox_m": {
+      "x_min": -160.0,
+      "x_max": 160.0,
+      "y_min": -0.8,
+      "y_max": 65.0,
+      "z_min": -140.0,
+      "z_max": 140.0
+    },
+    "branch_endpoints_local_xz_m": {
+      "northwest_ton_duc_thang": [
+        -124.5,
+        -99.8
+      ],
+      "southeast_dien_bien_phu": [
+        124.5,
+        99.8
+      ],
+      "northeast_hoang_thi_loan": [
+        86.2,
+        -110.3
+      ],
+      "south_truong_chinh": [
+        9.8,
+        139.5
+      ]
+    }
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_pylon_white_concrete",
+      "usage": "Trụ tháp Parabol Linga cao 65m & gờ lan can bê tông sơn bảo vệ chống muối biển",
+      "base_color_hex": "#F1F3F5",
+      "roughness": 0.42,
+      "metallic": 0.04
+    },
+    {
+      "material_id": "mat_box_girder_concrete",
+      "usage": "Dầm hộp vòng xuyến Yoni, dầm chữ П tầng 3 và hệ trụ cầu BTCT DƯL 45–50 MPa",
+      "base_color_hex": "#C9CED4",
+      "roughness": 0.68,
+      "metallic": 0.02
+    },
+    {
+      "material_id": "mat_asphalt_roadway",
+      "usage": "Mặt đường bê tông nhựa nóng 3 tầng cầu & vạch sơn phân làn phản quang",
+      "base_color_hex": "#2E3238",
+      "roughness": 0.84,
+      "metallic": 0.0,
+      "lane_marking_hex": "#F5F7FA",
+      "median_yellow_hex": "#F2B705"
+    },
+    {
+      "material_id": "mat_hdpe_stay_cables",
+      "usage": "Hệ cáp văng 2 mặt phẳng bọc ống HDPE trắng ngà & neo thép mạ kẽm",
+      "base_color_hex": "#E8ECEF",
+      "roughness": 0.3,
+      "metallic": 0.25
+    },
+    {
+      "material_id": "mat_steel_railing_and_poles",
+      "usage": "Lan can thép mạ kẽm, cột đèn cao áp và cầu bộ hành vượt đường sắt",
+      "base_color_hex": "#8D99A6",
+      "roughness": 0.35,
+      "metallic": 0.78
+    },
+    {
+      "material_id": "mat_central_island_park",
+      "usage": "Đảo cỏ xanh công viên dưới chân tháp Linga và đá dăm ballast đường sắt",
+      "base_color_hex": "#3E6B3C",
+      "roughness": 0.9,
+      "metallic": 0.0,
+      "ballast_stone_hex": "#6E6A66"
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_name": "Champa Linga-Yoni Architectural RGBW & Highway Sodium-LED",
+    "pylon_floodlights": {
+      "color_hex": "#FFB347",
+      "secondary_festival_hex": "#3A86FF",
+      "intensity_cd": 4800,
+      "emissive_strength": 3.2,
+      "placement": "Đèn pha LED hắt dọc 2 vòm cong Parabol từ chân tháp lên đỉnh 65m"
+    },
+    "stay_cable_accent_leds": {
+      "color_hex": "#FFF1D0",
+      "emissive_strength": 2.4,
+      "placement": "Đèn rọi chân bó cáp HDPE tạo hiệu ứng tia sáng vũ điệu Shiva ban đêm"
+    },
+    "viaduct_streetlights": {
+      "color_hex": "#FFE4B5",
+      "color_temp_k": 4000,
+      "pole_height_m": 10.0,
+      "spacing_m": 28.0,
+      "emissive_strength": 2.8,
+      "placement": "Cột đèn LED cần đơn dọc lan can ngoài vòng xuyến D=150m và cần đôi dọc dải phân cách tầng 3"
+    },
+    "roundabout_rim_strip": {
+      "color_hex": "#00D4FF",
+      "emissive_strength": 1.8,
+      "placement": "Dải LED viền cạnh ngoài dầm hộp vòng xuyến tròn tầng 2"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "PYLON_LINGA_PARABOLIC_65M",
+      "description": "Tháp đôi chụm đỉnh hình Parabol BTCT cao 65m tại gốc (0,0,0), chân móng y=-0.8m, xuyên qua đảo cỏ trung tâm và khe giữa mặt cầu tầng 3",
+      "target_tris": [
+        4500,
+        8000
+      ],
+      "material_id": "mat_pylon_white_concrete"
+    },
+    {
+      "part_id": "STAY_CABLES_DUAL_PLANE",
+      "description": "2 mặt phẳng dây văng uốn cong không gian (10 cặp bó cáp mỗi phía nhịp 2x90m, bước cáp 7.2m) nối từ vòm tháp Parabol xuống mép dầm chữ П tầng 3",
+      "target_tris": [
+        3200,
+        6000
+      ],
+      "material_id": "mat_hdpe_stay_cables"
+    },
+    {
+      "part_id": "LEVEL3_MAIN_DECK_AND_RAMPS",
+      "description": "Cầu vượt tầng 3 hướng Tôn Đức Thắng – Điện Biên Phủ (bearing 128.5°), rộng 19.8m tại nhịp chính và 17.0m tại cầu dẫn, cao độ mặt cầu +15.2m",
+      "target_tris": [
+        7000,
+        14000
+      ],
+      "material_id": "mat_asphalt_roadway"
+    },
+    {
+      "part_id": "LEVEL2_YONI_ROUNDABOUT_150M",
+      "description": "Cầu vòng xuyến tròn đường kính ngoài 150m, bản rộng 15.0m ở cao độ +7.6m cùng 4 cặp nhánh rẽ B=8.0m vuốt dốc 5% xuống mặt đất",
+      "target_tris": [
+        9000,
+        18000
+      ],
+      "material_id": "mat_box_girder_concrete"
+    },
+    {
+      "part_id": "PIERS_COLUMNS_AND_ANCHOR_BENTS",
+      "description": "Hệ trụ tròn/elip đỡ vòng xuyến tầng 2, trụ chữ T đỡ tầng 3 và trụ neo 2 cột 2.6x2.6m (chân kéo xuống y=-0.8m chống hở địa hình)",
+      "target_tris": [
+        5000,
+        10000
+      ],
+      "material_id": "mat_box_girder_concrete"
+    },
+    {
+      "part_id": "LEVEL1_RAILWAY_ROADS_AND_PED_BRIDGE",
+      "description": "Tuyến đường sắt Bắc – Nam khổ 1.0m xuyên tâm (bearing 142°), cầu bộ hành vượt đường sắt, đường gom tầng 1 và công viên đảo tròn",
+      "target_tris": [
+        4000,
+        8500
+      ],
+      "material_id": "mat_central_island_park"
+    },
+    {
+      "part_id": "RAILINGS_POLES_EMISSIVE_LIGHTS",
+      "description": "Lan can thép bảo vệ, dải phân cách cứng và hệ đèn cao áp/đèn pha mỹ thuật emissive ban đêm",
+      "target_tris": [
+        3500,
+        7500
+      ],
+      "material_id": "mat_steel_railing_and_poles"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "TEDI — Công trình Nút giao 3 tầng Ngã Ba Huế - TP. Đà Nẵng (Thông tin Tư vấn Thiết kế Quý II&III/2015)",
+      "url": "https://tedi.vn/wp-content/uploads/2016/12/6-1.pdf",
+      "verified_facts": "Trụ tháp Parabol BTCT cao 61.255m từ đỉnh bệ (65m từ mặt đất), tiết diện hộp rỗng 2.5x3.8m; vòng xuyến D=150m rộng 15m chia 4 liên (423.715m), nhánh dẫn rộng 8m; tầng 3 nhịp dây văng 2x90=180m rộng 19.8m, cầu dẫn rộng 17m, dầm chữ П cao 1.8m, bước cáp 7.2m."
+    },
+    {
+      "title": "Báo Chính Phủ — Nút giao Ngã Ba Huế: Dấu ấn mới của TP bên sông Hàn (29/03/2015)",
+      "url": "https://baochinhphu.vn/nut-giao-nga-ba-hue-dau-an-moi-cua-tp-ben-song-han-102181212.htm",
+      "verified_facts": "Khánh thành 29/03/2015, 70.000 m3 bê tông, 1.000 tấn cáp DƯL, 12.000 tấn cốt thép; tổ chức giao thông 3 tầng, tốc độ thiết kế tầng dây văng 60 km/h (4 làn), vòng xuyến 40 km/h (3 làn), đường gom mặt đất 7.0m."
+    },
+    {
+      "title": "Thể thao & Văn hóa — Đà Nẵng khánh thành cầu vượt Ngã Ba Huế",
+      "url": "https://thethaovanhoa.vn/hom-nay-da-nang-khanh-thanh-cau-vuot-nga-ba-hue-cong-trinh-la-su-giao-hoa-giua-dat-va-troi-20150328230311738.htm",
+      "verified_facts": "Tổng chiều dài hơn 2.5km, 50 nhịp cầu, 491 cọc khoan nhồi, 57 trụ và mố cầu, tháp 65m, vòng xuyến đường kính 150m."
+    },
+    {
+      "title": "Wikipedia tiếng Việt — Nút giao thông Ngã ba Huế",
+      "url": "https://vi.wikipedia.org/wiki/N%C3%BAt_giao_th%C3%B4ng_Ng%C3%A3_ba_Hu%E1%BA%BF",
+      "verified_facts": "Tọa độ tham chiếu tháp 16.062029°N, 108.178844°E; kiến trúc Linga và Yoni văn hóa Chăm."
+    }
+  ]
+}

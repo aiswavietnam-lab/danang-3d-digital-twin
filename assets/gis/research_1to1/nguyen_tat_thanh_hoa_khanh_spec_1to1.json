@@ -1,0 +1,366 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_10_THANH_KHE_LIEN_CHIEU_BAY",
+  "worker_id": "lt04_c81f",
+  "landmark_id": "nguyen_tat_thanh_hoa_khanh",
+  "official_name": "Hành Lang Vịnh Biển Nguyễn Tất Thành – Cầu Vượt Đi Bộ Mikazuki & Khu Công Nghiệp Hòa Khánh (Liên Chiểu)",
+  "category": "urban_corridor_and_industrial_zone",
+  "tile_id": "T_E00_N00",
+  "spanned_tiles": [
+    "T_E00_N00",
+    "T_E01_N00"
+  ],
+  "wgs84": {
+    "lat": 16.074,
+    "lon": 108.151,
+    "kcn_hoa_khanh_centroid": {
+      "lat": 16.081,
+      "lon": 108.1415
+    },
+    "mikazuki_pedestrian_bridge": {
+      "lat": 16.0948,
+      "lon": 108.1618
+    },
+    "nguyen_tat_thanh_bayfront_mid": {
+      "lat": 16.086,
+      "lon": 108.202
+    },
+    "districts": [
+      "Liên Chiểu",
+      "Thanh Khê"
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 106.95,
+    "y": 15.46,
+    "z": 3450.63,
+    "ground_y": 15.46,
+    "tile_id": "T_E00_N00",
+    "associated_microblocks": [
+      {
+        "block_id": "MB_DN_HOA_KHANH_TECH",
+        "parent_tile_id": "T_E00_N00",
+        "center_x": 106.95,
+        "center_z": 3450.63,
+        "ground_y": 15.46,
+        "bounds": {
+          "x_min": -393.05,
+          "x_max": 606.95,
+          "z_min": 2950.63,
+          "z_max": 3950.63
+        }
+      },
+      {
+        "block_id": "MB_DN_NGUYEN_TAT_THANH",
+        "parent_tile_id": "T_E01_N00",
+        "center_x": 5561.44,
+        "center_z": 2114.97,
+        "ground_y": -0.3,
+        "bounds": {
+          "x_min": 5061.44,
+          "x_max": 6061.44,
+          "z_min": 1614.97,
+          "z_max": 2614.97
+        }
+      }
+    ],
+    "bearing_kcn_main_grid_deg": 48.0,
+    "rotation_kcn_grid_gltf_y_rad": -0.837758,
+    "bearing_nguyen_tat_thanh_lien_chieu_deg": 132.0,
+    "bearing_nguyen_tat_thanh_thanh_khe_deg": 78.0,
+    "corridor_waypoints_gltf": [
+      {
+        "name": "Tâm Khu Công Nghiệp Hòa Khánh (395,72 ha - Đường số 2 & Đường số 3)",
+        "tile_id": "T_E00_N00",
+        "wgs84": {
+          "lat": 16.081,
+          "lon": 108.1415
+        },
+        "gltf_xyz": {
+          "x": -909.08,
+          "y": 15.8,
+          "z": 2671.51
+        },
+        "note": "Lõi mạng lưới ô bàn cờ nhà xưởng công nghiệp mái tôn xanh/trắng rộng lớn dưới chân núi Phước Tường."
+      },
+      {
+        "name": "Cổng chính KCN Hòa Khánh (Ngã ba Nguyễn Lương Bằng – Đường số 2, Liên Chiểu)",
+        "tile_id": "T_E00_N00",
+        "wgs84": {
+          "lat": 16.0825,
+          "lon": 108.1485
+        },
+        "gltf_xyz": {
+          "x": -160.43,
+          "y": 13.2,
+          "z": 2504.55
+        },
+        "note": "Cổng chào KCN Hòa Khánh kết nối Quốc lộ 1A (Nguyễn Lương Bằng) vào trục chính nội khu rộng 24.5m."
+      },
+      {
+        "name": "Tâm Microblock MB_DN_HOA_KHANH_TECH (ĐH Bách Khoa – Hòa Khánh)",
+        "tile_id": "T_E00_N00",
+        "wgs84": {
+          "lat": 16.074,
+          "lon": 108.151
+        },
+        "gltf_xyz": {
+          "x": 106.95,
+          "y": 15.46,
+          "z": 3450.63
+        },
+        "note": "Khớp 100% với LOD3_PBR_HERO_CONTRACT.json (center_x=106.95, center_z=3450.63, tile T_E00_N00)."
+      },
+      {
+        "name": "Cầu vượt đi bộ Hữu nghị Việt – Nhật Mikazuki (Đường Nguyễn Tất Thành – Xuân Thiều)",
+        "tile_id": "T_E00_N00",
+        "wgs84": {
+          "lat": 16.0948,
+          "lon": 108.1618
+        },
+        "gltf_xyz": {
+          "x": 1262.02,
+          "y": 3.8,
+          "z": 1135.43
+        },
+        "note": "Cầu vượt đi bộ kiến trúc sóng biển & trăng lưỡi liềm Nhật Bản dài 140m, cao 13m bắc ngang đường Nguyễn Tất Thành ra bãi biển Xuân Thiều."
+      },
+      {
+        "name": "Cầu Phú Lộc & Bãi Đá Đen Nguyễn Tất Thành (Cửa sông Phú Lộc – Thanh Khê Tây)",
+        "tile_id": "T_E00_N00",
+        "wgs84": {
+          "lat": 16.0792,
+          "lon": 108.1812
+        },
+        "gltf_xyz": {
+          "x": 3336.86,
+          "y": 3.5,
+          "z": 2871.86
+        },
+        "note": "Cầu đường bộ ven vịnh Nguyễn Tất Thành vượt cửa sông Phú Lộc nối quận Thanh Khê với Liên Chiểu."
+      },
+      {
+        "name": "Tâm Microblock MB_DN_NGUYEN_TAT_THANH (Vịnh Đà Nẵng – Xuân Hà)",
+        "tile_id": "T_E01_N00",
+        "wgs84": {
+          "lat": 16.086,
+          "lon": 108.202
+        },
+        "gltf_xyz": {
+          "x": 5561.44,
+          "y": -0.3,
+          "z": 2114.97
+        },
+        "note": "Khớp 100% với LOD3_PBR_HERO_CONTRACT.json (center_x=5561.44, center_z=2114.97, tile T_E01_N00)."
+      }
+    ]
+  },
+  "dimensions_real_m": {
+    "nguyen_tat_thanh_total_corridor_length_m": 18000.0,
+    "nguyen_tat_thanh_coastal_arc_length_m": 14800.0,
+    "nguyen_tat_thanh_coastal_right_of_way_width_m": 45.0,
+    "nguyen_tat_thanh_coastal_promenade_sidewalk_m": 10.0,
+    "nguyen_tat_thanh_extension_length_m": 3200.0,
+    "nguyen_tat_thanh_extension_width_m": 39.0,
+    "nguyen_tat_thanh_extension_carriageway_width_m": 15.0,
+    "nguyen_tat_thanh_extension_brt_median_width_m": 15.0,
+    "nguyen_tat_thanh_extension_sidewalk_total_m": 9.0,
+    "seawall_revetment_crest_elevation_m": 4.2,
+    "mikazuki_footbridge_length_m": 140.0,
+    "mikazuki_footbridge_height_m": 13.0,
+    "mikazuki_footbridge_clearance_m": 5.2,
+    "mikazuki_footbridge_deck_area_m2": 655.0,
+    "mikazuki_footbridge_deck_width_m": 4.68,
+    "kcn_hoa_khanh_total_area_ha": 395.72,
+    "kcn_hoa_khanh_total_area_m2": 3957200.0,
+    "kcn_hoa_khanh_building_density_pct": 60.0,
+    "kcn_hoa_khanh_main_arterial_width_m": 24.5,
+    "kcn_hoa_khanh_secondary_road_widths_m": [
+      15.0,
+      10.5
+    ],
+    "kcn_hoa_khanh_internal_road_network_length_m": 19290.0,
+    "kcn_hoa_khanh_factory_typical_span_m": [
+      120.0,
+      60.0
+    ],
+    "kcn_hoa_khanh_factory_eave_height_m": 11.5,
+    "kcn_hoa_khanh_factory_ridge_height_m": 14.5
+  },
+  "stories_or_spans": {
+    "nguyen_tat_thanh_bay_boulevard": "Tuyến đại lộ vòng cung ven vịnh Đà Nẵng dài 14.8 km (rộng 42m–45m, 6 làn xe, hành lang đi bộ lát đá ven biển rộng 10m + tường kè chắn sóng) nối từ Cầu Thuận Phước qua Thanh Khê đến Xuân Thiều – Nam Ô, cộng thêm đoạn Nguyễn Tất Thành nối dài 3.2 km (nền rộng 39m, dải phân cách BRT giữa 15m) tới đường tránh Hải Vân – Túy Loan.",
+    "mikazuki_friendship_bridge": "Cầu vượt đi bộ Hữu nghị Việt – Nhật (khánh thành 01/07/2023) dài hơn 140m, cao gần 13m, diện tích sàn 655 m2, kết cấu vòm thép ốp thanh giả gỗ hình sóng biển & trăng lưỡi liềm, 2 đài vọng cảnh tranh gốm hoa sen kèm cầu thang xoắn thép kép và thang máy lồng kính.",
+    "kcn_hoa_khanh_industrial_park": "Quy mô 395,72 ha (QĐ 7161/QĐ-UBND, tỷ lệ lấp đầy 100%, gần 200 dự án FDI & nội địa), quy hoạch mạng ô bàn cờ (trục chính Đường số 2 rộng 24.5m, đường nhánh 15m & 10.5m): gồm các dãy nhà xưởng công nghiệp khung thép tiền chế 1–2 tầng khẩu độ lớn (60m–140m), khối văn phòng điều hành 2–4 tầng, trạm biến áp 110kV và cụm Đại học Bách Khoa Đà Nẵng kế cận."
+  },
+  "elevation_profile_m": {
+    "bay_sea_surface_y_m": 0.05,
+    "sea_floor_nearshore_y_m": -0.3,
+    "sandy_beach_xuan_thieu_thanh_binh_y_m": 1.8,
+    "nguyen_tat_thanh_promenade_and_road_y_m": 4.2,
+    "mikazuki_bridge_deck_world_y_m": 13.5,
+    "mikazuki_bridge_wave_arch_top_world_y_m": 16.8,
+    "ql1a_nguyen_luong_bang_corridor_y_m": 12.8,
+    "kcn_hoa_khanh_terrace_ground_y_m": 15.46,
+    "kcn_hoa_khanh_western_foothill_phuoc_tuong_y_m": 28.5
+  },
+  "footprint_plan": {
+    "shape_archetype": "crescent_coastal_boulevard_linked_to_orthogonal_industrial_supergrid",
+    "microblock_hoa_khanh_bounds_gltf": {
+      "x_min": -393.05,
+      "x_max": 606.95,
+      "z_min": 2950.63,
+      "z_max": 3950.63
+    },
+    "microblock_nguyen_tat_thanh_bounds_gltf": {
+      "x_min": 5061.44,
+      "x_max": 6061.44,
+      "z_min": 1614.97,
+      "z_max": 2614.97
+    }
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_coastal_asphalt_and_granite_promenade",
+      "usage": "Mặt đường nhựa đại lộ Nguyễn Tất Thành & vỉa hè dạo biển lát đá granite xám hồng + kè bê tông chắn sóng",
+      "base_color_hex": "#33373D",
+      "promenade_granite_hex": "#C8B8AD",
+      "seawall_concrete_hex": "#AEB4BA",
+      "roughness": 0.8,
+      "metallic": 0.0
+    },
+    {
+      "material_id": "mat_mikazuki_wood_steel_wave",
+      "usage": "Lam giả gỗ composite nâu ấm uốn sóng, kết cấu thép trắng và lan can kính cường lực cầu đi bộ Mikazuki",
+      "base_color_hex": "#A66A38",
+      "steel_frame_hex": "#EEF2F6",
+      "glass_tint_hex": "#8ECAE6",
+      "roughness": 0.38,
+      "metallic": 0.3
+    },
+    {
+      "material_id": "mat_industrial_metal_roof_blue_teal",
+      "usage": "Mái tôn mạ màu xanh dương / xanh ngọc đặc trưng của các nhà xưởng quy mô lớn tại KCN Hòa Khánh",
+      "base_color_hex": "#1F6FA8",
+      "secondary_teal_hex": "#2A8C82",
+      "roughness": 0.46,
+      "metallic": 0.62
+    },
+    {
+      "material_id": "mat_factory_cladding_light_gray",
+      "usage": "Vách tôn công nghiệp trắng xám, cửa cuốn xuất nhập hàng dock container và bồn silo inox",
+      "base_color_hex": "#DCE1E7",
+      "roughness": 0.52,
+      "metallic": 0.35
+    },
+    {
+      "material_id": "mat_bay_sand_and_casuarina_greenery",
+      "usage": "Bãi cát vàng trắng Xuân Thiều – Thanh Bình, rặng dừa và phi lao chắn gió dọc vịnh Đà Nẵng",
+      "base_color_hex": "#E6D5B8",
+      "foliage_green_hex": "#2E6F40",
+      "roughness": 0.88,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_name": "Da Nang Bay Crescent Promenade & Hoa Khanh 24/7 Industrial Grid",
+    "coastal_boulevard_lamps": {
+      "color_hex": "#FFE0A3",
+      "color_temp_k": 3500,
+      "pole_height_m": 11.0,
+      "spacing_m": 30.0,
+      "emissive_strength": 2.6,
+      "placement": "Chuỗi đèn cao áp cần đôi chạy uốn vòng cung 15km ôm trọn bờ vịnh Đà Nẵng và đèn nấm cảnh quan hành lang đi bộ biển"
+    },
+    "mikazuki_wave_led_ribbons": {
+      "color_hex": "#FF9F43",
+      "accent_hex": "#64DFDF",
+      "emissive_strength": 3.4,
+      "placement": "Dải LED nghệ thuật chạy dọc đường lượn sóng biển, cầu thang xoắn kép và 2 đài vọng cảnh cầu Mikazuki"
+    },
+    "hoa_khanh_factory_yard_lights": {
+      "color_hex": "#E2ECF5",
+      "color_temp_k": 5500,
+      "emissive_strength": 2.2,
+      "placement": "Đèn pha LED trắng lạnh sân bãi container, cổng bảo vệ nhà máy hoạt động 3 ca và đèn đường trục Đường số 2 (rộng 24.5m)"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "TERRAIN_AND_SEAWALL_PROMENADE",
+      "description": "Địa hình dải bờ vịnh Nguyễn Tất Thành (bãi cát +1.8m, tường kè bê tông chắn sóng +4.2m, vỉa hè lát đá rộng 10m, mặt đường 6 làn) khớp biên 0.000m với T_E00_N00 và T_E01_N00",
+      "target_tris": [
+        6000,
+        18000
+      ],
+      "material_id": "mat_coastal_asphalt_and_granite_promenade"
+    },
+    {
+      "part_id": "MIKAZUKI_WAVE_PEDESTRIAN_BRIDGE",
+      "description": "Cầu vượt đi bộ Hữu nghị Việt – Nhật dài 140m, cao 13m bắc qua đường Nguyễn Tất Thành: dầm thép lượn sóng ốp thanh gỗ, 2 đài vọng cảnh, 2 cặp cầu thang xoắn kép & trụ thang máy kính",
+      "target_tris": [
+        5500,
+        12000
+      ],
+      "material_id": "mat_mikazuki_wood_steel_wave"
+    },
+    {
+      "part_id": "KCN_HOA_KHANH_ORTHOGONAL_ROADS_AND_GATE",
+      "description": "Mạng đường ô bàn cờ KCN Hòa Khánh (trục chính 24.5m bearing 48°, trục nhánh 15m/10.5m), cổng chào KCN Hòa Khánh và dải cây xanh cách ly",
+      "target_tris": [
+        4000,
+        12000
+      ],
+      "material_id": "mat_coastal_asphalt_and_granite_promenade"
+    },
+    {
+      "part_id": "KCN_HOA_KHANH_LARGE_SPAN_FACTORIES",
+      "description": "Tổ hợp nhà xưởng tiền chế khẩu độ lớn (60x120m, cao 11.5m–14.5m, mái hai dốc có cửa trời thông gió sơn xanh dương/xanh ngọc, dock xuất nhập container, bồn chứa & ống khói kỹ thuật)",
+      "target_tris": [
+        12000,
+        38000
+      ],
+      "material_id": "mat_industrial_metal_roof_blue_teal"
+    },
+    {
+      "part_id": "ADMIN_CAMPUS_AND_COASTAL_LOWRISE_BLOCKS",
+      "description": "Khối nhà điều hành doanh nghiệp 2–4 tầng, giảng đường khu ĐH Bách Khoa (trong MB_DN_HOA_KHANH_TECH) và dãy nhà phố/khách sạn ven vịnh Xuân Hà – Xuân Thiều",
+      "target_tris": [
+        10000,
+        35000
+      ],
+      "material_id": "mat_factory_cladding_light_gray"
+    },
+    {
+      "part_id": "COASTAL_PALMS_CASUARINA_AND_STREETLIGHTS",
+      "description": "Hàng dừa, phi lao chắn cát dọc bãi biển Nguyễn Tất Thành, bãi đá đen Phú Lộc và hệ đèn đường/đèn LED cầu Mikazuki",
+      "target_tris": [
+        4500,
+        14000
+      ],
+      "material_id": "mat_bay_sand_and_casuarina_greenery"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Danang43 — Tổng quan Đường Nguyễn Tất Thành Đà Nẵng",
+      "url": "https://danang43.edu.vn/tin-tuc/duong-nguyen-tat-thanh-da-nang-3097.html",
+      "verified_facts": "Tuyến đường uốn lượn quanh vịnh Đà Nẵng tổng chiều dài toàn tuyến 18 km, mặt cắt đoạn ven biển rộng tới 45 m với lề đường dạo biển 10 m, nối từ Cầu Thuận Phước qua Thanh Khê, Liên Chiểu tới đường tránh Hải Vân - Túy Loan."
+    },
+    {
+      "title": "Báo Người Lao Động / Môi Trường — Khánh thành tuyến đường Nguyễn Tất Thành nối dài (29/03/2018)",
+      "url": "https://moitruong.net.vn/da-nang-khanh-thanh-tuyen-duong-nguyen-tat-thanh-noi-dai-19134.html",
+      "verified_facts": "Đoạn Nguyễn Tất Thành nối dài dài 3,2 km, nền đường ngang 39 m gồm 4 làn xe rộng 15 m, vỉa hè rộng 9 m và dải phân cách giữa rộng 15 m dự trữ cho tuyến BRT."
+    },
+    {
+      "title": "Cục Du lịch Quốc gia Việt Nam & Mikazuki Đà Nẵng — Cầu vượt đi bộ Hữu nghị Việt – Nhật Mikazuki",
+      "url": "https://vietnamtourism.gov.vn/post/47152",
+      "verified_facts": "Bắc ngang đường Nguyễn Tất Thành nối bãi biển Xuân Thiều (Liên Chiểu), khánh thành 01/07/2023, dài hơn 140 m, cao gần 13 m, diện tích sàn 655 m2, 2 đài vọng cảnh có cầu thang xoắn thép và thang máy."
+    },
+    {
+      "title": "CafeLand & Kho Xưởng Đẹp — Quy hoạch & Hạ tầng Khu công nghiệp Hòa Khánh Đà Nẵng",
+      "url": "https://khoxuongdep.com.vn/khu-cong-nghiep-hoa-khanh-da-nang-thong-tin/",
+      "verified_facts": "Tổng diện tích hiện hữu 395,72 ha (theo Quyết định 7161/QĐ-UBND ngày 18/09/2009), mật độ xây dựng 60%, tỷ lệ lấp đầy 100%, đường trục chính nội khu rộng 24,5 m, đường nội bộ rộng 15 m và 10,5 m, tổng chiều dài đường nội khu 19,29 km theo mạng ô bàn cờ."
+    }
+  ]
+}

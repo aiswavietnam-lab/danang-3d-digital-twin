@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_12_HAIVAN_SONTRA_ECOLOGY",
+  "worker_id": "lt06_8f3a",
+  "landmark_id": "cau_vom_don_ca_haivan",
+  "official_name": "Cầu Vòm Đồn Cả & Tuyến Đường Sắt Đèo Hải Vân",
+  "category": "bridges",
+  "downstream_hero_task_id": "HERO_1TO1_CAU_VOM_DON_CA_HAIVAN",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+  "glb_rel": "landmarks/cau_vom_don_ca_haivan.glb",
+  "wgs84": {
+    "lat": 16.1972,
+    "lon": 108.1325,
+    "ground_elevation_asl_m": 321.8,
+    "datum": "WGS84 / Terrarium DEM Z13"
+  },
+  "world_anchor_gltf": {
+    "tile_id": "T_E00_N01",
+    "x": -1871.64,
+    "y": 321.8,
+    "z": -10266.05,
+    "local_origin_rule": "Local Origin (0,0,0) tại tâm chân trụ giữa lòng khe suối Đồn Cả, min_y ∈ [-0.80, 0.00] m, Y-up glTF 2.0",
+    "orientation_bearing_deg": 158.0,
+    "gltf_rotation_y_rad": -0.384,
+    "track_curvature_radius_m": 185.0,
+    "cutout_radius_m": 110.0
+  },
+  "dimensions_real_m": {
+    "hero_footprint_span_m": [
+      145.0,
+      14.0
+    ],
+    "masonry_arch_viaduct_length_m": 100.0,
+    "approach_embankment_total_m": 45.0,
+    "total_model_height_m": 28.0,
+    "deck_above_stream_bed_m": 21.5,
+    "deck_total_width_m": 5.4,
+    "ballast_bed_width_m": 3.6,
+    "rail_gauge_m": 1.0,
+    "pier_base_thickness_m": 4.2,
+    "pier_top_thickness_m": 2.8,
+    "arch_clear_span_m": 18.0,
+    "arch_ring_thickness_m": 0.95,
+    "parapet_railing_height_m": 1.15
+  },
+  "stories_or_spans": {
+    "structure_type": "Cầu vòm đá hộc cổ điển Pháp 4 nhịp cong trên tuyến đường sắt Bắc - Nam vượt đèo Hải Vân (xây dựng 1902-1906)",
+    "main_arch_spans_count": 4,
+    "tall_masonry_piers_count": 3,
+    "gravity_abutments_count": 2,
+    "railway_tracks_count": 1,
+    "gauge_standard": "Khổ đường sắt đơn 1.000 mm (Meter-gauge), tà vẹt bê tông dự ứng lực & tà vẹt thép cổ trên nền đá dăm",
+    "construction_era": "1902-1906 (Thời Pháp thuộc, tuyến đường sắt Huế - Đà Nẵng dài 28 km qua 18 cầu và 6 hầm)"
+  },
+  "site_plan_footprint": {
+    "plan_geometry": "Tuyến cầu uốn cong nhẹ hình cánh cung bán kính R=185m hướng Bắc Tây Bắc - Nam Đông Nam (bearing 158°), bắc ngang hẻm suối đá Đồn Cả dưới chân Ga Hải Vân Bắc",
+    "sub_anchors": [
+      {
+        "name": "Mo_Cau_Phia_Bac_Lang_Co",
+        "role": "Mố đá trọng lực phía Bắc nối hướng Ga Hải Vân Bắc",
+        "wgs84": {
+          "lat": 16.19762,
+          "lon": 108.13231,
+          "elevation_asl_m": 342.8
+        },
+        "gltf_xyz": {
+          "x": -1891.96,
+          "y": 342.8,
+          "z": -10312.82
+        },
+        "tile_id": "T_E00_N01"
+      },
+      {
+        "name": "Tam_Tru_Giua_Suoi_Don_Ca",
+        "role": "Tâm khe suối đá cuội Đồn Cả (Master Local Origin 0,0,0)",
+        "wgs84": {
+          "lat": 16.1972,
+          "lon": 108.1325,
+          "elevation_asl_m": 321.8
+        },
+        "gltf_xyz": {
+          "x": -1871.64,
+          "y": 321.8,
+          "z": -10266.05
+        },
+        "tile_id": "T_E00_N01"
+      },
+      {
+        "name": "Mo_Cau_Phia_Nam_Hai_Van",
+        "role": "Mố đá trọng lực phía Nam hướng lên hầm đường sắt đèo Hải Vân",
+        "wgs84": {
+          "lat": 16.19678,
+          "lon": 108.13269,
+          "elevation_asl_m": 343.3
+        },
+        "gltf_xyz": {
+          "x": -1851.32,
+          "y": 343.3,
+          "z": -10219.27
+        },
+        "tile_id": "T_E00_N01"
+      }
+    ],
+    "ecology_context": "Rừng nhiệt đới thường xanh sườn Bắc đèo Hải Vân (độ che phủ >85%), khe suối đá tảng granite tự nhiên chảy hướng Đông Bắc xuống vịnh Lăng Cô"
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_weathered_granite_masonry",
+      "part_usage": "Thân 3 trụ cầu vát thuôn, 2 mố cầu và mặt tường cánh xây đá hộc cắt vuông mạch vữa sâu",
+      "base_color_hex": "#8B8374",
+      "secondary_variation_hex": "#A89B84",
+      "roughness": 0.88,
+      "metallic": 0.0,
+      "normal_detail": "Khối đá granite xám vàng rêu phong, mạch vữa vôi tam hợp lõm 15mm"
+    },
+    {
+      "material_id": "mat_arch_voussoir_ochre_stone",
+      "part_usage": "Vành cuốn 4 vòm bán nguyệt (voussoirs) và gờ phào đỉnh cầu",
+      "base_color_hex": "#B59E7A",
+      "secondary_variation_hex": "#6E6759",
+      "roughness": 0.84,
+      "metallic": 0.0,
+      "normal_detail": "Đá chẻ xếp hướng tâm vòm bán nguyệt kèm vệt nước mưa và địa y xanh rêu (#4E5D42)"
+    },
+    {
+      "material_id": "mat_rusted_steel_rail_and_guard",
+      "part_usage": "Hai thanh ray thép khổ 1000mm, bản tà vẹt kẹp ray và lan can sắt bảo vệ hai bên lối tuần cầu",
+      "base_color_hex": "#4A433D",
+      "secondary_variation_hex": "#734F38",
+      "roughness": 0.45,
+      "metallic": 0.82,
+      "normal_detail": "Đỉnh mặt ray sáng kim loại ma sát bánh tàu (#B8BEC4), sườn ray và lan can thép sơn xám gỉ nâu"
+    },
+    {
+      "material_id": "mat_crushed_ballast_and_boulders",
+      "part_usage": "Nền đá dăm đường sắt (ballast), tà vẹt bê tông xám và bãi đá cuội lòng suối Đồn Cả",
+      "base_color_hex": "#6E7073",
+      "secondary_variation_hex": "#949088",
+      "roughness": 0.93,
+      "metallic": 0.0,
+      "normal_detail": "Đá dăm cạnh sắc 4-6cm trên mặt cầu và tảng đá cuội granite nhẵn dưới suối"
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_regime": "Không có đèn pha kiến trúc đô thị (khu vực rừng phòng hộ Hải Vân nguyên sinh ban đêm tối tự nhiên)",
+    "active_emissive_elements": [
+      {
+        "element": "Đèn tín hiệu đường sắt & cọc tiêu phản quang hai đầu mố cầu",
+        "color_hex": "#FFB347",
+        "kelvin": 2700,
+        "emissive_intensity": 1.4,
+        "placement": "2 cột tín hiệu cảnh báo vào cầu tại mố Bắc (z_local=-52m) và mố Nam (z_local=+52m)"
+      },
+      {
+        "element": "Đèn pha đầu máy tàu Thống Nhất / Kết nối Di sản miền Trung (optional dynamic accent)",
+        "color_hex": "#FFF1C9",
+        "kelvin": 3500,
+        "emissive_intensity": 2.2,
+        "placement": "Điểm sáng định hướng dọc tim ray khổ 1.000mm ở cao độ y_local=+22.4m"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "Gorge_Stream_Terrain_Collar",
+      "target_tris": [
+        5500,
+        9000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -14.0,
+          14.0
+        ],
+        "y": [
+          -0.8,
+          16.0
+        ],
+        "z": [
+          -72.5,
+          72.5
+        ]
+      },
+      "description": "Đế địa hình khe suối Đồn Cả, các tảng đá cuội granite và bờ taluy hai đầu mố khớp mượt địa hình T_E00_N01"
+    },
+    {
+      "part_name": "Four_Arch_Stone_Viaduct_Body",
+      "target_tris": [
+        11000,
+        22000
+      ],
+      "local_bbox_m": {
+        "x": [
+          -3.8,
+          3.8
+        ],
+        "y": [
+          -0.5,
+          22.0
+        ],
+        "z": [
+          -52.0,
+          52.0
+        ]
+      },
+      "description": "3 trụ đá hộc thuôn bậc (batter 1:20), 2 mố đá trọng lực, 4 cuốn vòm bán nguyệt khẩu độ 18m với đá chẻ voussoir nổi khối"
+    },
+    {
+      "part_name": "Curved_MeterGauge_Track_And_Sleepers",
+      "target_tris": [
+        4500,
+        9500
+      ],
+      "local_bbox_m": {
+        "x": [
+          -2.7,
+          2.7
+        ],
+        "y": [
+          21.2,
+          22.1
+        ],
+        "z": [
+          -72.5,
+          72.5
+        ]
+      },
+      "description": "Nền đá ballast, 180 thanh tà vẹt và đôi ray thép khổ 1.000mm uốn cong liên tục R=185m suốt chiều dài 145m"
+    },
+    {
+      "part_name": "Iron_Safety_Railings_And_Refuge_Bays",
+      "target_tris": [
+        3000,
+        6500
+      ],
+      "local_bbox_m": {
+        "x": [
+          -3.1,
+          3.1
+        ],
+        "y": [
+          21.5,
+          23.2
+        ],
+        "z": [
+          -55.0,
+          55.0
+        ]
+      },
+      "description": "Lan can sắt bảo vệ hai bên hành lang tuần cầu kèm 3 hốc tránh tàu nhô trên đỉnh trụ giữa"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "VnExpress - Tàu xuyên núi trên cung đường đẹp nhất Việt Nam (Cầu vòm Đồn Cả cao ~20m, dài ~100m, kết cấu vòm đá)",
+      "url": "https://vnexpress.net/tau-xuyen-nui-tren-cung-duong-dep-nhat-viet-nam-5100418.html"
+    },
+    {
+      "title": "Tuổi Trẻ / PLO - Ngắm cây cầu đường sắt hơn 100 tuổi giữa rừng già (4 vòm đá xây dựng từ 1902, cao 20m, dài 100m, lan can sắt)",
+      "url": "https://tuoitre.vn/plo/ngam-cay-cau-duong-sat-hon-100-tuoi-giua-rung-gia-109785558.htm"
+    },
+    {
+      "title": "Huế Ngày Nay - Cầu vòm dưới chân đèo Hải Vân (4 vòm đá dưới chân Ga Hải Vân Bắc)",
+      "url": "https://huengaynay.vn/du-lich/tin-tuc-su-kien/cau-vom-duoi-chan-deo-hai-van-100411.html"
+    }
+  ]
+}

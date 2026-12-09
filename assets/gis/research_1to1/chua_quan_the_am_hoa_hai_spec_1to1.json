@@ -1,0 +1,299 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_09_NGU_HANH_SON_COAST_RESORTS",
+  "worker_id": "lt03_9c1d",
+  "landmark_id": "chua_quan_the_am_hoa_hai",
+  "official_name": "Chùa Quán Thế Âm, Bảo Tàng Văn Hóa Phật Giáo & Động Quan Âm Núi Kim Sơn (Ngũ Hành Sơn)",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_S01",
+  "address": "48 Sư Vạn Hạnh, Phường Hòa Hải, Quận Ngũ Hành Sơn, TP. Đà Nẵng",
+  "architects_and_history": {
+    "founding": "Thành lập năm 1957 bởi cố Hòa thượng Thích Pháp Nhãn dưới chân ngọn Kim Sơn (một trong 5 ngọn núi đá cẩm thạch thuộc Di tích Quốc gia Đặc biệt Danh thắng Ngũ Hành Sơn), ven bờ Đông sông Cổ Cò.",
+    "buddhist_museum": "Bảo tàng Văn hóa Phật giáo đầu tiên tại Việt Nam khánh thành ngày 24/12/2015 tại tầng 2 Ngũ giác đài Sen Ngọc / Pháp Hội Đường (diện tích trưng bày ~700 m², hơn 500 hiện vật và 200 cổ vật Phật giáo).",
+    "heritage_status": "Lễ hội Quán Thế Âm Ngũ Hành Sơn (17–19/2 Âm lịch) được công nhận là Di sản Văn hóa Phi vật thể Quốc gia ngày 03/02/2021; bộ 16 tranh sứ thủy mặc Bát Tràng trên 4 tháp đạt Kỷ lục Việt Nam năm 2023."
+  },
+  "wgs84": {
+    "lat": 16.0002,
+    "lon": 108.2562,
+    "sub_anchors": {
+      "kim_son_karst_ridge_and_cave": {
+        "lat": 16.0005,
+        "lon": 108.2565
+      },
+      "bao_thap_chanh_dien_7_tang": {
+        "lat": 16.0002,
+        "lon": 108.2561
+      },
+      "ngu_giac_dai_sen_ngoc_museum": {
+        "lat": 15.9998,
+        "lon": 108.2558
+      },
+      "tuong_quan_am_marble_courtyard": {
+        "lat": 16.0,
+        "lon": 108.2556
+      },
+      "tam_quan_marble_gate_co_co_wharf": {
+        "lat": 15.9996,
+        "lon": 108.2552
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 11358.17,
+    "y": 42.44,
+    "z": 11663.21,
+    "ground_y": 42.44,
+    "tile_id": "T_E01_S01",
+    "cutout_radius_m": 110.0,
+    "local_origin_rule": "Local Origin (0,0,0) đặt tại mốc neo địa hình ngọn Kim Sơn – Chùa Quán Thế Âm (11358.17, 42.44, 11663.21); lưu ý DEM Z13 làm trơn sườn núi đá vôi Kim Sơn lên ground_y=42.44m, nên mesh cần có sườn đá cẩm thạch Kim Sơn + bậc cấp chùa bám sườn và chân móng min_y ∈ [-1.0, 0.0] m quanh tâm neo để tiệp khít DEM."
+  },
+  "orientation_and_rotation": {
+    "su_van_hanh_street_azimuth_deg": 154.0,
+    "main_sanctuary_facade_bearing_deg": 244.0,
+    "rotation_gltf_y_rad": -1.117011,
+    "orientation_notes": "Quần thể chùa tựa lưng vào vách đá dựng đứng phía Đông – Đông Bắc của ngọn Kim Sơn và xoay mặt chính diện về hướng Tây – Tây Nam (bearing 244.0°) nhìn thẳng ra bến sông Cổ Cò và Bia Vọng Giang Đài."
+  },
+  "dimensions_real_m": {
+    "hero_bounding_span_x_m": 175.0,
+    "hero_bounding_span_z_m": 130.0,
+    "span_m": [
+      175.0,
+      130.0
+    ],
+    "max_structural_height_m": 28.0,
+    "total_height_with_finial_m": 30.0,
+    "kim_son_karst_outcrop": {
+      "length_nw_se_m": 165.0,
+      "width_ne_sw_m": 68.0,
+      "cliff_relative_relief_m": 46.0,
+      "quan_am_cave_portal_wx_h_m": [
+        6.5,
+        5.2
+      ],
+      "cave_depth_m": 52.0
+    },
+    "bao_thap_chanh_dien_bat_giac": {
+      "plan_geometry": "Bát giác đều (Octagonal 7-storey stupa)",
+      "base_outer_diameter_m": 18.5,
+      "top_tier_diameter_m": 8.2,
+      "structural_roof_height_m": 28.0,
+      "phap_an_hand_finial_height_m": 2.0,
+      "udumbara_lotus_crown_petals": 40
+    },
+    "phap_hoi_duong_and_ngu_giac_dai_sen_ngoc": {
+      "plan_geometry": "Tổ hợp Pháp Hội Đường mái đao chồng diềm & Ngũ giác đài Sen Ngọc 3 tầng",
+      "footprint_lxw_m": [
+        42.0,
+        32.0
+      ],
+      "museum_2nd_floor_area_m2": 700.0,
+      "total_height_m": 21.5,
+      "carved_stone_approach_bridge_lxw_m": [
+        14.0,
+        6.0
+      ]
+    },
+    "courtyard_monuments_and_gates": {
+      "marble_quan_am_statue_height_m": 4.5,
+      "marble_quan_am_pedestal_height_m": 8.0,
+      "marble_quan_am_total_height_m": 12.5,
+      "four_porcelain_mural_towers_lxwxh_m": [
+        6.8,
+        6.8,
+        15.5
+      ],
+      "tam_quan_marble_gate_wx_dx_h_m": [
+        22.0,
+        5.5,
+        13.8
+      ],
+      "co_co_river_promenade_length_m": 145.0
+    }
+  },
+  "elevation_profile_m": {
+    "co_co_river_water_y_m": 0.4,
+    "riverfront_festival_square_y_m": 3.2,
+    "su_van_hanh_courtyard_datum_y_m": 5.5,
+    "kim_son_mid_slope_dem_anchor_y_m": 42.44,
+    "kim_son_limestone_crest_y_m": 52.8
+  },
+  "stories_or_spans": {
+    "bao_thap_chanh_dien": "7 tầng bát giác cao 28m + đỉnh Pháp Ấn 2m (tôn trí tượng Phật Thích Ca bằng đồng cao 2.8m nặng 4 tấn và tượng Quán Thế Âm bằng đồng cao 3.2m nặng 5 tấn)",
+    "ngu_giac_dai_phap_hoi_duong": "3 tầng kiến trúc Phật giáo Á Đông (tầng 1 giảng đường & sảnh đón, tầng 2 Bảo tàng Văn hóa Phật giáo rộng 700 m², tầng 3 điện thờ Xá lợi & Pháp bảo)",
+    "four_mural_towers": "4 tháp 3 tầng (Phước Huệ, Thái Hòa, Thành Tựu, Viên Mãn) đính 16 bức tranh sứ thủy mặc Bát Tràng độc bản",
+    "tam_quan_gate": "3 nhịp cổng vòm/mái cổ lầu 2 tầng bằng đá cẩm thạch trắng Non Nước chạm rồng phượng"
+  },
+  "materials_palette": [
+    {
+      "material_id": "MAT_NON_NUOC_WHITE_MARBLE",
+      "surface_target": "Cổng Tam Quan, tượng Quán Thế Âm cao 12.5m (cả bệ), cầu đá chạm rồng, lan can sân chùa và bậc tam cấp",
+      "base_color_hex": "#F2F0EC",
+      "secondary_variation_hex": "#DCD8D0",
+      "roughness": 0.38,
+      "metallic": 0.0,
+      "normal_detail": "Đá cẩm thạch trắng vân xám nhẹ làng đá Non Nước, chạm nổi hoa sen và rồng chầu"
+    },
+    {
+      "material_id": "MAT_IMPERIAL_DRAGON_SCALE_TILE",
+      "surface_target": "Mái Bảo tháp bát giác 7 tầng, mái chồng diềm Pháp Hội Đường, Ngũ giác đài Sen Ngọc và 4 tháp tứ linh",
+      "base_color_hex": "#B83B28",
+      "secondary_variation_hex": "#D4882A",
+      "roughness": 0.52,
+      "metallic": 0.05,
+      "normal_detail": "Ngói tráng men đỏ chu sa & vàng hoàng lưu ly hình mặt trăng vảy rồng, đầu đao gắn rồng phượng uốn cong"
+    },
+    {
+      "material_id": "MAT_TEMPLE_OCHRE_CREAM_WALL",
+      "surface_target": "Thân Bảo tháp 7 tầng, tường Pháp Hội Đường và 4 tháp Phước Huệ – Thái Hòa – Thành Tựu – Viên Mãn",
+      "base_color_hex": "#F4DC9C",
+      "secondary_variation_hex": "#E2BE68",
+      "roughness": 0.74,
+      "metallic": 0.0,
+      "normal_detail": "Tường sơn vàng kem Phật giáo truyền thống kết hợp khung ô tranh sứ thủy mặc Bát Tràng (#4C6A78 / #EAEAEA)"
+    },
+    {
+      "material_id": "MAT_GILDED_BRONZE_BUDDHA",
+      "surface_target": "Bàn tay Pháp Ấn 2m trên đỉnh tháp, 40 cánh hoa ưu đàm, tượng Thiên Thủ Thiên Nhãn và đỉnh mái",
+      "base_color_hex": "#D9A438",
+      "secondary_variation_hex": "#A8791E",
+      "roughness": 0.28,
+      "metallic": 0.88,
+      "normal_detail": "Đồng đúc mạ vàng bóng phản xạ nắng"
+    },
+    {
+      "material_id": "MAT_KIM_SON_KARST_LIMESTONE",
+      "surface_target": "Vách đá tự nhiên ngọn Kim Sơn và cửa Động Quan Âm phía sau chùa",
+      "base_color_hex": "#6E736E",
+      "secondary_variation_hex": "#3E5438",
+      "roughness": 0.88,
+      "metallic": 0.0,
+      "normal_detail": "Đá vôi cẩm thạch xám xanh nứt phong hóa thẳng đứng xen dây leo và cây bồ đề bám vách"
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_summary": "Chiếu sáng tâm linh lễ hội Quán Thế Âm: Bảo tháp 7 tầng và Pháp Hội Đường rực sáng vàng kim, tượng Quán Thế Âm đá trắng được chiếu spotlight trắng ấm nổi bật trên nền vách núi Kim Sơn trầm mặc và mặt sông Cổ Cò lung linh hoa đăng.",
+    "emissive_zones": [
+      {
+        "zone": "7-Storey Octagonal Stupa Eaves & Finial",
+        "color_hex": "#FFD275",
+        "color_temp_k": 2800,
+        "intensity_cd_m2": 520,
+        "pattern": "Đèn LED dây viền 7 tầng mái đao bát giác và đèn pha chiếu rực bàn tay Pháp Ấn trên đỉnh 30m"
+      },
+      {
+        "zone": "Phap Hoi Duong & Ngu Giac Dai Sen Ngoc Museum",
+        "color_hex": "#FFC466",
+        "color_temp_k": 3000,
+        "intensity_cd_m2": 440,
+        "pattern": "Đèn hắt hệ cột đỏ son chạm rồng, cửa gỗ ô hộc sáng ấm từ không gian Bảo tàng Phật giáo tầng 2"
+      },
+      {
+        "zone": "Monolithic Marble Quan Am Statue & Tam Quan Gate",
+        "color_hex": "#FFF6E5",
+        "color_temp_k": 3800,
+        "intensity_cd_m2": 480,
+        "pattern": "4 đèn pha góc thấp chiếu tôn tượng đá cẩm thạch trắng 12.5m và cổng Tam Quan ven sông Cổ Cò"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "KIM_SON_KARST_CLIFF_AND_TERRACE_BASE",
+      "local_offset_m": [
+        28.0,
+        -0.5,
+        -12.0
+      ],
+      "approx_dims_lxwxh_m": [
+        165.0,
+        68.0,
+        26.0
+      ],
+      "target_tris_budget": 8500,
+      "geometry_notes": "Khối núi đá cẩm thạch Kim Sơn hình quả chuông úp kèm cửa Động Quan Âm và hệ bậc đá giật cấp kết nối với sân chùa; chân đế min_y = -0.90m ôm khít mặt DEM ground_y = 42.44m."
+    },
+    {
+      "part_name": "BAO_THAP_BAT_GIAC_7_TANG",
+      "local_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        18.5,
+        18.5,
+        30.0
+      ],
+      "target_tris_budget": 9500,
+      "geometry_notes": "Bảo tháp chính điện bát giác 7 tầng cao 28m thu dần theo tỷ lệ chuẩn, 56 đầu đao cong vảy rồng, đỉnh đài hoa ưu đàm 40 cánh và bàn tay Pháp Ấn cao 2m."
+    },
+    {
+      "part_name": "PHAP_HOI_DUONG_NGU_GIAC_DAI_MUSEUM",
+      "local_offset_m": [
+        -26.0,
+        -1.5,
+        22.0
+      ],
+      "approx_dims_lxwxh_m": [
+        42.0,
+        32.0,
+        21.5
+      ],
+      "target_tris_budget": 11000,
+      "geometry_notes": "Tòa Pháp Hội Đường kết hợp Ngũ giác đài Sen Ngọc 3 tầng (Bảo tàng Phật giáo 700 m² ở tầng 2), cột trụ lớn chạm rồng, cầu đá dẫn qua hồ sen trước sảnh."
+    },
+    {
+      "part_name": "TUONG_QUAN_AM_MARBLE_AND_FOUR_MURAL_TOWERS",
+      "local_offset_m": [
+        -42.0,
+        -2.0,
+        -8.0
+      ],
+      "approx_dims_lxwxh_m": [
+        58.0,
+        52.0,
+        15.5
+      ],
+      "target_tris_budget": 7500,
+      "geometry_notes": "Tượng Quán Thế Âm đá trắng cao 4.5m trên đài sen bát giác cao 8.0m ở sân trung tâm, bao quanh bởi 4 tháp Phước Huệ, Thái Hòa, Thành Tựu, Viên Mãn gắn 16 khung tranh sứ Bát Tràng."
+    },
+    {
+      "part_name": "TAM_QUAN_MARBLE_GATE_AND_CO_CO_PROMENADE",
+      "local_offset_m": [
+        -72.0,
+        -2.5,
+        10.0
+      ],
+      "approx_dims_lxwxh_m": [
+        24.0,
+        130.0,
+        13.8
+      ],
+      "target_tris_budget": 5500,
+      "geometry_notes": "Cổng Tam Quan 3 lối vào bằng đá cẩm thạch trắng trên trục Sư Vạn Hạnh cùng lan can đá bến sông Cổ Cò phục vụ lễ hội rước ánh sáng & đua thuyền."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Người Quan Sát — Kiến trúc Bảo tháp chính điện bát giác 7 tầng Chùa Quán Thế Âm",
+      "url": "https://nguoiquansat.vn/chiem-bai-tuong-quan-the-am-cao-3-2m-nang-5-tan-o-ngoi-chua-hon-tram-tuoi-cuoi-cung-bo-tat-thich-quang-duc-tru-tri-98149.html",
+      "verified_facts": "Bảo tháp chính điện bát giác 7 tầng cao 28m, nóc tháp bàn tay Pháp Ấn cao 2m và 40 cánh hoa ưu đàm, mái ngói hình mặt trăng vảy rồng; tượng Thích Ca cao 2.80m nặng 4 tấn, tượng Quán Thế Âm đồng cao 3.2m nặng 5 tấn."
+    },
+    {
+      "title": "Báo Pháp Luật TP.HCM / Tuổi Trẻ — Khánh thành Bảo tàng Văn hóa Phật giáo đầu tiên của Việt Nam",
+      "url": "https://tuoitre.vn/plo/hien-vat-ky-bi-trong-bao-tang-van-hoa-phat-giao-dau-tien-cua-viet-nam-post372323.html",
+      "verified_facts": "Bảo tàng Văn hóa Phật giáo diện tích khoảng 700 m² đặt tại tầng 2 Ngũ giác đài Sen Ngọc trong khuôn viên chùa Quán Thế Âm, khánh thành 24/12/2015 với 500 hiện vật (200 cổ vật)."
+    },
+    {
+      "title": "Tạp chí Nghiên cứu Phật học — Chùa Quán Thế Âm Đà Nẵng, Tượng đá & 4 Tháp tranh sứ",
+      "url": "https://tapchinghiencuuphathoc.vn/da-nang-ngoi-chua-quan-the-am-linh-thieng.html",
+      "verified_facts": "Tượng Quán Thế Âm đá nguyên khối cao 4.5m trên bệ cao 8m; Pháp Hội Đường kiến trúc chạm rồng có cầu đá phía trước; 16 bức tranh sứ thủy mặc Bát Tràng trên 4 tháp Phước Huệ, Thái Hòa, Thành Tựu, Viên Mãn (Kỷ lục VN 2023)."
+    },
+    {
+      "title": "Báo Thanh Niên — Ngũ giác đài Sen Ngọc, Núi Kim Sơn & Sông Cổ Cò tại Chùa Quán Thế Âm",
+      "url": "https://thanhnien.vn/lai-lich-dac-biet-cua-ngoi-chua-duoc-chon-ton-tri-xa-loi-duc-phat-185250527125712073.htm",
+      "verified_facts": "48 Sư Vạn Hạnh dưới chân ngọn Kim Sơn ven sông Cổ Cò; lễ hội Quán Thế Âm công nhận Di sản Văn hóa Phi vật thể Quốc gia ngày 03/02/2021."
+    }
+  ]
+}

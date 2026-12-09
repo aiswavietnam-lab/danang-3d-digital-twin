@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_09_NGU_HANH_SON_COAST_RESORTS",
+  "worker_id": "lt03_9c1d",
+  "landmark_id": "ngu_hanh_son_resorts_strip",
+  "official_name": "Dải Đô Thị Nghỉ Dưỡng Ven Biển Ngũ Hành Sơn (Trục Đại Lộ Võ Nguyên Giáp – Trường Sa – Bãi Biển Non Nước)",
+  "category": "coastal_resort_corridor",
+  "tile_id": "T_E01_S01",
+  "secondary_tiles": [
+    "T_E01_S02"
+  ],
+  "linked_microblocks": [
+    "MB_DN_NON_NUOC_RESORT",
+    "MB_DN_NGU_HANH_SON",
+    "MB_DN_AN_THUONG_PHOBIEN"
+  ],
+  "wgs84": {
+    "lat": 16.012,
+    "lon": 108.268,
+    "corridor_endpoints": {
+      "north_start_pullman_khue_my": {
+        "lat": 16.0445,
+        "lon": 108.249
+      },
+      "midpoint_non_nuoc_beach": {
+        "lat": 16.012,
+        "lon": 108.268
+      },
+      "south_end_tan_tra_quang_nam_border": {
+        "lat": 15.9705,
+        "lon": 108.2845
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 12620.19,
+    "y": 5.8,
+    "z": 10350.29,
+    "ground_y": 5.8,
+    "microblock_non_nuoc_center_gltf": {
+      "x": 12620.19,
+      "y": -0.3,
+      "z": 10350.29
+    },
+    "corridor_bounds_gltf": {
+      "x_min": 10480.0,
+      "x_max": 14450.0,
+      "z_min": 6730.0,
+      "z_max": 14970.0
+    },
+    "tile_id": "T_E01_S01",
+    "local_origin_rule": "Tâm tham chiếu toàn dải đặt tại trung điểm Bãi biển Non Nước (12620.19, 5.80, 10350.29) trùng tâm X/Z của tiểu khu MB_DN_NON_NUOC_RESORT trong ô T_E01_S01; mọi phân khu con giữ nguyên tọa độ glTF tuyệt đối theo công thức Web-Mercator cos(16.105°)."
+  },
+  "orientation_and_rotation": {
+    "truong_sa_boulevard_mean_azimuth_deg": 159.2,
+    "beach_normal_seaward_bearing_deg": 69.2,
+    "rotation_gltf_y_rad": 1.933825,
+    "orientation_notes": "Tuyến Võ Nguyên Giáp – Trường Sa chạy thẳng tắp theo phương Bắc Tây Bắc – Nam Đông Nam (azimuth 158.0° ở Khuê Mỹ chuyển dần sang 160.5° ở Tân Trà); toàn bộ mặt bằng resort và trục hồ bơi chính đặt vuông góc hướng ra vịnh Non Nước (bearing 69.2°)."
+  },
+  "dimensions_real_m": {
+    "corridor_total_length_m": 9120.0,
+    "extended_truong_sa_route_length_m": 11800.0,
+    "resort_strip_cross_depth_ew_m": 320.0,
+    "span_m": [
+      9120.0,
+      380.0
+    ],
+    "max_structural_height_m": 98.48,
+    "typical_lowrise_resort_height_m": 24.0,
+    "typical_villa_height_m": 10.5,
+    "truong_sa_boulevard_cross_section": {
+      "total_right_of_way_m": 48.0,
+      "carriageway_each_side_m": 15.0,
+      "lanes_total": 6,
+      "central_landscaped_median_m": 6.0,
+      "sidewalk_each_side_m": 6.0
+    },
+    "coastal_morphology_m": {
+      "dry_white_sand_beach_width_m": 62.0,
+      "dune_and_coconut_buffer_width_m": 28.0,
+      "mandatory_coastal_setback_m": 50.0,
+      "sheraton_signature_infinity_pool_lxw_m": [
+        250.0,
+        22.0
+      ],
+      "naman_bamboo_hall_span_lxwxh_m": [
+        28.0,
+        17.5,
+        9.5
+      ],
+      "naman_hay_hay_bamboo_height_m": 8.5
+    }
+  },
+  "elevation_profile_m": {
+    "sea_bed_nearshore_y_m": -0.3,
+    "water_plane_y_m": 0.05,
+    "swash_and_wet_sand_y_m": 0.65,
+    "dry_beach_berm_y_m": 2.4,
+    "resort_lawn_and_pool_decks_y_m": 5.8,
+    "truong_sa_road_crown_range_y_m": [
+      4.8,
+      9.9
+    ],
+    "golf_links_west_dunes_y_m": 11.5
+  },
+  "stories_or_spans": {
+    "total_5star_resorts_count": "Hơn 25 khu nghỉ dưỡng 4–5 sao quốc tế dọc trục Võ Nguyên Giáp – Trường Sa",
+    "beachfront_villas_tier": "1–2 tầng (cao 7.5–11.5m), mật độ xây dựng thấp 15–22%, mái ngói đất nung, mái đá đen hoặc mái tre sinh thái",
+    "main_resort_hotel_wings": "4–6 tầng (cao 16.5–30.5m) lùi sâu 120–200m so với mép nước biển",
+    "accent_condotel_clusters": "3 cụm điểm nhấn cao tầng (16–28 tầng, cao 55.99m – 98.48m theo dữ liệu GIS T_E01_S01) nằm sát biên đường Trường Sa"
+  },
+  "sub_zones_1to1": [
+    {
+      "zone_id": "NHS_STRIP_01_PULLMAN_FURAMA_ARIYANA",
+      "name": "Cụm Bắc Mỹ An – Khuê Mỹ (Pullman Danang, Furama Resort & Villas, Cung Hội nghị Ariyana)",
+      "address_range": "101 – 109 Võ Nguyên Giáp, P. Khuê Mỹ, Q. Ngũ Hành Sơn",
+      "wgs84": {
+        "lat": 16.0398,
+        "lon": 108.2508
+      },
+      "gltf": {
+        "x": 10780.64,
+        "y": 9.83,
+        "z": 7256.84
+      },
+      "tile_id": "T_E01_S01",
+      "lot_span_along_coast_m": 1250.0,
+      "lot_depth_ew_m": 280.0,
+      "dominant_heights_m": [
+        18.5,
+        24.5,
+        34.0
+      ],
+      "stories_summary": "Khối khách sạn nghỉ dưỡng 4–6 tầng mái ngói đỏ/hiện đại, Cung Hội nghị Ariyana 3 tầng (12.000 m² GFA) và 68+ biệt thự biển 2 tầng."
+    },
+    {
+      "zone_id": "NHS_STRIP_02_TIA_OLALANI_CROWNE_HIGHRISE",
+      "name": "Cụm Khuê Mỹ Nam – Bắc Hòa Hải (TIA Wellness / Fusion Maia, Olalani, Crowne Plaza & Cụm Cao Tầng Biển)",
+      "address_range": "Võ Nguyên Giáp – Số 08 Võ Nguyên Giáp – Lô Bắc Trường Sa",
+      "wgs84": {
+        "lat": 16.0322,
+        "lon": 108.2548
+      },
+      "gltf": {
+        "x": 11208.44,
+        "y": 4.82,
+        "z": 8102.57
+      },
+      "tile_id": "T_E01_S01",
+      "lot_span_along_coast_m": 1650.0,
+      "lot_depth_ew_m": 260.0,
+      "dominant_heights_m": [
+        16.0,
+        39.5,
+        91.17
+      ],
+      "stories_summary": "Kết hợp biệt thự spa 1–2 tầng với cụm khách sạn/condotel cao tầng (GIS đo thực tế cao 90.84–91.17m ~ 26 tầng tại x=11190..11240, z=8069..8126)."
+    },
+    {
+      "zone_id": "NHS_STRIP_03_HYATT_REGENCY_MARBLE_GATEWAY",
+      "name": "Cụm Hyatt Regency Danang Resort & Spa (Cửa ngõ Đông Bắc Danh thắng Ngũ Hành Sơn)",
+      "address_range": "05 Trường Sa, P. Hòa Hải, Q. Ngũ Hành Sơn",
+      "wgs84": {
+        "lat": 16.013,
+        "lon": 108.2637
+      },
+      "gltf": {
+        "x": 12160.3,
+        "y": 6.4,
+        "z": 10239.02
+      },
+      "tile_id": "T_E01_S01",
+      "lot_span_along_coast_m": 780.0,
+      "lot_depth_ew_m": 310.0,
+      "dominant_heights_m": [
+        16.5,
+        38.0,
+        44.0
+      ],
+      "stories_summary": "Diện tích ~20 ha; khối khách sạn 4 tầng (199 phòng), 3 tháp Residence A/B/C/D 6–12 tầng mặt dựng trắng tối giản và 23 biệt thự hồ bơi 3 phòng ngủ hướng bãi tắm Non Nước."
+    },
+    {
+      "zone_id": "NHS_STRIP_04_NON_NUOC_MARRIOTT_MELIA_SANDY",
+      "name": "Cụm Trung tâm Bãi tắm Non Nước (Danang Marriott Resort, Melia Danang, Sandy Beach & Non Nuoc Villas)",
+      "address_range": "07 – 23 Trường Sa, P. Hòa Hải, Q. Ngũ Hành Sơn (đối diện Thủy Sơn – Ngũ Hành Sơn)",
+      "wgs84": {
+        "lat": 16.0038,
+        "lon": 108.2674
+      },
+      "gltf": {
+        "x": 12556.02,
+        "y": 9.76,
+        "z": 11262.67
+      },
+      "tile_id": "T_E01_S01",
+      "lot_span_along_coast_m": 1850.0,
+      "lot_depth_ew_m": 290.0,
+      "dominant_heights_m": [
+        15.0,
+        28.0,
+        58.59
+      ],
+      "stories_summary": "Khớp trực tiếp tiểu khu MB_DN_NON_NUOC_RESORT (center 12620.19, 10350.29) và cụm GIS cao 55.99–58.59m; chuỗi khách sạn Tân cổ điển/Đương đại 4–16 tầng và hơn 120 biệt thự mái ngói sát biển."
+    },
+    {
+      "zone_id": "NHS_STRIP_05_SHERATON_GRAND_INFINITY_250M",
+      "name": "Cụm Sheraton Grand Danang Beach Resort & SPA (Hồ bơi vô cực 250m)",
+      "address_range": "35 Trường Sa, P. Hòa Hải, Q. Ngũ Hành Sơn",
+      "wgs84": {
+        "lat": 15.9863,
+        "lon": 108.2723
+      },
+      "gltf": {
+        "x": 13080.08,
+        "y": 6.93,
+        "z": 13209.68
+      },
+      "tile_id": "T_E01_S01",
+      "lot_span_along_coast_m": 620.0,
+      "lot_depth_ew_m": 340.0,
+      "dominant_heights_m": [
+        24.0,
+        30.33
+      ],
+      "stories_summary": "Hai khối khách sạn 6 tầng song song (Khu I 130 phòng, Khu II 128 phòng, tổng 258 phòng + bãi đáp trực thăng VIP) ôm trọn hồ bơi vô cực dài 250.0m × rộng 22.0m chạy thẳng từ sảnh lễ tân ra sát biển."
+    },
+    {
+      "zone_id": "NHS_STRIP_06_OCEAN_VILLAS_NAMAN_TAN_TRA_SOUTH",
+      "name": "Cụm Nam Trường Sa – Tân Trà (The Ocean Villas, Sân Golf BRG Danang, Naman Retreat & Tổ hợp giáp ranh Quảng Nam)",
+      "address_range": "Tổ 74 Trường Sa – Giáp ranh Điện Ngọc (Quảng Nam)",
+      "wgs84": {
+        "lat": 15.9755,
+        "lon": 108.2815
+      },
+      "gltf": {
+        "x": 14064.02,
+        "y": 7.8,
+        "z": 14411.18
+      },
+      "tile_id": "T_E01_S01",
+      "lot_span_along_coast_m": 2400.0,
+      "lot_depth_ew_m": 420.0,
+      "dominant_heights_m": [
+        8.5,
+        9.5,
+        14.0,
+        63.94,
+        98.48
+      ],
+      "stories_summary": "The Ocean Villas (115 biệt thự 2 tầng đối diện sân golf 36 hố BRG/Montgomerie), Naman Retreat 3.4 ha (kiến trúc tre Võ Trọng Nghĩa: nhà hàng Hay Hay cao 8.5m, hội trường tre vượt nhịp 13.5m cao 9.5m, khối Babylon 3 tầng phủ cây xanh) và cụm tháp condotel Nam Trường Sa (GIS cao 63.9m–98.5m)."
+    }
+  ],
+  "materials_palette": [
+    {
+      "material_id": "MAT_NON_NUOC_WHITE_SAND",
+      "surface_target": "Dải bãi cát trắng mịn Mỹ An – Non Nước – Tân Trà rộng 50–80m",
+      "base_color_hex": "#EFE6D5",
+      "secondary_variation_hex": "#DECFA8",
+      "roughness": 0.9,
+      "metallic": 0.0,
+      "normal_detail": "Cát biển hạt mịn sáng màu, vùng mép nước ẩm chuyển sang #C4B28C với roughness 0.32"
+    },
+    {
+      "material_id": "MAT_TRUONG_SA_ASPHALT_BOULEVARD",
+      "surface_target": "Mặt đường nhựa 6 làn đại lộ Võ Nguyên Giáp – Trường Sa và vỉa hè lát đá granite",
+      "base_color_hex": "#33373D",
+      "secondary_variation_hex": "#9EA3A8",
+      "roughness": 0.82,
+      "metallic": 0.0,
+      "normal_detail": "Nhựa đường bê tông asphalt xám đen kẻ vạch sơn phản quang trắng #F5F5F5, dải phân cách trồng cọ dầu và hoa giấy"
+    },
+    {
+      "material_id": "MAT_RESORT_TERRACOTTA_AND_SLATE_ROOF",
+      "surface_target": "Hệ mái biệt thự biển (Furama Villas, Marriott Non Nuoc, Sandy Beach, Ocean Villas)",
+      "base_color_hex": "#B34A34",
+      "secondary_variation_hex": "#434A52",
+      "roughness": 0.68,
+      "metallic": 0.0,
+      "normal_detail": "Xen kẽ ngói đỏ truyền thống Đông Dương và ngói đá slate xám đen hiện đại (Hyatt / Ocean Villas)"
+    },
+    {
+      "material_id": "MAT_MODERN_RESORT_WHITE_FACADE",
+      "surface_target": "Khối khách sạn 4–6 tầng và tháp căn hộ biển (Hyatt Regency, Sheraton Grand, Melia)",
+      "base_color_hex": "#F4F3EF",
+      "secondary_variation_hex": "#D8D4CA",
+      "roughness": 0.65,
+      "metallic": 0.05,
+      "normal_detail": "Tường sơn trắng kem chống kiềm kết hợp lan can kính cường lực xanh biển #386B7D"
+    },
+    {
+      "material_id": "MAT_VTN_NATURAL_BAMBOO_THATCH",
+      "surface_target": "Cụm kiến trúc tre Naman Retreat (Nhà hàng Hay Hay, Hội trường tre, Beach Bar)",
+      "base_color_hex": "#C59B5F",
+      "secondary_variation_hex": "#8F6B39",
+      "roughness": 0.78,
+      "metallic": 0.0,
+      "normal_detail": "Khung vòm tre tầm vông & tre luồng xử lý tự nhiên đan hệ vỏ hyperboloid"
+    },
+    {
+      "material_id": "MAT_INFINITY_POOL_AND_TROPICAL_PALMS",
+      "surface_target": "Chuỗi hồ bơi vô cực hướng biển (đặc biệt hồ 250m tại Sheraton Grand) và thảm dừa biển",
+      "base_color_hex": "#189AB4",
+      "secondary_variation_hex": "#2E6F40",
+      "roughness": 0.14,
+      "metallic": 0.05,
+      "normal_detail": "Mặt nước hồ bơi xanh ngọc bích tương phản với tán dừa xanh nhiệt đới mật độ cao"
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_summary": "Trục ánh sáng kép chạy dài 11.8 km: dải đèn cao áp đôi vàng ấm dọc đại lộ Trường Sa ở phía Tây, và chuỗi hồ bơi phát sáng xanh ngọc cùng đèn sân vườn resort dịu nhẹ bảo vệ không gian biển đêm ở phía Đông.",
+    "emissive_zones": [
+      {
+        "zone": "Truong Sa – Vo Nguyen Giap 6-Lane Boulevard Streetlights",
+        "color_hex": "#FFD080",
+        "color_temp_k": 3000,
+        "intensity_cd_m2": 600,
+        "pattern": "Cột đèn đôi trên dải phân cách giữa rộng 6m, bước cột đều 35m suốt chiều dài tuyến"
+      },
+      {
+        "zone": "Resort Hotel Balconies & Lobby Pavilions",
+        "color_hex": "#FFE4B5",
+        "color_temp_k": 2700,
+        "intensity_cd_m2": 340,
+        "pattern": "Ánh sáng nội thất ấm hắt qua cửa kính ban công các khối 4–6 tầng và vòm tre Naman Retreat"
+      },
+      {
+        "zone": "250m Sheraton Infinity Pool & Coastal Pool Chain",
+        "color_hex": "#2CE5F2",
+        "color_temp_k": 4800,
+        "intensity_cd_m2": 260,
+        "pattern": "Dải nước phát sáng xanh cyan kéo dài 250m vuông góc bờ biển cùng các hồ bơi villa lấp lánh"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "TERRAIN_COASTAL_BEACH_AND_DUNE_STRIP",
+      "local_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        380.0,
+        9120.0,
+        11.8
+      ],
+      "target_tris_budget": 18000,
+      "geometry_notes": "Dải địa hình bờ biển liên tục khớp biên 0.000m với lưới DEM ô T_E01_S01 (bước lưới 62.5m/31.25m), tách rõ mặt cát ướt, bãi cát khô rộng 62m và nền cỏ resort."
+    },
+    {
+      "part_name": "TRUONG_SA_VO_NGUYEN_GIAP_6LANE_CORRIDOR",
+      "local_offset_m": [
+        -165.0,
+        0.2,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        48.0,
+        9120.0,
+        0.4
+      ],
+      "target_tris_budget": 8500,
+      "geometry_notes": "Mặt cắt chuẩn 48m gồm 2 lòng đường 15m, dải phân cách trồng cọ 6m, hai vỉa hè granite 6m và cổng chào vào từng resort."
+    },
+    {
+      "part_name": "RESORT_MAIN_WINGS_4_TO_6_STORIES",
+      "local_offset_m": [
+        -65.0,
+        0.0,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        140.0,
+        8600.0,
+        30.5
+      ],
+      "target_tris_budget": 36000,
+      "geometry_notes": "Các tổ hợp khối chính chữ U / chữ V hướng biển (Pullman, Furama, Hyatt Regency, Marriott, Melia, Sheraton Grand 2 khối 6 tầng)."
+    },
+    {
+      "part_name": "BEACHFRONT_POOL_VILLAS_AND_BAMBOO_PAVILIONS",
+      "local_offset_m": [
+        35.0,
+        -1.2,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        110.0,
+        8800.0,
+        11.5
+      ],
+      "target_tris_budget": 32000,
+      "geometry_notes": "Quần thể hơn 350 căn biệt thự biển 1–2 tầng mái ngói/mái đá, hồ bơi riêng, kèm cụm nhà hàng tre Hay Hay (cao 8.5m) & hội trường tre (cao 9.5m) tại Naman Retreat."
+    },
+    {
+      "part_name": "INFINITY_POOLS_AND_COCONUT_GROVES",
+      "local_offset_m": [
+        55.0,
+        -1.5,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        90.0,
+        9000.0,
+        14.0
+      ],
+      "target_tris_budget": 16000,
+      "geometry_notes": "Mặt nước hồ bơi vô cực (tiêu điểm là hồ 250m × 22m tại Sheraton Grand) và hàng ngàn cây dừa biển instanced chạy dọc ranh giới bãi tắm công cộng."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Báo Tuổi Trẻ — Tuyến đường Trường Sa – Võ Nguyên Giáp dài 12km quy tụ hơn 30 thương hiệu resort 4–5 sao",
+      "url": "https://tuoitre.vn/tuyen-duong-nhieu-resort-hang-sang-tai-da-nang-thu-hut-nha-dau-tu-2021042010404015.htm",
+      "verified_facts": "Tuyến đường Trường Sa dài ~12km nối Võ Nguyên Giáp – Hoàng Sa đến giáp Hội An (Quảng Nam), chạy dọc vịnh Non Nước với hơn 30 thương hiệu khách sạn/resort 4–5 sao và sân golf."
+    },
+    {
+      "title": "Hyatt Regency Danang Resort & Spa & GeoNames — 05 Trường Sa Specifications",
+      "url": "https://www.hyatt.com/hyatt-regency/en-US/danhr-hyatt-regency-danang-resort-and-spa",
+      "verified_facts": "05 Truong Sa Street, WGS84 (16.0130, 108.2637); 199 rooms & suites in 4-storey blocks, 145 residences (1–3 bedrooms), 23 three-bedroom pool villas."
+    },
+    {
+      "title": "Danang Fantasticity & Pullman Danang — Sheraton Grand Danang 250m Infinity Pool & 5-Star Strip Addresses",
+      "url": "https://danangfantasticity.com/welcome-to-sheraton-grand-danang-beach-resort-spa-embracing-leisure-with-a-fresh-identity",
+      "verified_facts": "Sheraton Grand Danang at 35 Truong Sa features two 6-storey wings (130 + 128 = 258 rooms, VIP helipad) and Da Nang's longest 250-meter infinity pool; Pullman at 101 Vo Nguyen Giap, Marriott at 07 & 23 Truong Sa, Melia at 19 Truong Sa."
+    },
+    {
+      "title": "VTN Architects (Vo Trong Nghia) & Domus — Naman Retreat Masterplan & Bamboo Structures",
+      "url": "https://www.domusweb.it/en/architecture/2015/11/03/vo_trong_nghia_naman_retreat_conference_hall.html",
+      "verified_facts": "Naman Retreat on Truong Sa Road covers 3.4 ha with 80 bungalows & Babylon hotel; Hay Hay Restaurant 8.5m bamboo hyperboloid shell; Bamboo Conference Hall 13.5m + 4.0m span and 9.5m roof height."
+    }
+  ]
+}

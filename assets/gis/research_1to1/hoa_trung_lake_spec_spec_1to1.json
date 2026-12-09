@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_11_BANA_HOAVANG_ECOLOGY",
+  "worker_id": "lt05_b4c8",
+  "lane": "DATA_RESEARCH_1TO1",
+  "downstream_consumers": [
+    "MICRO_1TO1_MB_DN_HOA_TRUNG_LAKE"
+  ],
+  "landmark_id": "hoa_trung_lake_spec",
+  "official_name": "Hồ Chứa Nước Hòa Trung & Thảo Nguyên Sinh Thái Hòa Liên – Hòa Ninh",
+  "administrative_location": "Thôn Tân Ninh, xã Hòa Liên & xã Hòa Ninh (huyện Hòa Vang) giáp phường Hòa Hiệp Bắc (quận Liên Chiểu), TP. Đà Nẵng",
+  "tile_id": "T_W01_N00",
+  "wgs84": {
+    "lat": 16.079,
+    "lon": 108.089,
+    "altitude_asl_m": 9.47,
+    "sub_anchors_wgs84": {
+      "microblock_contract_center_MB_DN_HOA_TRUNG_LAKE": {
+        "lat": 16.079,
+        "lon": 108.089,
+        "elevation_m": 9.47,
+        "note": "Tâm ô tiểu khu 1×1 km MB_DN_HOA_TRUNG_LAKE trong LOD3_PBR_HERO_CONTRACT.json (cửa ngõ hạ lưu kênh chính Hòa Trung – đường dẫn lên Hòa Liên / Bà Nà)"
+      },
+      "main_earthfill_dam_south_abutment": {
+        "lat": 16.080137,
+        "lon": 108.059422,
+        "elevation_m": 45.3,
+        "plus_code": "33J5+3Q3",
+        "gltf_xz": [
+          -9687.39,
+          2767.56
+        ]
+      },
+      "main_earthfill_dam_north_abutment": {
+        "lat": 16.088501,
+        "lon": 108.059405,
+        "elevation_m": 45.3,
+        "gltf_xz": [
+          -9689.2,
+          1836.58
+        ]
+      },
+      "reservoir_water_body_centroid": {
+        "lat": 16.0835,
+        "lon": 108.0535,
+        "elevation_m": 41.0,
+        "gltf_xz": [
+          -10320.75,
+          2393.24
+        ]
+      },
+      "western_grassland_camping_peninsula": {
+        "lat": 16.072537,
+        "lon": 108.050641,
+        "elevation_m": 42.2,
+        "plus_code": "33F2+276"
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "tile_id": "T_W01_N00",
+    "x": -6524.0,
+    "y": 9.47,
+    "ground_y": 9.47,
+    "z": 2894.12,
+    "microblock_id": "MB_DN_HOA_TRUNG_LAKE",
+    "microblock_bounds_gltf": {
+      "x_min": -7024.0,
+      "x_max": -6024.0,
+      "z_min": 2394.12,
+      "z_max": 3394.12
+    },
+    "reservoir_true_center_gltf": {
+      "tile_id": "T_W01_N00",
+      "x": -10320.75,
+      "y": 41.0,
+      "z": 2393.24
+    },
+    "main_dam_crest_line_gltf": {
+      "south_end_xz": [
+        -9687.39,
+        2767.56
+      ],
+      "north_end_xz": [
+        -9689.2,
+        1836.58
+      ],
+      "crest_y_m": 45.3
+    },
+    "bearing_deg": 0.1,
+    "dam_downstream_normal_bearing_deg": 90.1,
+    "valley_long_axis_bearing_deg": 62.0,
+    "gltf_rotation_y_rad": 0.00175,
+    "orientation_note": "Đập đất chính dài 930,34 m chạy thẳng theo trục Bắc – Nam (bearing 0,1° / 180,1° trên ảnh vệ tinh T_W01_N00), mái thượng lưu hướng Tây giữ lòng hồ ngọc bích, mái hạ lưu trồng cỏ hướng Đông (90,1°) giáp Khu Công Nghệ Cao Đà Nẵng."
+  },
+  "dimensions_real_m": {
+    "microblock_width_x_m": 1000.0,
+    "microblock_depth_z_m": 1000.0,
+    "reservoir_water_surface_area_ha": 100.0,
+    "reservoir_length_ew_m": 2000.0,
+    "reservoir_width_ns_m": 1000.0,
+    "average_water_depth_m": 10.0,
+    "max_water_depth_at_mndbt_m": 18.8,
+    "earthfill_dam_crest_length_m": 930.34,
+    "earthfill_dam_crest_width_m": 4.1,
+    "earthfill_dam_max_structural_height_m": 22.8,
+    "upstream_slope_ratio_m1": 3.0,
+    "downstream_turf_berm_thickness_m": 0.7,
+    "main_spillway_width_b_m": 30.0,
+    "emergency_spillway_width_b_m": 47.0,
+    "intake_culvert_box_b_x_h_m": [
+      1.5,
+      1.5
+    ],
+    "total_storage_capacity_million_m3": 11.25,
+    "effective_storage_capacity_million_m3": 10.67,
+    "dead_storage_capacity_million_m3": 0.58,
+    "designed_irrigation_area_ha": 950.0,
+    "water_supply_capacity_2025_m3_day": 20000.0,
+    "water_supply_capacity_2030_m3_day": 30000.0
+  },
+  "elevation_profile_m": {
+    "microblock_anchor_ground_y_m": 9.47,
+    "dead_water_level_mnc_asl_m": 26.5,
+    "seasonal_dry_camping_meadow_asl_m": 38.5,
+    "normal_pool_level_mndbt_asl_m": 41.0,
+    "main_spillway_weir_crest_asl_m": 41.1,
+    "surcharge_flood_level_mndgc_asl_m": 42.65,
+    "pmf_check_flood_level_asl_m": 43.07,
+    "existing_dam_crest_asl_m": 45.3,
+    "upgraded_concrete_parapet_asl_m": 46.0,
+    "surrounding_hills_peak_asl_m": 135.0
+  },
+  "stories_or_spans": {
+    "hydraulic_project_grade": "Công trình thủy lợi cấp II (theo QCVN 04-05:2012/BNNPTNT), khởi công 1981 – hoàn thành 1983",
+    "headworks_components_count": 4,
+    "headworks_breakdown": "01 đập đất đồng chất dài 930,34 m + 01 tràn xả lũ chính đỉnh rộng B=30 m + 01 tràn sự cố B=47 m + 01 cống lấy nước BTCT 1,5×1,5 m",
+    "seasonal_floating_islets_count": 14,
+    "ring_road_lanes": 2
+  },
+  "site_masterplan_zones": [
+    {
+      "zone_code": "HZ1_MAIN_EARTHFILL_DAM_930M",
+      "name": "Đập đất chính dài 930,34 m (mái thượng lưu lát tấm BT M250 khung 5×5 m, mái hạ lưu trồng cỏ chống xói)",
+      "gltf_center": [
+        -9688.0,
+        45.3,
+        2305.0
+      ],
+      "span_m": [
+        82.0,
+        930.34
+      ],
+      "bearing_deg": 0.1
+    },
+    {
+      "zone_code": "HZ2_BROAD_CRESTED_SPILLWAY_CULVERT",
+      "name": "Tràn xả lũ chính đỉnh rộng B=30 m (+41,10 m), tràn sự cố B=47 m & nhà van cống lấy nước 1,5×1,5 m",
+      "gltf_center": [
+        -9687.39,
+        41.1,
+        2767.56
+      ],
+      "span_m": [
+        95.0,
+        85.0
+      ],
+      "bearing_deg": 90.1
+    },
+    {
+      "zone_code": "HZ3_EMERALD_RESERVOIR_AND_ISLETS",
+      "name": "Lòng hồ Hòa Trung 100 ha & cụm 14 đảo cỏ nổi mùa nước cạn (tháng 9–10)",
+      "gltf_center": [
+        -10320.75,
+        41.0,
+        2393.24
+      ],
+      "span_m": [
+        1950.0,
+        1750.0
+      ],
+      "bearing_deg": 62.0
+    },
+    {
+      "zone_code": "HZ4_SAVANNA_CAMPING_AND_KAYAK_DOCK",
+      "name": "Thảo nguyên cỏ xanh cắm trại ven hồ, bến thuyền độc mộc/kayak & lồng bè nuôi cá địa phương",
+      "gltf_center": [
+        -10626.52,
+        41.5,
+        3613.47
+      ],
+      "span_m": [
+        480.0,
+        320.0
+      ],
+      "bearing_deg": 35.0
+    },
+    {
+      "zone_code": "HZ5_MICROBLOCK_MB_DN_HOA_TRUNG_VALLEY_CORRIDOR",
+      "name": "Ô tiểu khu 1×1 km MB_DN_HOA_TRUNG_LAKE: hành lang kênh dẫn hạ lưu Hòa Trung – trục đường Hòa Liên – ĐT602",
+      "gltf_center": [
+        -6524.0,
+        9.47,
+        2894.12
+      ],
+      "span_m": [
+        1000.0,
+        1000.0
+      ],
+      "bearing_deg": 0.0
+    }
+  ],
+  "materials_palette": [
+    {
+      "material_id": "mat_hoatrung_jade_water",
+      "label": "Mặt nước ngọt xanh ngọc bích phẳng lặng Hồ Hòa Trung (độ sâu TB 10 m)",
+      "base_color_hex": "#5E9475",
+      "secondary_colors_hex": [
+        "#427A5B"
+      ],
+      "metallic": 0.08,
+      "roughness": 0.12
+    },
+    {
+      "material_id": "mat_savanna_meadow_grass",
+      "label": "Thảm cỏ thảo nguyên xanh mượt bãi cắm trại & cồn đảo nổi mùa khô",
+      "base_color_hex": "#6E9B44",
+      "metallic": 0.0,
+      "roughness": 0.86
+    },
+    {
+      "material_id": "mat_dam_revetment_concrete_m250",
+      "label": "Bê tông M250 khung 5×5 m gia cố mái thượng lưu & đỉnh đập đất +45,30 m",
+      "base_color_hex": "#A9ACA6",
+      "metallic": 0.02,
+      "roughness": 0.8
+    },
+    {
+      "material_id": "mat_red_laterite_trail",
+      "label": "Đường đất đỏ bazan & cấp phối ven hồ dẫn vào bãi cắm trại",
+      "base_color_hex": "#A66A46",
+      "metallic": 0.0,
+      "roughness": 0.9
+    },
+    {
+      "material_id": "mat_acacia_hill_forest",
+      "label": "Rừng keo lá tràm & sườn đồi thấp chân núi Bà Nà bao quanh lòng hồ",
+      "base_color_hex": "#3D5833",
+      "metallic": 0.0,
+      "roughness": 0.89
+    }
+  ],
+  "night_lighting_spec": {
+    "has_emissive_map": false,
+    "ambient_sky_class": "Vùng tối sinh thái tự nhiên (Bortle 4 – không có đèn cao áp đô thị quanh lòng hồ, bầu trời sao rõ nét)",
+    "primary_kelvin": 2400,
+    "emissive_zones": [
+      {
+        "part": "Nhà quản lý vận hành đập & cống lấy nước đầu mối Tân Ninh",
+        "color_hex": "#FFD180",
+        "kelvin": 3000,
+        "intensity_nit_equiv": 1.6,
+        "pattern": "Đèn bảo vệ điểm đơn lẻ tại trạm van đầu mối đập đất phía Đông"
+      },
+      {
+        "part": "Cụm lều cắm trại & lửa trại dã ngoại bãi cỏ ven hồ (tuỳ chọn cảnh đêm)",
+        "color_hex": "#FF8F3F",
+        "kelvin": 2200,
+        "intensity_nit_equiv": 1.4,
+        "pattern": "Đốm sáng ấm thấp phân tán trên thảm cỏ bờ Nam – Tây Nam, phản chiếu nhẹ lên mặt hồ tĩnh"
+      },
+      {
+        "part": "Tuyến đường giao thông Khu Công Nghệ Cao / Hòa Liên trong ô MB_DN_HOA_TRUNG_LAKE",
+        "color_hex": "#FFE0A3",
+        "kelvin": 3500,
+        "intensity_nit_equiv": 2.0,
+        "pattern": "Đèn đường cao áp thưa cách 35 m dọc trục đường chính Hòa Liên"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "TERRAIN_MB_DN_HOA_TRUNG_LAKE",
+      "description": "Mesh địa hình 1×1 km giữ nguyên tiền tố TERRAIN, khớp biên tuyệt đối 0,000 m với tile cha T_W01_N00 (x ∈ [-7024, -6024], z ∈ [2394.12, 3394.12]), khắc họa đồi cỏ, kênh dẫn và nền đường Hòa Liên",
+      "local_bbox_m": {
+        "x": [
+          -500.0,
+          500.0
+        ],
+        "y": [
+          -1.0,
+          38.0
+        ],
+        "z": [
+          -500.0,
+          500.0
+        ]
+      },
+      "recommended_tris": [
+        16000,
+        36000
+      ],
+      "material_id": "mat_savanna_meadow_grass"
+    },
+    {
+      "mesh_name": "HOA_TRUNG_WATER_PLANE_AND_SHORELINE",
+      "description": "Mặt nước hồ thủy lợi phẳng lặng cao trình MNDBT +41,00 m (hoặc mặt kênh/hồ điều tiết hạ lưu trong tiểu khu) kèm viền bờ cỏ thoai thoải và 14 cồn đất nhấp nhô",
+      "local_bbox_m": {
+        "x": [
+          -500.0,
+          500.0
+        ],
+        "y": [
+          0.0,
+          32.0
+        ],
+        "z": [
+          -500.0,
+          500.0
+        ]
+      },
+      "recommended_tris": [
+        4000,
+        12000
+      ],
+      "material_id": "mat_hoatrung_jade_water"
+    },
+    {
+      "mesh_name": "EARTHFILL_DAM_930M_AND_SPILLWAY",
+      "description": " Thân đập đất dài 930,34 m đỉnh rộng 4,1 m cao trình +45,30 m, mái thượng lưu m1=3.0 lát ô bê tông 5×5 m, tràn đỉnh rộng B=30 m và cống lấy nước 1,5×1,5 m",
+      "local_bbox_m": {
+        "x": [
+          -45.0,
+          45.0
+        ],
+        "y": [
+          0.0,
+          23.0
+        ],
+        "z": [
+          -465.17,
+          465.17
+        ]
+      },
+      "recommended_tris": [
+        6000,
+        14000
+      ],
+      "material_id": "mat_dam_revetment_concrete_m250"
+    },
+    {
+      "mesh_name": "ECOLOGY_PROPS_KAYAKS_CAGES_AND_TREES",
+      "description": "Cụm bè cá nhỏ, thuyền độc mộc kayak, lều cắm trại dã ngoại bờ cỏ và dải cây keo/bạch đàn ven đồi Hòa Liên",
+      "local_bbox_m": {
+        "x": [
+          -480.0,
+          480.0
+        ],
+        "y": [
+          0.0,
+          24.0
+        ],
+        "z": [
+          -480.0,
+          480.0
+        ]
+      },
+      "recommended_tris": [
+        8000,
+        28000
+      ],
+      "material_id": "mat_acacia_hill_forest"
+    }
+  ],
+  "pbr_modeling_constraints": {
+    "target_triangle_budget": [
+      15000,
+      180000
+    ],
+    "recommended_optimal_tris": 68000,
+    "max_draw_calls": 18,
+    "max_glb_mb": 18.0,
+    "terrain_seam_rule": "Bắt buộc giữ tên mesh chứa chuỗi TERRAIN (TERRAIN_MB_DN_HOA_TRUNG_LAKE) và khóa cứng cao độ các đỉnh biên khớp 0.000 m với lưới T_W01_N00."
+  },
+  "reference_sources": [
+    {
+      "title": "Viện Khoa học Thủy lợi Việt Nam (VAWR) – Giải pháp đảm bảo an toàn công trình đầu mối hồ chứa nước Hòa Trung khi xảy ra lũ cực hạn PMF (Hoàng Ngọc Tuấn)",
+      "url": "https://vawr.org.vn/images/file/12_%20Hoang%20Ngoc%20Tuan.pdf",
+      "verified_facts": "Xây dựng 1981–1983 tại thôn Tân Ninh, xã Hòa Liên; công trình cấp II; MNDBT +41,00 m, MNC +26,50 m, MNDGC +42,65 m; V toàn bộ 11,25 triệu m³, V chết 0,58 triệu m³; đập đất dài 930,34 m, rộng đỉnh 4,1 m, cao trình đỉnh +45,30 m, mái m1=3,0; tràn chính B=30 m (+41,10 m), tràn sự cố B=47 m; cống lấy nước 1,5×1,5 m."
+    },
+    {
+      "title": "Quyết định 4107/QĐ-UBND năm 2026 của UBND TP. Đà Nẵng – Kế hoạch phòng chống thiên tai giai đoạn 2026–2030",
+      "url": "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Quyet-dinh-4107-QD-UBND-2026-ke-hoach-phong-chong-thien-tai-Da-Nang-2026-2030-725675.aspx",
+      "verified_facts": "Hồ Hòa Trung có dung tích hữu ích 10,67 triệu m³, tưới thiết kế 950 ha, cấp nước sinh hoạt 10.000 dân và công nghiệp 10.000 m³/ngày đêm."
+    },
+    {
+      "title": "Báo Đà Nẵng – Đề án Tài nguyên nước mặt TP. Đà Nẵng đến năm 2030, tầm nhìn 2045",
+      "url": "https://baodanang.vn/xay-ho-dap-nha-may-nuoc-moi-3175926.html",
+      "verified_facts": "Công suất khai thác cấp nước sinh hoạt Hồ Hòa Trung đạt 20.000 m³/ngày năm 2025 và nâng lên 30.000 m³/ngày năm 2030."
+    },
+    {
+      "title": "Hồ sơ du lịch sinh thái Hồ Hòa Trung – Diện tích mặt hồ & mùa cỏ nổi",
+      "url": "https://daivietourist.vn/ho-hoa-trung/",
+      "verified_facts": "Cách ĐT602 khoảng 7 km, cách trung tâm Đà Nẵng 20 km; mùa nước cạn tháng 9–10 lộ thảo nguyên cỏ xanh và các cồn đảo nổi."
+    }
+  ]
+}

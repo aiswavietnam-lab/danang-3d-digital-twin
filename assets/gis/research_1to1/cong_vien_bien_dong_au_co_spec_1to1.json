@@ -1,0 +1,214 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_08_SON_TRA_AN_HAI_STREETS",
+  "worker_id": "lt02_8f3a",
+  "landmark_id": "cong_vien_bien_dong_au_co",
+  "target_id": "cong_vien_bien_dong_au_co",
+  "official_name": "Công Viên Biển Đông – Tượng Mẹ Âu Cơ & Quảng Trường Bồ Câu Bãi Biển Phạm Văn Đồng – Mỹ Khê",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_N00",
+  "wgs84": {
+    "lat": 16.0665,
+    "lon": 108.2468,
+    "osm_nominatim_plaza_marker": {
+      "lat": 16.0683513,
+      "lon": 108.2459339,
+      "x_gltf": 10260.2,
+      "z_gltf": 4079.34
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 10352.83,
+    "y": 0.04,
+    "z": 4285.39,
+    "ground_y": 0.04,
+    "cutout_radius_m": 130.0,
+    "registry_span_m": [
+      220.0,
+      140.0
+    ],
+    "registry_height_m": 16.0
+  },
+  "dimensions_real_m": {
+    "total_park_area_m2": 12000.0,
+    "park_coastal_frontage_ns_m": 220.0,
+    "park_depth_ew_m": 140.0,
+    "adjacent_pham_van_dong_beach_strip_length_m": 600.0,
+    "central_red_brick_plaza_ns_m": 115.0,
+    "central_red_brick_plaza_ew_m": 78.0,
+    "au_co_monument": {
+      "pedestal_box_width_m": 3.0,
+      "pedestal_box_depth_m": 3.0,
+      "pedestal_box_height_m": 3.0,
+      "stepped_plinth_base_m": [
+        5.4,
+        0.45,
+        5.4
+      ],
+      "white_stone_sculpture_height_m": 4.9,
+      "white_stone_sculpture_width_m": 3.2,
+      "white_stone_sculpture_depth_m": 2.8,
+      "total_monument_elevation_above_plaza_m": 8.35,
+      "stone_blocks_count": 3
+    },
+    "ceremonial_columns_and_palms": {
+      "white_colonnade_pillar_height_m": 7.5,
+      "high_mast_plaza_floodlight_height_m": 16.0,
+      "coconut_palm_canopy_height_m": [
+        11.0,
+        15.5
+      ],
+      "peace_pigeon_cote_pavilion_height_m": 5.2,
+      "seafront_stepped_revetment_drop_m": 2.4
+    },
+    "hero_asset_envelope_m": {
+      "span_x_m": 140.0,
+      "span_z_m": 220.0,
+      "registry_span_pair_m": [
+        220.0,
+        140.0
+      ],
+      "max_height_m": 16.0,
+      "foundation_min_y_m": -0.5
+    }
+  },
+  "stories_or_spans": {
+    "structure_type": "Quảng trường lễ hội ven biển mở + Tượng đài điêu khắc đá trắng trên bệ granite đen + Vườn chim Hòa Bình",
+    "sculptor": "Nhà điêu khắc Lê Công Thành (1932–2019)",
+    "sculpture_installed_date": "2007-07-01 (đặt lên bệ đêm 30/06/2007 sau 45 ngày chế tác từ 3 khối đá trắng Nghệ An)",
+    "park_official_naming_date": "2010-12 (Nghị quyết HĐND TP. Đà Nẵng khóa VII)",
+    "peace_bird_garden_established": "2009-03 (khoảng 1.000–1.500 chim bồ câu trắng)",
+    "zones_count": 5,
+    "orientation_bearings_deg": {
+      "primary_seaward_axis_bearing_deg": 101.2,
+      "shoreline_tangent_bearing_deg": 11.5,
+      "gltf_rotation_y_deg": -11.2,
+      "facing_target": "Hướng thẳng ra Biển Đông và quần đảo Hoàng Sa theo trục kéo dài của đại lộ Phạm Văn Đồng"
+    }
+  },
+  "materials_palette": [
+    {
+      "part": "au_co_white_marble_sculpture",
+      "material_type": "Đá cẩm thạch trắng Nghệ An chạm khắc mịn (3 khối ghép khít)",
+      "base_color_hex": "#F5F5F0",
+      "roughness": 0.36,
+      "metallic": 0.0
+    },
+    {
+      "part": "au_co_black_granite_pedestal",
+      "material_type": "Đá hoa cương (Granite) đen bóng ốp bệ hộp vuông 3x3x3m",
+      "base_color_hex": "#1D1F22",
+      "roughness": 0.16,
+      "metallic": 0.08
+    },
+    {
+      "part": "plaza_terracotta_red_pavers",
+      "material_type": "Gạch lát quảng trường đỏ đất nung & đá viền xám kem xếp đồng tâm",
+      "base_color_hex": "#B84E3E",
+      "border_stone_hex": "#D6CFC4",
+      "roughness": 0.74,
+      "metallic": 0.0
+    },
+    {
+      "part": "white_colonnade_benches_and_pigeon_cotes",
+      "material_type": "Bê tông mài sơn trắng kiến trúc, ghế đá trắng & tháp chuồng chim bồ câu Hòa Bình",
+      "base_color_hex": "#EFEFEF",
+      "roof_accent_hex": "#3B7A9E",
+      "roughness": 0.48,
+      "metallic": 0.04
+    },
+    {
+      "part": "coastal_coconut_palms_and_lawn",
+      "material_type": "Rặng dừa biển thân xám nâu, tán lá xanh nhiệt đới và thảm cỏ công viên",
+      "base_color_hex": "#3E7B3A",
+      "trunk_hex": "#857462",
+      "roughness": 0.78,
+      "metallic": 0.0
+    },
+    {
+      "part": "pham_van_dong_white_beach_sand",
+      "material_type": "Dải cát trắng mịn chuyển tiếp phía Đông bậc kè quảng trường",
+      "base_color_hex": "#EAE0C8",
+      "roughness": 0.88,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "monument_uplights": {
+      "fixture_count": 4,
+      "placement": "Đèn pha LED âm sàn 4 góc chân bệ đá hoa cương đen chiếu hắt khối đá trắng Mẹ Âu Cơ",
+      "color_temp_kelvin": 4200,
+      "emissive_hex": "#FFF6E0",
+      "intensity_nit": 24.0
+    },
+    "plaza_high_mast_and_promenade_bollards": {
+      "high_mast_height_m": 16.0,
+      "high_mast_count": 4,
+      "promenade_pole_height_m": 4.5,
+      "promenade_pole_spacing_m": 14.0,
+      "emissive_hex": "#FFE0A3",
+      "palm_uplight_accent_hex": "#98F5B0"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "AU_CO_SCULPTURE_AND_BLACK_GRANITE_PEDESTAL",
+      "local_bbox_hint_m": [
+        5.4,
+        8.35,
+        5.4
+      ],
+      "geometry_guide": "Đặt tại tâm quảng trường: đế tam cấp rộng 5.4x5.4m cao 0.45m; bệ hộp vuông ốp đá granite đen bóng đúng 3.0m x 3.0m x 3.0m; phía trên là tác phẩm điêu khắc đá trắng cao ~4.9m tạo hình hiện đại mềm mại gồm quả trứng lớn ở trung tâm được bao bọc bởi hai bầu ngực căng tròn hướng ra Biển Đông."
+    },
+    {
+      "part_name": "CENTRAL_RED_PAVER_FESTIVAL_PLAZA",
+      "local_bbox_hint_m": [
+        78.0,
+        0.8,
+        115.0
+      ],
+      "geometry_guide": "Mặt sân quảng trường mở lát gạch đỏ đất nung xen các đường gân đá trắng xám hướng tâm về bệ tượng Mẹ Âu Cơ, cao hơn mặt bãi cát ~2.0-2.4m, tiếp giáp vỉa hè Đông đường Võ Nguyên Giáp ở rìa Tây."
+    },
+    {
+      "part_name": "WHITE_COLONNADE_AND_PEACE_PIGEON_PAVILIONS",
+      "local_bbox_hint_m": [
+        60.0,
+        7.5,
+        160.0
+      ],
+      "geometry_guide": "Cụm hàng cột trang trí sơn trắng tạo khung cảnh quan đối xứng hai cánh Bắc – Nam quảng trường, kết hợp các nhà chuồng chim bồ câu trắng Vườn chim Hòa Bình cao ~5.2m và dãy ghế đá trắng dọc lối đi."
+    },
+    {
+      "part_name": "COCONUT_GROVES_LAWN_AND_BEACH_STEPS",
+      "local_bbox_hint_m": [
+        140.0,
+        16.0,
+        220.0
+      ],
+      "geometry_guide": "Hai mảng đồi cỏ xanh Bắc – Nam trồng hàng dừa biển thẳng tắp cao 11-15.5m (cùng 4 trụ đèn pha sự kiện cao 16m), lối dạo lát gạch uốn lượn, và hệ bậc thềm kè đá trải dài 220m dẫn xuống dải cát trắng bãi tắm Phạm Văn Đồng – Mỹ Khê (min_y=-0.5m)."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Công Viên Biển Đông Đà Nẵng: Quảng Trường Bồ Câu, Tượng Mẹ Âu Cơ (tọa độ OSM 16.0683513, 108.2459339, diện tích ~12.000m², bệ đá hoa cương đen 3m) – Tour Trips",
+      "url": "https://tourtrips.org/blogs/local/cong-vien-bien-dong-da-nang"
+    },
+    {
+      "title": "Tượng Mẹ Âu Cơ – Người đàn bà và bọc trứng của điêu khắc gia Lê Công Thành (hoàn thành 01/07/2007) – Chuyên trang Công an Đà Nẵng / Báo Mới",
+      "url": "https://baomoi.com/tuong-me-au-co-nguoi-dan-ba-va-boc-trung-c43542161.epi"
+    },
+    {
+      "title": "Đôi điều về tác phẩm Mẹ Âu Cơ (3 khối đá trắng Nghệ An, thi công 45 ngày, bệ hộp ốp đá hoa cương đen mỗi chiều 3m) – Tạp chí Non Nước / Du Lịch Việt Phong",
+      "url": "https://dulichvietphong.com/y-nghia-tuong-me-au-co-o-cong-vien-bien-dong-da-nang"
+    },
+    {
+      "title": "Ba biểu tượng bao dung ở xứ Quảng (Tượng đài Mẹ Âu Cơ bằng đá trắng tại Công viên Biển Đông) – Báo Đà Nẵng",
+      "url": "https://baodanang.vn/ba-bieu-tuong-bao-dung-o-xu-quang-3143918.html"
+    },
+    {
+      "title": "Công viên Biển Đông Google Maps Place Verification (Võ Nguyên Giáp, An Hải, Đà Nẵng)",
+      "url": "https://maps.google.com/maps?cid=9809807213074547960"
+    }
+  ]
+}

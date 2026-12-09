@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_07_HAI_CHAU_CORE_STREETS",
+  "worker_id": "lt01_7a3c",
+  "landmark_id": "filmore_the_royal_bach_dang",
+  "official_name": "Tổ Hợp Tháp Căn Hộ Hạng Sang The Filmore Da Nang & The Royal Boutique Hotel & Condo Bạch Đằng",
+  "category": "cbd_skyscrapers",
+  "tile_id": "T_E01_S01",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+  "downstream_hero_task_id": "HERO_1TO1_FILMORE_THE_ROYAL_BACH_DANG",
+  "wgs84": {
+    "lat": 16.0585,
+    "lon": 108.2238,
+    "datum": "WGS84",
+    "anchor_description": "Tâm tổ hợp hai tháp mặt tiền đường Bạch Đằng nối dài – Bình Minh 5 – Trần Văn Trứ, phường Bình Thuận, quận Hải Châu"
+  },
+  "world_anchor_gltf": {
+    "x": 7892.97,
+    "y": 1.37,
+    "z": 5175.75,
+    "tile_id": "T_E01_S01",
+    "cutout_radius_m": 70.0,
+    "local_origin_rule": "Local Origin (0,0,0) tại cao độ mặt đất Bạch Đằng y=+1.37m; đế móng âm min_y trong [-0.8, 0.0] m"
+  },
+  "dimensions_real_m": {
+    "complex_bounding_span_m": [
+      95.0,
+      70.0
+    ],
+    "complex_max_height_m": 118.0,
+    "filmore_tower": {
+      "site_area_m2": 1504.2,
+      "podium_footprint_m": [
+        38.0,
+        22.0
+      ],
+      "tower_footprint_m": [
+        34.0,
+        21.2
+      ],
+      "podium_coverage_pct": 55.6,
+      "tower_coverage_pct": 47.8,
+      "gross_floor_area_m2": 22600.0,
+      "height_m": 94.5,
+      "cantilever_balcony_projection_m": 1.65
+    },
+    "the_royal_tower": {
+      "site_area_m2": 3125.3,
+      "building_footprint_area_m2": 1882.0,
+      "podium_footprint_m": [
+        52.0,
+        36.2
+      ],
+      "tower_footprint_m": [
+        46.0,
+        31.0
+      ],
+      "site_coverage_pct": 60.0,
+      "gross_floor_area_m2": 44101.0,
+      "height_m": 118.0
+    }
+  },
+  "stories_or_spans": {
+    "towers_count": 2,
+    "filmore_stories": "25 tầng nổi + 3 tầng hầm (206 căn hộ hạng sang 1–3PN, Duplex, Dual Key; khối đế thương mại & sảnh nghệ thuật; tầng 25 rooftop infinity pool & Lounge Pavilion)",
+    "the_royal_stories": "29 tầng nổi + 2 tầng hầm (286 căn hộ & phòng khách sạn 5 sao; 4 tầng khối đế thương mại shophouse/lobby, tầng thượng hồ bơi vô cực nhìn sông Hàn)",
+    "architectural_motif": "The Filmore lấy cảm hứng Cá Chép Hóa Rồng với hệ ban công nhô lồi so le như vảy rồng; The Royal mang đường cong kính Low-E kết hợp khối đế đá cẩm thạch tân cổ điển đương đại"
+  },
+  "orientation": {
+    "frontage_street_axis_bach_dang": {
+      "start_wgs84": {
+        "lat": 16.059,
+        "lon": 108.2238
+      },
+      "end_wgs84": {
+        "lat": 16.0579,
+        "lon": 108.2239
+      },
+      "start_gltf_xz": [
+        7892.97,
+        5120.1
+      ],
+      "end_gltf_xz": [
+        7903.66,
+        5242.53
+      ],
+      "bearing_deg_clockwise_from_north": 175.01,
+      "gltf_rotation_y_rad": -3.0545,
+      "planar_chord_m": 122.9
+    },
+    "main_river_view_bearing_deg": 91.5,
+    "gltf_primary_facade_normal": "+X (Hướng Đông nhìn thẳng ra Sông Hàn & Phố đi bộ Bạch Đằng)"
+  },
+  "sub_towers_local_offsets_m": [
+    {
+      "sub_id": "the_filmore_danang",
+      "address": "Lô B1-1-8 Khu B1-1, mặt tiền Bạch Đằng – Bình Minh 5 – Trần Văn Trứ",
+      "local_offset_xz_m": [
+        -22.0,
+        -14.0
+      ],
+      "height_m": 94.5,
+      "floors_above_ground": 25
+    },
+    {
+      "sub_id": "the_royal_danang",
+      "address": "288 Bạch Đằng, phường Bình Thuận, quận Hải Châu",
+      "local_offset_xz_m": [
+        16.0,
+        12.0
+      ],
+      "height_m": 118.0,
+      "floors_above_ground": 29
+    }
+  ],
+  "materials_palette": [
+    {
+      "part": "low_e_curtain_wall_glass",
+      "material_name": "Kính hộp Low-E kịch trần xanh lam phản chiếu mặt nước sông Hàn",
+      "base_color_hex": "#2C4D63",
+      "roughness": 0.12,
+      "metallic": 0.35
+    },
+    {
+      "part": "champagne_bronze_mullions_and_fins",
+      "material_name": "Khung nhôm anodize & vây trang trí màu vàng đồng champagne",
+      "base_color_hex": "#C8A46E",
+      "roughness": 0.28,
+      "metallic": 0.86
+    },
+    {
+      "part": "filmore_cantilever_balcony_soffit",
+      "material_name": "Đáy ban công vảy rồng lồi ốp tấm nhôm composite trắng ngà & lan can kính trong",
+      "base_color_hex": "#ECE7DF",
+      "roughness": 0.4,
+      "metallic": 0.15
+    },
+    {
+      "part": "royal_podium_travertine_stone",
+      "material_name": "Đá marble / granite kem vàng ấm ốp 4 tầng khối đế thương mại The Royal",
+      "base_color_hex": "#D9C7AB",
+      "roughness": 0.46,
+      "metallic": 0.04
+    },
+    {
+      "part": "rooftop_pool_and_pavilion_deck",
+      "material_name": "Sàn gỗ ngoài trời hồ bơi vô cực tầng thượng & mái kính Lounge Pavilion",
+      "base_color_hex": "#7A583B",
+      "roughness": 0.65,
+      "metallic": 0.05
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_consultant_concept": "Hệ chiếu sáng kiến trúc mặt đứng tư vấn bởi đơn vị thiết kế ánh sáng Singapore",
+    "filmore_balcony_edge_warm_led_hex": "#FFD180",
+    "the_royal_crown_and_vertical_fins_hex": "#FFE082",
+    "interior_living_window_glow_hex": "#FFF3CD",
+    "rooftop_lounge_pavilion_cyan_pool_hex": "#26C6DA",
+    "emissive_intensity": 2.9
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "TOWER_FILMORE_25F_CORE_AND_CURTAINWALL",
+      "description": "Khối đế & thân tháp The Filmore 25 tầng cao 94.5m mặt dựng kính Low-E kịch trần",
+      "recommended_tris": [
+        7000,
+        16000
+      ]
+    },
+    {
+      "mesh_name": "TOWER_FILMORE_DRAGON_SCALE_BALCONIES",
+      "description": "Hệ ban công nhô cantilevered 1.65m xếp so le vảy rồng đặc trưng mặt Đông/Bắc/Nam + tầng thượng Lounge Pavilion",
+      "recommended_tris": [
+        9000,
+        22000
+      ]
+    },
+    {
+      "mesh_name": "TOWER_THE_ROYAL_29F_PODIUM_AND_SHAFT",
+      "description": "Khối đế đá kem 4 tầng mật độ 60% và thân tháp The Royal 29 tầng cao 118.0m bo góc kính cong & gờ mạ vàng",
+      "recommended_tris": [
+        10000,
+        24000
+      ]
+    },
+    {
+      "mesh_name": "SHARED_PLAZA_LANDSCAPE_AND_ROOFTOP_POOLS",
+      "description": "Sân cảnh quan vỉa hè Bạch Đằng – Bình Minh 5, mái đón drop-off và 2 hồ bơi vô cực tầng thượng",
+      "recommended_tris": [
+        4000,
+        10000
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Vietnam Business Insider – Hồ sơ quy mô The Filmore Đà Nẵng (1.504,2 m², 25 tầng nổi, 3 hầm, 206 căn hộ, ban công vươn ngoài trời)",
+      "url": "https://vietnambusinessinsider.vn/ra-rieng-voi-du-an-700-ty-dong-the-filmore-da-nang-cua-nguyen-tan-danh-con-trai-ong-chu-phat-dat-co-gi-a23072.html"
+    },
+    {
+      "title": "CafeLand – Thông số dự án Căn hộ The Royal Đà Nẵng (3.125,3 m², mật độ 60%, 29 tầng nổi, 2 tầng hầm, 44.101 m² sàn)",
+      "url": "https://cafeland.vn/du-an/can-ho-the-royal-da-nang-2594.html"
+    },
+    {
+      "title": "Royaland – Vị trí Lô B1-1-8 Khu B1-1 Bình Thuận Hải Châu & bàn giao The Filmore Đà Nẵng",
+      "url": "https://royaland.com.vn/du-an/du-an-can-ho-the-filmore-da-nang.htm"
+    }
+  ]
+}

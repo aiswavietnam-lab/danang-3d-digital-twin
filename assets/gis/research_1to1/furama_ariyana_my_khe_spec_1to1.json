@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_09_NGU_HANH_SON_COAST_RESORTS",
+  "worker_id": "lt03_9c1d",
+  "landmark_id": "furama_ariyana_my_khe",
+  "official_name": "Quần thể Du lịch Quốc tế Furama Resort & Cung Hội nghị Quốc tế Ariyana Đà Nẵng (Furama – Ariyana Danang International Tourism Complex)",
+  "category": "cbd_skyscrapers",
+  "tile_id": "T_E01_S01",
+  "address": "103 – 107 Võ Nguyên Giáp, Phường Khuê Mỹ, Quận Ngũ Hành Sơn, TP. Đà Nẵng",
+  "architects_and_history": {
+    "furama_resort": "Denton Corker Marshall (Australia) kiến trúc & cảnh quan, HBA (Hong Kong) nội thất; khánh thành 1997, nâng cấp tổng thể 2013; phong cách giao thoa Chăm-pa, Đông Dương (Indochine) và thuộc địa Pháp.",
+    "ariyana_convention_centre": "Dark Horse Architecture thiết kế quy hoạch & kiến trúc, Tập đoàn Sovico đầu tư; khởi công 03/2016, khánh thành 15/10/2017 phục vụ Tuần lễ Cấp cao APEC 2017 CEO Summit."
+  },
+  "wgs84": {
+    "lat": 16.0398,
+    "lon": 108.2508,
+    "sub_anchors": {
+      "furama_main_lobby_wing": {
+        "lat": 16.0406,
+        "lon": 108.2504
+      },
+      "furama_icp_convention_palace": {
+        "lat": 16.0401,
+        "lon": 108.2496
+      },
+      "ariyana_convention_centre_acc": {
+        "lat": 16.0378,
+        "lon": 108.2516
+      },
+      "ariyana_beach_garden_center": {
+        "lat": 16.0383,
+        "lon": 108.2524
+      },
+      "furama_villas_south_cluster": {
+        "lat": 16.0355,
+        "lon": 108.2522
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 10780.64,
+    "y": 9.83,
+    "z": 7256.84,
+    "ground_y": 9.83,
+    "tile_id": "T_E01_S01",
+    "cutout_radius_m": 210.0,
+    "local_origin_rule": "Local Origin (0,0,0) đặt tại tâm quần thể Furama – Ariyana (10780.64, 9.83, 7256.84), trục Y-up glTF 2.0, chân móng min_y ∈ [-0.80, 0.00] m để ôm kín sườn cát thoải ra biển Bắc Mỹ An (+X)."
+  },
+  "orientation_and_rotation": {
+    "road_axis_vo_nguyen_giap_azimuth_deg": 158.5,
+    "seafront_facade_bearing_deg": 68.5,
+    "rotation_gltf_y_rad": 1.946042,
+    "orientation_notes": "Trục chính mặt tiền biển của cả khối Furama Resort và Cung Hội nghị Ariyana xoay hướng Đông Bắc - Đông (68.5° so với Bắc thực), vuông góc với tuyến đường Võ Nguyên Giáp và bãi cát Bắc Mỹ An."
+  },
+  "dimensions_real_m": {
+    "hero_bounding_span_x_m": 260.0,
+    "hero_bounding_span_z_m": 340.0,
+    "span_m": [
+      340.0,
+      260.0
+    ],
+    "max_structural_height_m": 34.0,
+    "total_masterplan_area_m2": 270000.0,
+    "furama_hotel_wings": {
+      "north_and_south_wings_count": 2,
+      "wing_length_m": 118.0,
+      "wing_width_m": 22.5,
+      "eave_height_m": 16.8,
+      "ridge_height_m": 23.5,
+      "central_lobby_pavilion_height_m": 24.8,
+      "courtyard_crown_feature_height_m": 34.0
+    },
+    "furama_icp_palace": {
+      "danang_grand_ballroom_lxwxh_m": [
+        36.0,
+        21.5,
+        5.5
+      ],
+      "danang_grand_ballroom_area_m2": 774.0,
+      "ballroom_foyer_lxwxh_m": [
+        42.0,
+        7.0,
+        5.7
+      ],
+      "ocean_ballroom_lxwxh_m": [
+        33.0,
+        11.0,
+        3.0
+      ],
+      "building_overall_lxwxh_m": [
+        58.0,
+        36.0,
+        14.5
+      ]
+    },
+    "ariyana_convention_centre_acc": {
+      "footprint_area_m2": 4520.0,
+      "total_gfa_m2": 12000.0,
+      "building_length_ns_m": 96.0,
+      "building_width_ew_m": 54.0,
+      "grand_ballroom_area_m2": 2079.0,
+      "grand_ballroom_clear_span_lxw_m": [
+        63.0,
+        33.0
+      ],
+      "grand_ballroom_ceiling_height_m": 9.0,
+      "roof_cantilever_eave_overhang_m": 8.5,
+      "total_roof_crest_height_m": 24.5
+    },
+    "pools_and_landscape": {
+      "ocean_infinity_pool_lxwxd_m": [
+        25.0,
+        10.0,
+        1.8
+      ],
+      "lagoon_forest_pool_lxwxd_m": [
+        30.0,
+        12.0,
+        1.5
+      ],
+      "villa_pool_lxwxd_m": [
+        30.0,
+        12.0,
+        1.4
+      ],
+      "ariyana_beach_garden_area_m2": 20000.0,
+      "acc_garden_hill_area_m2": 1400.0,
+      "beach_setback_from_waterline_m": 65.0
+    }
+  },
+  "elevation_profile_m": {
+    "sea_surface_gltf_y_m": 0.05,
+    "beach_sand_toe_y_m": 1.4,
+    "beach_garden_lawn_y_m": 4.8,
+    "ariyana_ground_plaza_y_m": 7.6,
+    "furama_main_podium_anchor_y_m": 9.83,
+    "vo_nguyen_giap_road_crown_y_m": 8.95
+  },
+  "stories_or_spans": {
+    "furama_hotel_stories": "4 tầng nổi + tầng mái dốc ngói đất nung hệ vì kèo gỗ Đông Dương (198 phòng nghỉ & suite)",
+    "furama_icp_stories": "2 tầng nổi hội nghị (sức chứa 1.000 đại biểu, 10 phòng chức năng)",
+    "ariyana_acc_stories": "3 tầng nổi + 1 tầng hầm đỗ xe, kết cấu nhịp lớn không cột vượt nhịp 33m × 63m (sức chứa 2.500–3.000 khách tại Grand Ballroom, tổng quần thể 5.000 khách)",
+    "furama_villas_stories": "2 tầng mái ngói đỏ (68 cụm biệt thự hồ bơi riêng trong khuôn viên 27 ha)"
+  },
+  "materials_palette": [
+    {
+      "material_id": "MAT_CHAMPA_TERRACOTTA_ROOF",
+      "surface_target": "Hệ mái dốc đa tầng khối Furama Resort, sảnh Hải Vân Lounge, ICP và biệt thự",
+      "base_color_hex": "#B54B32",
+      "secondary_variation_hex": "#9E3D27",
+      "roughness": 0.72,
+      "metallic": 0.0,
+      "normal_detail": "Ngói đất nung truyền thống xếp lớp vảy chữ nhật, gờ bò nóc mái gốm nâu sẫm"
+    },
+    {
+      "material_id": "MAT_INDOCHINE_CREAM_STUCCO",
+      "surface_target": "Tường mặt đứng Furama Resort, hành lang vòm cuốn và tường chắn ban công",
+      "base_color_hex": "#F1E6D2",
+      "secondary_variation_hex": "#E3D3B8",
+      "roughness": 0.8,
+      "metallic": 0.0,
+      "normal_detail": "Vữa trát mịn chống muối biển kèm phào chỉ Chăm-Pháp"
+    },
+    {
+      "material_id": "MAT_DARK_TEAK_TIMBER",
+      "surface_target": "Hệ cột gỗ, con sơn đỡ mái, lan can hành lang, cửa chớp gỗ lim/gỗ tếch sẫm màu",
+      "base_color_hex": "#4A2E1E",
+      "secondary_variation_hex": "#382115",
+      "roughness": 0.58,
+      "metallic": 0.0,
+      "normal_detail": "Vân gỗ tự nhiên chạm khắc họa tiết Chăm-pa tại đầu cột"
+    },
+    {
+      "material_id": "MAT_ARIYANA_WAVE_ALU_ROOF",
+      "surface_target": "Mái vòm lượn sóng vươn console lớn và hệ lam đứng chắn nắng hướng Tây của Cung Hội nghị Ariyana",
+      "base_color_hex": "#E6EAEF",
+      "secondary_variation_hex": "#CBD3DC",
+      "roughness": 0.35,
+      "metallic": 0.65,
+      "normal_detail": "Tấm hợp kim nhôm seam đứng uốn lượn hình sóng biển, cánh lam kết cấu (structural shading blades)"
+    },
+    {
+      "material_id": "MAT_ACC_SOLAR_CURTAIN_GLASS",
+      "surface_target": "Vách kính mặt tiền sảnh Pre-function & phòng họp hướng biển Cung Hội nghị Ariyana",
+      "base_color_hex": "#2A5B6E",
+      "secondary_variation_hex": "#1D4252",
+      "roughness": 0.12,
+      "metallic": 0.25,
+      "opacity": 0.78,
+      "normal_detail": "Kính hộp Low-E xanh đại dương khung đố nhôm xám đậm #3A4046"
+    },
+    {
+      "material_id": "MAT_LAGOON_POOL_WATER_STONE",
+      "surface_target": "Lòng hồ bơi vô cực Ocean Pool, Lagoon Pool và đá lát sảnh",
+      "base_color_hex": "#1B8CA6",
+      "secondary_variation_hex": "#C8B99E",
+      "roughness": 0.15,
+      "metallic": 0.05,
+      "normal_detail": "Đá xanh sẫm ốp lòng bể tạo sắc ngọc lam kết hợp sàn đá sa thạch chống trượt"
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_summary": "Chiếu sáng nghỉ dưỡng nhiệt đới ấm áp 2700K tại cụm Furama tương phản tinh tế với mặt dựng kính sáng trưng 3500K–4000K của Cung Hội nghị Quốc tế Ariyana.",
+    "emissive_zones": [
+      {
+        "zone": "Furama Balconies & Breezy Corridors",
+        "color_hex": "#FFB86B",
+        "color_temp_k": 2700,
+        "intensity_cd_m2": 320,
+        "pattern": "Đèn lồng lụa vàng ấm dọc hành lang gỗ và hắt sáng dưới diềm mái ngói đỏ"
+      },
+      {
+        "zone": "Ariyana Grand Foyer Glazing & Roof Soffit",
+        "color_hex": "#FFF0D6",
+        "color_temp_k": 3500,
+        "intensity_cd_m2": 580,
+        "pattern": "Vách kính cao 2 tầng phía Đông và Đông Bắc phát sáng đồng đều, đèn downlight âm trần hắt sáng bụng mái vươn 8.5m"
+      },
+      {
+        "zone": "Ocean & Lagoon Pools Underwater LED",
+        "color_hex": "#3CE0E8",
+        "color_temp_k": 5000,
+        "intensity_cd_m2": 240,
+        "pattern": "Đèn âm nước xanh ngọc lam dọc thành hồ bơi vô cực và lối dạo hàng dừa"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "BASE_PODIUM_TERRAIN_GARDEN",
+      "local_offset_m": [
+        0.0,
+        -0.4,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        260.0,
+        340.0,
+        9.8
+      ],
+      "target_tris_budget": 4500,
+      "geometry_notes": "Nền địa hình chuyển tiếp từ cao độ đường Võ Nguyên Giáp (+8.95m) qua sảnh Furama (+9.83m) thoải dần xuống Ariyana Beach Garden (+4.80m) và mép cát (+1.40m); chân đế min_y = -0.80m."
+    },
+    {
+      "part_name": "FURAMA_MAIN_LOBBY_AND_WINGS",
+      "local_offset_m": [
+        -18.0,
+        0.0,
+        -82.0
+      ],
+      "approx_dims_lxwxh_m": [
+        115.0,
+        148.0,
+        24.8
+      ],
+      "target_tris_budget": 14500,
+      "geometry_notes": "Hai cánh khách sạn 4 tầng bố trí chữ V mở góc hướng biển Đông, sảnh trung tâm Hải Vân Lounge thông tầng mái ngói Chăm giật cấp, ban công logia gỗ sâu 2.2m."
+    },
+    {
+      "part_name": "FURAMA_ICP_CONVENTION_PALACE",
+      "local_offset_m": [
+        -92.0,
+        -0.8,
+        -40.0
+      ],
+      "approx_dims_lxwxh_m": [
+        36.0,
+        58.0,
+        14.5
+      ],
+      "target_tris_budget": 3800,
+      "geometry_notes": "Khối Cung Hội nghị ICP sát mặt đường Võ Nguyên Giáp, mái tứ diện lợp ngói đỏ, sảnh đón có mái che vòm."
+    },
+    {
+      "part_name": "ARIYANA_CONVENTION_CENTRE_ACC",
+      "local_offset_m": [
+        38.0,
+        -2.2,
+        95.0
+      ],
+      "approx_dims_lxwxh_m": [
+        54.0,
+        96.0,
+        24.5
+      ],
+      "target_tris_budget": 12000,
+      "geometry_notes": "Khối hội nghị hiện đại 3 tầng không cột, mái kim loại trắng bạc uốn cong mềm mại với diềm mái console 8.5m và hệ lam đứng chắn nắng mặt Tây, sảnh drop-off hướng Tây và mặt kính lớn mở ra vườn biển phía Đông."
+    },
+    {
+      "part_name": "POOLS_LAGOON_AND_OCEAN_DECK",
+      "local_offset_m": [
+        42.0,
+        -3.0,
+        -68.0
+      ],
+      "approx_dims_lxwxh_m": [
+        55.0,
+        95.0,
+        1.8
+      ],
+      "target_tris_budget": 3200,
+      "geometry_notes": "Hồ bơi vô cực Ocean Pool 25×10m sát bờ biển và hồ Lagoon Pool 30×12m uốn lượn dưới tán cây nhiệt đới giữa hai cánh phòng."
+    },
+    {
+      "part_name": "FURAMA_VILLAS_NORTH_EDGE_AND_PALMS",
+      "local_offset_m": [
+        20.0,
+        -2.5,
+        140.0
+      ],
+      "approx_dims_lxwxh_m": [
+        180.0,
+        60.0,
+        14.0
+      ],
+      "target_tris_budget": 6000,
+      "geometry_notes": "Dãy biệt thự mẫu mái ngói 2 tầng tiếp giáp phía Nam ACC và hệ thống 120+ cây dừa biển thân cong low-poly instanced dọc bãi cỏ Ariyana Beach Garden."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Furama Resort Danang — Meetings & Conferences Capacity Charts & Dimensions",
+      "url": "https://furamavietnam.com/en/meetings-events/meetings-conferences/",
+      "verified_facts": "ICP capacity 1,000 people; Danang Grand Ballroom 774 m² (36m × 21.5m × 5.5m); Ballroom Foyer 294 m² (42m × 7m × 5.7m); Ocean Ballroom 363 m² (33m × 11m × 3m); connected with ACC total 5,000 guests."
+    },
+    {
+      "title": "Ariyana Convention Centre Danang — Facility Guidebook & Grand Ballroom Specs",
+      "url": "https://ariyanacentre.com/ariyana-grand-ballroom-the-art-of-optimizing-space-and-sightlines-for-large-scale-events/",
+      "verified_facts": "107 Vo Nguyen Giap; 27-ha Ariyana Tourism Complex; ACC 3-storey footprint 4,520 m², total GFA 12,000 m²; pillarless Grand Ballroom 2,079 m², 9.0m ceiling height; 20,000 m² Ariyana Beach Garden; 1,400 m² ACC Garden Hill."
+    },
+    {
+      "title": "Dark Horse Architecture — Ariyana Convention Centre Project Profile",
+      "url": "https://www.darkhorsearchitecture.com/project/ariyana-convention-centre/",
+      "verified_facts": "3-level Convention Centre with basement parking, >2,000 m² column-free multifunction hall, large roof eaves and shaped structural shading blades blocking western sun."
+    },
+    {
+      "title": "Danang Fantasticity — Furama – Ariyana Danang International Tourism Complex",
+      "url": "https://danangfantasticity.com/en/outstanding-complexes/furama-ariyana-danang-international-tourism-complex",
+      "verified_facts": "Furama Resort designed by Denton Corker Marshall (Australia) & HBA Hong Kong; Champa & Indochine architecture, red-tiled roofs, dark wooden pillars, 198 rooms in 4-storey wings."
+    }
+  ]
+}

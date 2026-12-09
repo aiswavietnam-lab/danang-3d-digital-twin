@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_07_HAI_CHAU_CORE_STREETS",
+  "worker_id": "lt01_7a3c",
+  "landmark_id": "svd_hoa_xuan_cung_the_thao",
+  "official_name": "Sân Vận Động Hòa Xuân (20.500 Chỗ – Định danh mới SVĐ Chi Lăng 2025) & Quần Thể Khu Thể Thao Tiên Sơn",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_S01",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+  "downstream_hero_task_id": "HERO_1TO1_SVD_HOA_XUAN_CUNG_THE_THAO",
+  "wgs84": {
+    "lat": 16.0395,
+    "lon": 108.2225,
+    "datum": "WGS84",
+    "anchor_description": "Mốc neo địa hình đã hiệu chỉnh của dự án cho cụm Sân vận động & Khu liên hợp thể thao trên ô T_E01_S01",
+    "auxiliary_real_world_references": {
+      "hoa_xuan_stadium_cam_le_wgs84": {
+        "lat": 15.9991,
+        "lon": 108.2235,
+        "gltf_xz": [
+          7860.88,
+          11785.6
+        ],
+        "tile_id": "T_E01_S01"
+      },
+      "tien_son_ufo_sports_palace_wgs84": {
+        "lat": 16.036955,
+        "lon": 108.226483,
+        "gltf_xz": [
+          8179.91,
+          7573.44
+        ],
+        "tile_id": "T_E01_S01"
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 7753.93,
+    "y": 6.29,
+    "z": 7290.23,
+    "tile_id": "T_E01_S01",
+    "cutout_radius_m": 170.0,
+    "local_origin_rule": "BẮT BUỘC đặt Local Origin (0,0,0) của GLB khớp mốc neo đã hiệu chỉnh (7753.93, 6.29, 7290.23) với chân móng min_y trong [-1.0, 0.0] m và bao phủ mặt bằng 245.0m × 195.0m"
+  },
+  "dimensions_real_m": {
+    "registry_span_m": [
+      245.0,
+      195.0
+    ],
+    "height_max_m": 32.0,
+    "stadium_site_area_m2": 42000.0,
+    "stadium_bowl_outer_m": [
+      212.0,
+      168.0
+    ],
+    "fifa_grass_pitch_m": [
+      105.0,
+      68.0
+    ],
+    "pitch_touchline_setback_no_track_m": 8.5,
+    "stand_a_west_height_m": 32.0,
+    "stand_a_as_built_peak_m": 33.0,
+    "stand_a_canopy_span_m": [
+      136.0,
+      32.0
+    ],
+    "stands_bcd_unroofed_height_m": 15.5,
+    "corner_floodlight_mast_height_m": 36.0,
+    "tien_son_sports_palace_reference": {
+      "site_area_m2": 94000.0,
+      "arena_footprint_area_m2": 10482.0,
+      "ufo_dome_axes_m": [
+        126.0,
+        108.0
+      ],
+      "indoor_court_m": [
+        42.0,
+        22.0
+      ],
+      "dome_height_m": 31.5
+    }
+  },
+  "stories_or_spans": {
+    "seating_capacity_stadium": 20500,
+    "stadium_type": "Sân vận động bóng đá chuyên dụng chuẩn FIFA cấp CLB (không có đường chạy điền kinh piste, 4 khán đài A, B, C, D áp sát mặt cỏ)",
+    "stand_a_stories": "5 tầng chức năng (phòng họp báo, thay đồ CLB SHB Đà Nẵng, VIP, y tế, truyền thông) kèm hệ mái vòm giàn không gian thép trắng uốn cong vượt nhịp",
+    "stands_b_c_d_stories": "2 tầng khán đài bê tông cốt thép lắp ghế toàn bộ không mái che (mặt ngoài dựng khung giàn lam trắng đồng bộ)",
+    "tien_son_palace_stories_ref": "Cung Thể thao Tiên Sơn liền kề khu thể thao: 2 tầng hầm + 4 tầng nổi, sức chứa 6.500–7.200 chỗ, kiến trúc đĩa bay nghiêng (AUM & LEE)"
+  },
+  "orientation": {
+    "pitch_north_south_axis": {
+      "start_wgs84": {
+        "lat": 16.0405,
+        "lon": 108.2223
+      },
+      "end_wgs84": {
+        "lat": 16.0385,
+        "lon": 108.2227
+      },
+      "start_gltf_xz": [
+        7732.54,
+        7178.94
+      ],
+      "end_gltf_xz": [
+        7775.32,
+        7401.51
+      ],
+      "bearing_deg_clockwise_from_north": 169.12,
+      "gltf_rotation_y_rad": -2.9517,
+      "planar_chord_m": 226.64
+    },
+    "main_vip_stand_a_side": "Phía Tây sân cỏ, hướng nhìn về phía Đông (+X) tránh nắng chiều theo chuẩn sân bóng đá FIFA"
+  },
+  "materials_palette": [
+    {
+      "part": "fifa_natural_turf_pitch",
+      "material_name": "Mặt cỏ tự nhiên Bermuda sọc xanh lá đậm/nhạt chuẩn FIFA 105m × 68m + vạch vôi trắng",
+      "base_color_hex": "#2E7D32",
+      "secondary_stripe_hex": "#388E3C",
+      "roughness": 0.88,
+      "metallic": 0.0
+    },
+    {
+      "part": "curved_space_truss_canopy_white",
+      "material_name": "Mái vòm thép giàn không gian & tôn hợp kim sơn tĩnh điện trắng bạc Khán đài A",
+      "base_color_hex": "#F2F5F8",
+      "roughness": 0.34,
+      "metallic": 0.45
+    },
+    {
+      "part": "concrete_stadium_bowl_and_facade",
+      "material_name": "Khung bê tông cốt thép khán đài 4 mặt sơn trắng xám nhạt",
+      "base_color_hex": "#DADFE4",
+      "roughness": 0.72,
+      "metallic": 0.03
+    },
+    {
+      "part": "shb_danang_seating_orange_blue",
+      "material_name": "Ghế nhựa khán đài phối màu cam chủ đạo CLB SHB Đà Nẵng xen dải chữ xanh dương & trắng",
+      "base_color_hex": "#EF6C00",
+      "accent_blue_hex": "#1565C0",
+      "roughness": 0.48,
+      "metallic": 0.05
+    },
+    {
+      "part": "perimeter_plaza_asphalt_paving",
+      "material_name": "Quảng trường phân luồng khán giả & bãi đỗ xe xung quanh sân",
+      "base_color_hex": "#5C6268",
+      "roughness": 0.8,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "match_floodlights": {
+      "configuration": "Dàn đèn pha LED thi đấu công suất cao dọc mép mái vòm Khán đài A kết hợp 4 trụ giàn đèn góc sân",
+      "illuminance_lux": 1800,
+      "color_temp_k": 5700,
+      "emissive_hex": "#F5FAFF",
+      "emissive_intensity": 5.0
+    },
+    "exterior_concourse_and_vip_lobby": {
+      "warm_facade_wash_hex": "#FFD54F",
+      "led_scoreboard_emissive_hex": "#29B6F6",
+      "emissive_intensity": 2.8
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "STADIUM_FIFA_PITCH_AND_PERIMETER_BOARDS",
+      "description": "Mặt sân cỏ 105×68m có kẻ vạch chuẩn FIFA, cầu môn, băng ghế huấn luyện và bảng LED quảng cáo quanh biên",
+      "recommended_tris": [
+        3000,
+        7000
+      ]
+    },
+    {
+      "mesh_name": "STADIUM_BOWL_4_STANDS_ABCD",
+      "description": "Khán đài 4 mặt chữ nhật bo góc sát sân (Khán đài A 5 tầng phía Tây, B/C/D 2 tầng) sức chứa 20.500 chỗ",
+      "recommended_tris": [
+        12000,
+        28000
+      ]
+    },
+    {
+      "mesh_name": "STADIUM_CURVED_WHITE_CANOPY_AND_TRUSS",
+      "description": "Mái vòm trắng uốn cong nâng đỡ bởi hệ giàn không gian thép vượt nhịp trên đỉnh Khán đài A (cao 32.0m)",
+      "recommended_tris": [
+        10000,
+        24000
+      ]
+    },
+    {
+      "mesh_name": "STADIUM_FLOODLIGHTS_EXTERIOR_FINS_AND_PLAZA",
+      "description": "Hệ lam mặt đứng, 4 giàn đèn pha thi đấu ban đêm, cổng vào và sân quảng trường tổng thể 245m × 195m",
+      "recommended_tris": [
+        7000,
+        16000
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Wikipedia tiếng Việt – Sân vận động Chi Lăng (2016) / Sân vận động Hòa Xuân (20.500 chỗ, sân cỏ 105m × 68m, khánh thành 30/08/2016, đổi tên 12/2025)",
+      "url": "https://vi.wikipedia.org/wiki/S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Chi_L%C4%83ng_(2016)"
+    },
+    {
+      "title": "DatNenHoaXuan – Quy mô SVĐ Hòa Xuân diện tích gần 42.000 m², Khán đài A 5 tầng cao 33m, vốn đầu tư 300 tỷ đồng",
+      "url": "https://datnenhoaxuan.com/svd-hoa-xuan-hien-dai-nhat-viet-nam"
+    },
+    {
+      "title": "Wikipedia tiếng Việt – Cung thể thao Tiên Sơn (03 Phan Đăng Lưu, 10.482 m² nhà thi đấu trên khu đất 94.000 m², 6.500–7.200 chỗ)",
+      "url": "https://vi.wikipedia.org/wiki/Cung_th%E1%BB%83_thao_Ti%C3%AAn_S%C6%A1n"
+    },
+    {
+      "title": "Người Quan Sát – Kiến trúc đĩa bay 94.000 m² của Cung thể thao Tiên Sơn Đà Nẵng",
+      "url": "https://nguoiquansat.vn/dia-bay-94-000m-cua-viet-nam-co-suc-chua-hon-7-000-nguoi-sap-xac-lap-ky-luc-guinness-245988.html"
+    }
+  ]
+}
