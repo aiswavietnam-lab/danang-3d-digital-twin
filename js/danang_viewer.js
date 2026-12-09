@@ -95,6 +95,7 @@
     preserveDrawingBuffer: false,
     powerPreference: 'high-performance',
     stencil: false,
+    logarithmicDepthBuffer: true,
   });
   qualityState.appliedDpr = getTargetBaseDpr();
   renderer.setPixelRatio(qualityState.appliedDpr);
@@ -138,6 +139,7 @@
       uniforms: skyUniforms,
       side: THREE.BackSide,
       depthWrite: false,
+      depthTest: false,
       fog: false,
       vertexShader: 'varying vec3 vWPos; void main(){ vWPos = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
       fragmentShader: `
@@ -152,6 +154,8 @@
       `,
     })
   );
+  skyDome.renderOrder = -1000;
+  skyDome.frustumCulled = false;
   scene.add(skyDome);
 
   const hemiLight = new THREE.HemisphereLight(0xe0f2fe, 0x334155, 0.85);
@@ -255,6 +259,11 @@
   }
 
   function applyCameraTransform(isMoving) {
+    const nextNear = Math.max(4.0, Math.min(220.0, camState.dist * 0.01));
+    if (Math.abs(nextNear - camera.near) > Math.max(0.5, camera.near * 0.08)) {
+      camera.near = nextNear;
+      camera.updateProjectionMatrix();
+    }
     const cp = Math.cos(camState.pitch);
     const sp = Math.sin(camState.pitch);
     const sy = Math.sin(camState.yaw);
@@ -633,6 +642,9 @@
       m.emissive.copy(m.userData.nightColor);
       m.emissiveIntensity = currentNightFactor * m.userData.nightMax;
     });
+    if (seaMaterial) {
+      seaMaterial.color.setHex(isNight ? 0x092438 : isGolden ? 0x1d526b : 0x155d7d);
+    }
     shadowDirty = true;
   }
 
@@ -660,6 +672,7 @@
   let activeLoads = 0;
   let totalTreesRendered = 0;
   let seaLoaded = false;
+  let seaMaterial = null;
 
   function classifyMeshLayer(name) {
     const s = (name || '').toUpperCase();
@@ -739,6 +752,23 @@
       .catch(() => {});
   }
 
+  function depressSeaFloorVertices(mesh) {
+    const pos = mesh && mesh.geometry && mesh.geometry.attributes && mesh.geometry.attributes.position;
+    if (!pos) return;
+    let changed = false;
+    for (let i = 0; i < pos.count; i++) {
+      if (pos.getY(i) <= -0.25) {
+        pos.setY(i, -1.20);
+        changed = true;
+      }
+    }
+    if (changed) {
+      pos.needsUpdate = true;
+      mesh.geometry.computeBoundingBox();
+      mesh.geometry.computeBoundingSphere();
+    }
+  }
+
   function ingestGltfMeshes(gltfScene, entry, isLandmark) {
     const maxAniso = renderer.capabilities.getMaxAnisotropy ? Math.min(8, renderer.capabilities.getMaxAnisotropy()) : 4;
     gltfScene.updateMatrixWorld(true);
@@ -750,18 +780,32 @@
       const objName = obj.name || (obj.parent && obj.parent.name) || '';
       const layer = isLandmark ? 'landmarks' : classifyMeshLayer(objName);
       const isHighrise = objName.toUpperCase().includes('HIGHRISE');
+      if (layer === 'terrain') {
+        depressSeaFloorVertices(obj);
+      }
       obj.castShadow = isLandmark || isHighrise;
       obj.receiveShadow = true;
       const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
       mats.forEach(m => {
         if (!m) return;
         if (m.map) m.map.anisotropy = maxAniso;
-        if (layer === 'water') {
+        if (layer === 'terrain') {
+          m.polygonOffset = true;
+          m.polygonOffsetFactor = 2;
+          m.polygonOffsetUnits = 2;
+        } else if (layer === 'roads') {
+          m.polygonOffset = true;
+          m.polygonOffsetFactor = -1;
+          m.polygonOffsetUnits = -1;
+        } else if (layer === 'water') {
           m.roughness = 0.14;
           m.metalness = 0.15;
+          m.polygonOffset = true;
+          m.polygonOffsetFactor = -2;
+          m.polygonOffsetUnits = -2;
           if (objName.toUpperCase().includes('SEA')) {
-            m.transparent = true;
-            m.opacity = 0.94;
+            m.transparent = false;
+            m.opacity = 1.0;
             m.depthWrite = true;
           }
         }
@@ -839,29 +883,28 @@
   }
 
   function loadSeaSurface() {
-    if (seaLoaded || !worldData || !worldData.sea_surface_url) return;
+    if (seaLoaded || !worldData) return;
     seaLoaded = true;
-    gltfLoader.load(worldData.sea_surface_url, gltf => {
-      gltf.scene.updateMatrixWorld(true);
-      const seaMeshes = [];
-      gltf.scene.traverse(obj => {
-        if (obj.isMesh) seaMeshes.push(obj);
-      });
-      for (const obj of seaMeshes) {
-        obj.receiveShadow = true;
-        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
-        mats.forEach(m => {
-          if (!m) return;
-          m.color.setHex(0x165e7e);
-          m.roughness = 0.16;
-          m.metalness = 0.14;
-          m.transparent = true;
-          m.opacity = 0.94;
-          m.depthWrite = true;
-        });
-        groups.water.attach(obj);
-      }
+    const isNight = currentMinutes < 330 || currentMinutes > 1110;
+    const isGolden = (currentMinutes >= 330 && currentMinutes <= 430) || (currentMinutes >= 1000 && currentMinutes <= 1110);
+    const seaGeo = new THREE.PlaneGeometry(60000, 40000, 60, 40);
+    seaGeo.rotateX(-Math.PI / 2);
+    seaMaterial = new THREE.MeshStandardMaterial({
+      color: isNight ? 0x092438 : isGolden ? 0x1d526b : 0x155d7d,
+      roughness: 0.16,
+      metalness: 0.14,
+      transparent: false,
+      depthWrite: true,
+      polygonOffset: true,
+      polygonOffsetFactor: -2,
+      polygonOffsetUnits: -2,
     });
+    const seaMesh = new THREE.Mesh(seaGeo, seaMaterial);
+    seaMesh.name = '04_Water_Sea_DaNang';
+    seaMesh.position.set(-5000, 0.08, 5000);
+    seaMesh.receiveShadow = true;
+    seaMesh.castShadow = false;
+    groups.water.add(seaMesh);
   }
 
   function loadAvailableHeroAssets() {
