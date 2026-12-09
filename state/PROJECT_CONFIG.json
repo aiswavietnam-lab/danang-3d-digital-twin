@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.1.0",
+  "project_name": "DANANG_3D_DIGITAL_TWIN",
+  "summary": "Bản Sao Số 3D Toàn Bộ TP. Đà Nẵng (60×40 km: Sơn Trà, Bà Nà Hills, Đèo Hải Vân, Ngũ Hành Sơn, Sông Hàn — 273.255 công trình & 95.188 cây xanh)",
+  "github_repo": "https://github.com/aiswavietnam-lab/danang-3d-digital-twin",
+  "github_pages": "https://aiswavietnam-lab.github.io/danang-3d-digital-twin/",
+  "schedule_interval": "mỗi 2 tiếng",
+  "coordinate_system": {
+    "origin_name": "Tâm Vịnh Đà Nẵng Master Anchor (16.1050°N, 108.1500°E)",
+    "origin_wgs84": {
+      "lat": 16.105,
+      "lon": 108.15
+    },
+    "projection": "Local Web-Mercator Ground-Scale (R_EARTH=6378137.0, cos_lat0=cos(16.105°)=0.96075449)",
+    "axes_right_handed_gltf": {
+      "+X": "Hướng Đông (E_local_m = (mx - mx0) * cos_lat0)",
+      "+Y": "Cao độ mét so với mực nước biển (Terrarium DEM Z13, sea=-0.30m, water_plane=+0.05m)",
+      "+Z": "Hướng Nam (Z_gltf = -(my - my0) * cos_lat0, -Z là hướng Bắc)"
+    },
+    "pure_python_transform_formula": {
+      "R_EARTH": 6378137.0,
+      "MX0": 12039202.929292537,
+      "MY0": 1816885.5574133282,
+      "COS_LAT0": 0.9607549502304282,
+      "latlon_to_gltf": "mx=R*rad(lon); my=R*ln(tan(pi/4+rad(lat)/2)); x=(mx-MX0)*COS_LAT0; z=-(my-MY0)*COS_LAT0"
+    }
+  },
+  "drive": {
+    "parent_folder_id": "1wTx40A6L-phELLxnib7rtbDvxOusgxOG",
+    "project_folder_id": "1wT-VahHYd51CWo6Mlpo3GkNa5floLTVF",
+    "shared_writer_emails": [
+      "ai.swavietnam@gmail.com",
+      "swavietnam2024@gmail.com",
+      "phiet.gemini@gmail.com"
+    ],
+    "tier_folder_ids": {
+      "00_STATE": "1ffq4xLhXppkay5MSgpP8BZbTEn9pgqvY",
+      "01_DATA_REFS": "19PLX_CZvtj0b8RzQXYRjX85rrhTK5XkM",
+      "02_ASSETS_3D": "1akNK2kpkprxynfMX9RK5vSiG6PnJBVpI",
+      "03_SOURCE_CODE": "16wtvidMle_W8ZQ7WWEcqQMZmBXSrVWm7",
+      "04_QA_BUILDS": "1DaS_0cThXNCohUuyO26QjLtOc932pzGt",
+      "00_STATE/locks": "1uNDVlt06PaWikSRu5oD4RAo3zK0DGeL5",
+      "00_STATE/results": "1lyQVl7yyT7KkRe9biGWUyIZ6ilPCxn5a",
+      "00_STATE/prompts": "1edc2j_UefJMD5vNGVDx-mTnMM2ntpvIy",
+      "00_STATE/GIT_BUNDLE_SNAPSHOT": "1Ynm-3MwFj4x51bTv6v2gc_sloMoYTnXI",
+      "01_DATA_REFS/contracts": "1LMhfFnXhaOrm7vFtD0GpqqsGeyCydqiV",
+      "01_DATA_REFS/gis_tiles": "1M6jD89tS0DiQckbKlwNYbCs-9f3our4b",
+      "01_DATA_REFS/research_1to1": "1U4e4jGiXXQneG4_sM93EcfxZHlf3evPs",
+      "01_DATA_REFS/references": "1ktr5zhd5nEiLRVxZsiGaWbiPtTBDsLAd",
+      "02_ASSETS_3D/source_blend": "1JCYeHuaGNDedfYpnuKOtyFg7aJWos0Lq",
+      "02_ASSETS_3D/web_tiles_glb": "1WfdDk4dqrNsU42iZb28nl1lIkU3ExjTe",
+      "02_ASSETS_3D/landmarks": "1igPk2kkFj879CR6pUZcE0KJWpIG6jiaO",
+      "02_ASSETS_3D/microblocks": "1a9CguXKubMIrMxk0nWXTKQcUZ23gnk5y",
+      "03_SOURCE_CODE/web_viewer": "1Nn4SuACTj3q_2x8haTlw0Efif12dQ4Gn",
+      "03_SOURCE_CODE/scripts": "1gKR0MZJyIQD3WDj7osnn1g65cTuPwez0",
+      "04_QA_BUILDS/previews": "1hp0JF64Urk41BMqCdHIa4PO_Q8kmINcH",
+      "04_QA_BUILDS/contact_sheets": "1aLQuxuzlHFsa-ArgIkLilnxEnHjP6ijA",
+      "04_QA_BUILDS/reports": "1MhOSPzT0GFBRw1uS1l_6CutoqCH9YMRQ",
+      "00_STATE/prompts/wave1_danang": "13C2qqkh-dDe6YZcr4ts6-9zVHZRd4KVw",
+      "02_ASSETS_3D/landmarks/bridges": "1NNt15woStwytLu0fv4bBa5L4TyJb9JuP",
+      "02_ASSETS_3D/landmarks/bana_sontra_haivan": "1mTW_be6YSFqQ-tkkPvncy57Szg15wjMo",
+      "02_ASSETS_3D/landmarks/cbd_skyscrapers": "1FWepmaKAIYlFxKraX2OyvZT-gFIW1Fz8",
+      "02_ASSETS_3D/landmarks/heritage_infra": "1SVI1yJ9QbBbqKdv2Nq2vz3mOkOqimtN0",
+      "03_SOURCE_CODE/web_viewer/css": "1yE6pTANVwnGj76wV0MYvUaUbreeyfMMK",
+      "03_SOURCE_CODE/web_viewer/js": "1wpgj01vbnK0Tg-l_8a-Qq56Fx1JVXm29",
+      "03_SOURCE_CODE/web_viewer/js/vendor": "1D_MatJ-0x8qYSAGRlAC1IU9nJmgSoM8p"
+    }
+  }
+}
