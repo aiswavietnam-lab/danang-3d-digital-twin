@@ -1,0 +1,254 @@
+{
+  "passed": true,
+  "total_glb_files": 30,
+  "terrain_tiles_verified": 24,
+  "missing_terrains": [],
+  "has_sea_surface": true,
+  "oversize_files_ge_25mb": [],
+  "nan_inf_files": [],
+  "checked_seam_pairs": 38,
+  "max_seam_error_m": 0.0,
+  "total_size_mb": 141.15,
+  "files": [
+    {
+      "file": "DANANG_SEA_SURFACE.glb",
+      "size_mb": 0.001,
+      "has_draco": false,
+      "terrain_raw_161x161": false,
+      "meshes": 1,
+      "images": 0
+    },
+    {
+      "file": "T_E00_N00.glb",
+      "size_mb": 2.14,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_E00_N00_buildings.glb",
+      "size_mb": 18.789,
+      "has_draco": true,
+      "terrain_raw_161x161": false,
+      "meshes": 1,
+      "images": 4
+    },
+    {
+      "file": "T_E00_N01.glb",
+      "size_mb": 1.591,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_E00_S01.glb",
+      "size_mb": 2.228,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 4,
+      "images": 1
+    },
+    {
+      "file": "T_E00_S01_buildings.glb",
+      "size_mb": 21.507,
+      "has_draco": true,
+      "terrain_raw_161x161": false,
+      "meshes": 1,
+      "images": 4
+    },
+    {
+      "file": "T_E00_S02.glb",
+      "size_mb": 2.684,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_E01_N00.glb",
+      "size_mb": 2.004,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_E01_N00_buildings.glb",
+      "size_mb": 18.091,
+      "has_draco": true,
+      "terrain_raw_161x161": false,
+      "meshes": 1,
+      "images": 4
+    },
+    {
+      "file": "T_E01_N01.glb",
+      "size_mb": 1.424,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 4,
+      "images": 5
+    },
+    {
+      "file": "T_E01_S01.glb",
+      "size_mb": 2.471,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_E01_S01_buildings.glb",
+      "size_mb": 20.146,
+      "has_draco": true,
+      "terrain_raw_161x161": false,
+      "meshes": 1,
+      "images": 4
+    },
+    {
+      "file": "T_E01_S01_buildings_e.glb",
+      "size_mb": 6.604,
+      "has_draco": true,
+      "terrain_raw_161x161": false,
+      "meshes": 1,
+      "images": 4
+    },
+    {
+      "file": "T_E01_S02.glb",
+      "size_mb": 4.783,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 6,
+      "images": 7
+    },
+    {
+      "file": "T_E02_N00.glb",
+      "size_mb": 1.495,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_E02_N01.glb",
+      "size_mb": 1.15,
+      "has_draco": false,
+      "terrain_raw_161x161": true,
+      "meshes": 1,
+      "images": 1
+    },
+    {
+      "file": "T_E02_S01.glb",
+      "size_mb": 1.155,
+      "has_draco": false,
+      "terrain_raw_161x161": true,
+      "meshes": 1,
+      "images": 1
+    },
+    {
+      "file": "T_E02_S02.glb",
+      "size_mb": 11.412,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 6,
+      "images": 6
+    },
+    {
+      "file": "T_W01_N00.glb",
+      "size_mb": 2.284,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_W01_N01.glb",
+      "size_mb": 1.634,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 4
+    },
+    {
+      "file": "T_W01_S01.glb",
+      "size_mb": 2.64,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_W01_S02.glb",
+      "size_mb": 1.884,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_W02_N00.glb",
+      "size_mb": 1.74,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_W02_N01.glb",
+      "size_mb": 1.45,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 2
+    },
+    {
+      "file": "T_W02_S01.glb",
+      "size_mb": 1.651,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_W02_S02.glb",
+      "size_mb": 1.669,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_W03_N00.glb",
+      "size_mb": 1.453,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 4,
+      "images": 2
+    },
+    {
+      "file": "T_W03_N01.glb",
+      "size_mb": 1.617,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 4,
+      "images": 5
+    },
+    {
+      "file": "T_W03_S01.glb",
+      "size_mb": 1.715,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    },
+    {
+      "file": "T_W03_S02.glb",
+      "size_mb": 1.738,
+      "has_draco": true,
+      "terrain_raw_161x161": true,
+      "meshes": 5,
+      "images": 5
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "schema_version": "1.0.0",
+  "project_name": "DANANG_3D_DIGITAL_TWIN",
+  "updated_at_utc": "2026-12-09T04:37:27.635241+00:00",
+  "total_tasks": 28,
+  "tasks": [
+    {
+      "task_id": "DATA_01_BRIDGES_WATERFRONT",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập hồ sơ 1:1 hệ thống 4 Cầu Sông Hàn (Rồng, Trần Thị Lý, Sông Hàn, Thuận Phước)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "cau_rong",
+        "cau_tran_thi_ly",
+        "cau_song_han",
+        "cau_thuan_phuoc"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/cau_rong_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/cau_tran_thi_ly_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/cau_song_han_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/cau_thuan_phuoc_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm Web/tài liệu thực tế để tổng hợp thông số 1:1 (kích thước mét, số tầng/nhịp, vật liệu, phối màu, đèn đêm, ảnh tham khảo) cho cau_rong, cau_tran_thi_ly, cau_song_han, cau_thuan_phuoc và ghi thành file JSON chuẩn trong 01_DATA_REFS/research_1to1.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_02_BANA_SONTRA_HAIVAN",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập dữ liệu thực địa 1:1 Bà Nà Hills (Cầu Vàng, Làng Pháp), Chùa Linh Ứng & Hải Vân Quan",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "cau_vang_bana",
+        "lang_phap_bana",
+        "chua_linh_ung_son_tra",
+        "hai_van_quan"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/cau_vang_bana_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/lang_phap_bana_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/chua_linh_ung_son_tra_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/hai_van_quan_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm Web/tài liệu thực tế để tổng hợp thông số 1:1 (kích thước mét, số tầng/nhịp, vật liệu, phối màu, đèn đêm, ảnh tham khảo) cho cau_vang_bana, lang_phap_bana, chua_linh_ung_son_tra, hai_van_quan và ghi thành file JSON chuẩn trong 01_DATA_REFS/research_1to1.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_03_CBD_TOWERS_COAST",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập kích thước & mặt đứng 1:1 TTHC Trái Bắp, Wyndham Soleil, Novotel & Sun Wheel",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "trung_tam_hanh_chinh_danang",
+        "wyndham_soleil_my_khe",
+        "novotel_han_river",
+        "sun_wheel_asia_park"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/trung_tam_hanh_chinh_danang_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/wyndham_soleil_my_khe_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/novotel_han_river_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/sun_wheel_asia_park_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm Web/tài liệu thực tế để tổng hợp thông số 1:1 (kích thước mét, số tầng/nhịp, vật liệu, phối màu, đèn đêm, ảnh tham khảo) cho trung_tam_hanh_chinh_danang, wyndham_soleil_my_khe, novotel_han_river, sun_wheel_asia_park và ghi thành file JSON chuẩn trong 01_DATA_REFS/research_1to1.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "DATA_04_HERITAGE_AVIATION_PORT",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "DATA_RESEARCH_1TO1",
+      "title": "Thu thập thông số 1:1 Ngũ Hành Sơn, Sân bay Đà Nẵng, Bảo tàng Chăm – Nhà thờ Con Gà & Cảng Tiên Sa",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [],
+      "target_ids": [
+        "ngu_hanh_son_thuy_son",
+        "san_bay_quoc_te_danang",
+        "bao_tang_cham_nha_tho_con_ga",
+        "cang_tien_sa_hai_dang_son_tra"
+      ],
+      "allowed_write_paths": [
+        "01_DATA_REFS/research_1to1",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/research_1to1/ngu_hanh_son_thuy_son_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/san_bay_quoc_te_danang_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/bao_tang_cham_nha_tho_con_ga_spec_1to1.json",
+        "01_DATA_REFS/research_1to1/cang_tien_sa_hai_dang_son_tra_spec_1to1.json"
+      ],
+      "brief": "Tìm kiếm Web/tài liệu thực tế để tổng hợp thông số 1:1 (kích thước mét, số tầng/nhịp, vật liệu, phối màu, đèn đêm, ảnh tham khảo) cho ngu_hanh_son_thuy_son, san_bay_quoc_te_danang, bao_tang_cham_nha_tho_con_ga, cang_tien_sa_hai_dang_son_tra và ghi thành file JSON chuẩn trong 01_DATA_REFS/research_1to1.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CAU_RONG",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cầu Rồng (Sông Hàn)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_01_BRIDGES_WATERFRONT"
+      ],
+      "target_id": "cau_rong",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 8288.68,
+        "ground_y": 0.05,
+        "z": 4897.52
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bridges",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bridges/cau_rong.glb",
+        "02_ASSETS_3D/landmarks/bridges/cau_rong_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Cầu Rồng (Sông Hàn) (Cầu vòm thép hình rồng vàng 666m, 5 nhịp, 6 làn xe, đầu rồng phun lửa/nước hướng Đông.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CAU_TRAN_THI_LY",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cầu Trần Thị Lý",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_01_BRIDGES_WATERFRONT"
+      ],
+      "target_id": "cau_tran_thi_ly",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 8406.33,
+        "ground_y": 0.05,
+        "z": 6088.34
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bridges",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bridges/cau_tran_thi_ly.glb",
+        "02_ASSETS_3D/landmarks/bridges/cau_tran_thi_ly_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_S01, dựng mô hình 3D glTF PBR chi tiết Cầu Trần Thị Lý (Tháp bê tông nghiêng 12 độ cao 145m hình cánh buồm, hệ dây văng 3 mặt phẳng, dầm hộp dự ứng lực.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CAU_SONG_HAN",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cầu Sông Hàn (Cầu Quay)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_01_BRIDGES_WATERFRONT"
+      ],
+      "target_id": "cau_song_han",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 8192.43,
+        "ground_y": 0.05,
+        "z": 3662.11
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bridges",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bridges/cau_song_han.glb",
+        "02_ASSETS_3D/landmarks/bridges/cau_song_han_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Cầu Sông Hàn (Cầu Quay) (Cầu dây văng quay giữa sông Hàn, trụ tháp chữ A vươn cao 2 bên nhịp quay trung tâm.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CAU_THUAN_PHUOC",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cầu Thuận Phước (Vịnh Đà Nẵng)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_01_BRIDGES_WATERFRONT"
+      ],
+      "target_id": "cau_thuan_phuoc",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 7572.11,
+        "ground_y": 0.05,
+        "z": 1146.56
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bridges",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bridges/cau_thuan_phuoc.glb",
+        "02_ASSETS_3D/landmarks/bridges/cau_thuan_phuoc_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Cầu Thuận Phước (Vịnh Đà Nẵng) (Cầu treo dây võng dài 1.856m bắc qua cửa biển Sông Hàn, 2 trụ tháp đôi 80m, tĩnh không 27m.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CAU_VANG_BANA",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cầu Vàng (Bà Nà Hills)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_02_BANA_SONTRA_HAIVAN"
+      ],
+      "target_id": "cau_vang_bana",
+      "tile_id": "T_W02_S01",
+      "world_anchor": {
+        "x": -16427.64,
+        "ground_y": 1405.68,
+        "z": 12230.63
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/cau_vang_bana.glb",
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/cau_vang_bana_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_W02_S01, dựng mô hình 3D glTF PBR chi tiết Cầu Vàng (Bà Nà Hills) (Cầu đi bộ uốn cong dài 150m màu vàng đồng trên sườn núi Bà Nà, nâng đỡ bởi đôi bàn tay đá rêu phong khổng lồ.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_LANG_PHAP_BANA",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Quần thể Làng Pháp & Đỉnh Bà Nà",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_02_BANA_SONTRA_HAIVAN"
+      ],
+      "target_id": "lang_phap_bana",
+      "tile_id": "T_W02_S01",
+      "world_anchor": {
+        "x": -17304.63,
+        "ground_y": 1453.67,
+        "z": 11919.11
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/lang_phap_bana.glb",
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/lang_phap_bana_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_W02_S01, dựng mô hình 3D glTF PBR chi tiết Quần thể Làng Pháp & Đỉnh Bà Nà (Quảng trường Du Dôme, Nhà thờ Saint Denis mái nhọn kiểu Gothic, cụm lâu đài cổ Châu Âu và Lâu đài Mặt Trăng.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CHUA_LINH_UNG_SON_TRA",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Chùa Linh Ứng Bãi Bụt & Tượng Quan Âm 67m",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_02_BANA_SONTRA_HAIVAN"
+      ],
+      "target_id": "chua_linh_ung_son_tra",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 13636.22,
+        "ground_y": 92.32,
+        "z": 523.2
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/chua_linh_ung_son_tra.glb",
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/chua_linh_ung_son_tra_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Chùa Linh Ứng Bãi Bụt & Tượng Quan Âm 67m (Tượng Phật Quan Thế Âm cao 67m đứng trên đài sen trắng hướng biển Đông + chính điện mái đao cong Sơn Trà.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_HAI_VAN_QUAN",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Di tích Hải Vân Quan (Đỉnh Đèo Hải Vân)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_02_BANA_SONTRA_HAIVAN"
+      ],
+      "target_id": "hai_van_quan",
+      "tile_id": "T_E00_N01",
+      "world_anchor": {
+        "x": -2032.06,
+        "ground_y": 467.26,
+        "z": -9308.27
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/hai_van_quan.glb",
+        "02_ASSETS_3D/landmarks/bana_sontra_haivan/hai_van_quan_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E00_N01, dựng mô hình 3D glTF PBR chi tiết Di tích Hải Vân Quan (Đỉnh Đèo Hải Vân) (Cụm cửa ải đá cổ thời Nguyễn nằm trên yên ngựa Đèo Hải Vân cao ~476m, cổng vòm gạch đá rêu phong, tường thành hai cấp.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_TRUNG_TAM_HANH_CHINH_DANANG",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Trung tâm Hành chính TP. Đà Nẵng (Trái Bắp)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_03_CBD_TOWERS_COAST"
+      ],
+      "target_id": "trung_tam_hanh_chinh_danang",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 7753.93,
+        "ground_y": 10.29,
+        "z": 3094.47
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/trung_tam_hanh_chinh_danang.glb",
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/trung_tam_hanh_chinh_danang_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Trung tâm Hành chính TP. Đà Nẵng (Trái Bắp) (Tháp hình búp ngô elip xoắn 34 tầng + 2 hầm cao 166.8m, khối đế 4 tầng và vỏ kính lam nhôm đặc trưng.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_WYNDHAM_SOLEIL_MY_KHE",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Tổ hợp Wyndham Soleil Ánh Dương (Mỹ Khê)",
+      "status": "pending",
+      "priority": 1,
+      "depends_on": [
+        "DATA_03_CBD_TOWERS_COAST"
+      ],
+      "target_id": "wyndham_soleil_my_khe",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 10245.88,
+        "ground_y": 9.17,
+        "z": 4051.66
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/wyndham_soleil_my_khe.glb",
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/wyndham_soleil_my_khe_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Tổ hợp Wyndham Soleil Ánh Dương (Mỹ Khê) (Cụm 4 tòa tháp mặt biển 50–57 tầng (cao nhất ~196m) lấy cảm hứng rạn san hô sóng lượn ban công trắng.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_NOVOTEL_HAN_RIVER",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Novotel Danang Premier Han River",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_03_CBD_TOWERS_COAST"
+      ],
+      "target_id": "novotel_han_river",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 7839.49,
+        "ground_y": 8.15,
+        "z": 2860.73
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/novotel_han_river.glb",
+        "02_ASSETS_3D/landmarks/cbd_skyscrapers/novotel_han_river_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Novotel Danang Premier Han River (Tháp khách sạn 37 tầng cao 155.4m bên bờ Tây sông Hàn, vách kính xanh bạc và tầng đế giật cấp.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_SUN_WHEEL_ASIA_PARK",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Vòng quay Mặt Trời Sun Wheel (115m)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_03_CBD_TOWERS_COAST"
+      ],
+      "target_id": "sun_wheel_asia_park",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 8331.46,
+        "ground_y": 0.27,
+        "z": 7212.33
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/sun_wheel_asia_park.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/sun_wheel_asia_park_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_S01, dựng mô hình 3D glTF PBR chi tiết Vòng quay Mặt Trời Sun Wheel (115m) (Vòng quay khổng lồ cao 115m đường kính ~100m với 64 cabin và hệ đèn LED rực rỡ ban đêm, cạnh Tháp Đồng Hồ.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_NGU_HANH_SON_THUY_SON",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Danh thắng Ngũ Hành Sơn (Thủy Sơn & Tháp Xá Lợi)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_04_HERITAGE_AVIATION_PORT"
+      ],
+      "target_id": "ngu_hanh_son_thuy_son",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 12117.52,
+        "ground_y": 26.15,
+        "z": 11373.93
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/ngu_hanh_son_thuy_son.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/ngu_hanh_son_thuy_son_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_S01, dựng mô hình 3D glTF PBR chi tiết Danh thắng Ngũ Hành Sơn (Thủy Sơn & Tháp Xá Lợi) (Ngọn Thủy Sơn đá vôi + Bảo tháp Xá Lợi 7 tầng 28m, Chùa Linh Ứng Non Nước, Vọng Hải Đài.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_SAN_BAY_QUOC_TE_DANANG",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cảng HKQT Đà Nẵng (Nhà ga T1/T2 & Tháp ATC)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_04_HERITAGE_AVIATION_PORT"
+      ],
+      "target_id": "san_bay_quoc_te_danang",
+      "tile_id": "T_E01_S01",
+      "world_anchor": {
+        "x": 5647.0,
+        "ground_y": 7.25,
+        "z": 5620.92
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/san_bay_quoc_te_danang.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/san_bay_quoc_te_danang_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_S01, dựng mô hình 3D glTF PBR chi tiết Cảng HKQT Đà Nẵng (Nhà ga T1/T2 & Tháp ATC) (Nhà ga T1, Nhà ga Quốc tế T2 mái cánh chim lượn và Đài kiểm soát không lưu đặc trưng giữa sân đỗ.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_BAO_TANG_CHAM_NHA_THO_CON_GA",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Bảo tàng Chăm & Nhà thờ Con Gà",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_04_HERITAGE_AVIATION_PORT"
+      ],
+      "target_id": "bao_tang_cham_nha_tho_con_ga",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 7796.71,
+        "ground_y": 8.68,
+        "z": 4608.15
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/bao_tang_cham_nha_tho_con_ga.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/bao_tang_cham_nha_tho_con_ga_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Bảo tàng Chăm & Nhà thờ Con Gà (Cụm kiến trúc Pháp – Chăm dọc trục 2/9 – Trần Phú: Nhà thờ Chính tòa tháp chuông hồng 70m và Bảo tàng Chăm vàng cổ điển.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "HERO_1TO1_CANG_TIEN_SA_HAI_DANG_SON_TRA",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "LANDMARK_3D_HERO",
+      "title": "Dựng mô hình PBR 1:1: Cảng Tiên Sa, Hải đăng & Đỉnh Bàn Cờ",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [
+        "DATA_04_HERITAGE_AVIATION_PORT"
+      ],
+      "target_id": "cang_tien_sa_hai_dang_son_tra",
+      "tile_id": "T_E01_N00",
+      "world_anchor": {
+        "x": 10695.08,
+        "ground_y": 337.65,
+        "z": -1836.85
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/landmarks/heritage_infra",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/landmarks/heritage_infra/cang_tien_sa_hai_dang_son_tra.glb",
+        "02_ASSETS_3D/landmarks/heritage_infra/cang_tien_sa_hai_dang_son_tra_manifest.json"
+      ],
+      "brief": "Dựa trên spec 1:1 và ảnh vệ tinh ô T_E01_N00, dựng mô hình 3D glTF PBR chi tiết Cảng Tiên Sa, Hải đăng & Đỉnh Bàn Cờ (Cầu cảng nước sâu Tiên Sa hướng vịnh Đà Nẵng kèm cần trục giàn, kết nối cung đường lên Đỉnh Bàn Cờ & Hải đăng Sơn Trà.) đạt 20k–95k tris, <=24 draw calls, <=15MB, nhúng Albedo/Normal/Roughness/Emissive.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_BACH_DANG",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Trục Bạch Đằng – Trần Phú – Cầu Rồng (Hải Châu)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_BACH_DANG",
+      "parent_tile_id": "T_E01_N00",
+      "bounds": {
+        "x_min": 7307.4,
+        "x_max": 8307.4,
+        "z_min": 3841.03,
+        "z_max": 4841.03
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_BACH_DANG.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_BACH_DANG_qa.json"
+      ],
+      "brief": "Đọc dữ liệu GIS ô cha T_E01_N00 và ảnh vệ tinh thực địa để nâng cấp tiểu khu 1×1km Trục Bạch Đằng – Trần Phú – Cầu Rồng (Hải Châu) (Cốt lõi phố trung tâm bờ Tây Sông Hàn, Chợ Hàn, Bảo tàng Chăm, đầu Cầu Rồng.) lên chi tiết nhà phố/công trình/cảnh quan 1:1 khớp biên địa hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_HAI_CHAU_CBD",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Cụm TTHC Trái Bắp – Novotel – Đầu Cầu Sông Hàn",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_HAI_CHAU_CBD",
+      "parent_tile_id": "T_E01_N00",
+      "bounds": {
+        "x_min": 7286.01,
+        "x_max": 8286.01,
+        "z_min": 2616.73,
+        "z_max": 3616.73
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_HAI_CHAU_CBD.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_HAI_CHAU_CBD_qa.json"
+      ],
+      "brief": "Đọc dữ liệu GIS ô cha T_E01_N00 và ảnh vệ tinh thực địa để nâng cấp tiểu khu 1×1km Cụm TTHC Trái Bắp – Novotel – Đầu Cầu Sông Hàn (Quần thể công trình cao tầng, trụ sở UBND và quảng trường bờ Tây sông Hàn.) lên chi tiết nhà phố/công trình/cảnh quan 1:1 khớp biên địa hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_MY_KHE",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Bờ biển Mỹ Khê – Phạm Văn Đồng – Võ Nguyên Giáp",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_MY_KHE",
+      "parent_tile_id": "T_E01_N00",
+      "bounds": {
+        "x_min": 9713.8,
+        "x_max": 10713.8,
+        "z_min": 3674.09,
+        "z_max": 4674.09
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_MY_KHE.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_MY_KHE_qa.json"
+      ],
+      "brief": "Đọc dữ liệu GIS ô cha T_E01_N00 và ảnh vệ tinh thực địa để nâng cấp tiểu khu 1×1km Bờ biển Mỹ Khê – Phạm Văn Đồng – Võ Nguyên Giáp (Mặt tiền khách sạn biển, quảng trường Công viên Biển Đông, dải cát trắng Mỹ Khê.) lên chi tiết nhà phố/công trình/cảnh quan 1:1 khớp biên địa hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_SON_TRA_CHUA",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Bán đảo Sơn Trà – Bãi Bụt – Chùa Linh Ứng",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_SON_TRA_CHUA",
+      "parent_tile_id": "T_E01_N00",
+      "bounds": {
+        "x_min": 13136.22,
+        "x_max": 14136.22,
+        "z_min": 23.2,
+        "z_max": 1023.2
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_SON_TRA_CHUA.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_SON_TRA_CHUA_qa.json"
+      ],
+      "brief": "Đọc dữ liệu GIS ô cha T_E01_N00 và ảnh vệ tinh thực địa để nâng cấp tiểu khu 1×1km Bán đảo Sơn Trà – Bãi Bụt – Chùa Linh Ứng (Sườn núi ven biển Sơn Trà, cung đường Hoàng Sa uốn lượn và quần thể Chùa Linh Ứng.) lên chi tiết nhà phố/công trình/cảnh quan 1:1 khớp biên địa hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_BANA_PEAK",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Đỉnh Bà Nà – Làng Pháp – Cầu Vàng (1.400+ m)",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_BANA_PEAK",
+      "parent_tile_id": "T_W02_S01",
+      "bounds": {
+        "x_min": -17398.22,
+        "x_max": -16398.22,
+        "z_min": 11608.25,
+        "z_max": 12608.25
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_BANA_PEAK.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_BANA_PEAK_qa.json"
+      ],
+      "brief": "Đọc dữ liệu GIS ô cha T_W02_S01 và ảnh vệ tinh thực địa để nâng cấp tiểu khu 1×1km Đỉnh Bà Nà – Làng Pháp – Cầu Vàng (1.400+ m) (Tuyến cáp treo lên đỉnh Núi Chúa, cụm Làng Pháp, hầm rượu Debay và Vườn Thiên Thai.) lên chi tiết nhà phố/công trình/cảnh quan 1:1 khớp biên địa hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_HAI_VAN_PASS",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Đỉnh Đèo Hải Vân – Hải Vân Quan & Cầu Vòm Đồn Cả",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_HAI_VAN_PASS",
+      "parent_tile_id": "T_E00_N01",
+      "bounds": {
+        "x_min": -2532.06,
+        "x_max": -1532.06,
+        "z_min": -9741.45,
+        "z_max": -8741.45
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_HAI_VAN_PASS.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_HAI_VAN_PASS_qa.json"
+      ],
+      "brief": "Đọc dữ liệu GIS ô cha T_E00_N01 và ảnh vệ tinh thực địa để nâng cấp tiểu khu 1×1km Đỉnh Đèo Hải Vân – Hải Vân Quan & Cầu Vòm Đồn Cả (Cung đèo khúc khuỷu Bắc-Nam, cửa ải Hải Vân Quan và tuyến đường sắt xuyên đèo.) lên chi tiết nhà phố/công trình/cảnh quan 1:1 khớp biên địa hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_NGU_HANH_SON",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Quần thể Ngũ Hành Sơn – Làng Đá Non Nước",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_NGU_HANH_SON",
+      "parent_tile_id": "T_E01_S01",
+      "bounds": {
+        "x_min": 11617.52,
+        "x_max": 12617.52,
+        "z_min": 10873.93,
+        "z_max": 11873.93
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_NGU_HANH_SON.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_NGU_HANH_SON_qa.json"
+      ],
+      "brief": "Đọc dữ liệu GIS ô cha T_E01_S01 và ảnh vệ tinh thực địa để nâng cấp tiểu khu 1×1km Quần thể Ngũ Hành Sơn – Làng Đá Non Nước (Cụm núi đá cẩm thạch Thủy Sơn, Mộc Sơn, Hỏa Sơn, chùa chiền và phố đá mỹ nghệ.) lên chi tiết nhà phố/công trình/cảnh quan 1:1 khớp biên địa hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    },
+    {
+      "task_id": "MICRO_1TO1_MB_DN_NGUYEN_TAT_THANH",
+      "phase": "PHASE_1_1TO1_REFINEMENT",
+      "lane": "TILE_LOD3_MICROBLOCK",
+      "title": "Tinh chỉnh 1:1 tiểu khu Vịnh Đà Nẵng – Trục Nguyễn Tất Thành – Cầu Thuận Phước",
+      "status": "pending",
+      "priority": 2,
+      "depends_on": [],
+      "block_id": "MB_DN_NGUYEN_TAT_THANH",
+      "parent_tile_id": "T_E01_N00",
+      "bounds": {
+        "x_min": 5061.44,
+        "x_max": 6061.44,
+        "z_min": 1614.97,
+        "z_max": 2614.97
+      },
+      "allowed_write_paths": [
+        "02_ASSETS_3D/microblocks",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/microblocks/MB_DN_NGUYEN_TAT_THANH.glb",
+        "02_ASSETS_3D/microblocks/MB_DN_NGUYEN_TAT_THANH_qa.json"
+      ],
+      "brief": "Đọc dữ liệu GIS ô cha T_E01_N00 và ảnh vệ tinh thực địa để nâng cấp tiểu khu 1×1km Vịnh Đà Nẵng – Trục Nguyễn Tất Thành – Cầu Thuận Phước (Khu đô thị vịnh biển Xuân Hà – Thuận Phước và cửa sông Hàn ra vịnh.) lên chi tiết nhà phố/công trình/cảnh quan 1:1 khớp biên địa hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 0
+    }
+  ]
+}

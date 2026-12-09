@@ -1,0 +1,54 @@
+{
+  "tile_id": "T_E01_S02",
+  "blend_tag": "T_1_m2",
+  "gx": 1,
+  "gy": -2,
+  "bounds_gltf": {
+    "x_min": 5000.0,
+    "x_max": 15000.0,
+    "z_min": 15000.0,
+    "z_max": 25000.0
+  },
+  "bounds_wgs84": {
+    "lat_min": 15.880295,
+    "lat_max": 15.970207,
+    "lon_min": 108.19675,
+    "lon_max": 108.290251
+  },
+  "elevation_m": {
+    "min_y_m": -0.3,
+    "max_y_m": 27.376,
+    "median_y_m": 7.34
+  },
+  "counts": {
+    "highrise_polys": 174,
+    "lowrise_polys": 109469,
+    "roads_main_polys": 5740,
+    "roads_alley_polys": 40497,
+    "trees": 4280
+  },
+  "highrise_clusters": [
+    {
+      "x_gltf": 14266.49,
+      "y_ground_m": 7.2,
+      "z_gltf": 15315.77,
+      "height_m": 108.42,
+      "span_x_m": 87.78,
+      "span_z_m": 78.03,
+      "lat": 15.967369,
+      "lon": 108.283393,
+      "approx_floors": 31
+    },
+    {
+      "x_gltf": 14248.71,
+      "y_ground_m": 6.7,
+      "z_gltf": 15307.74,
+      "height_m": 106.27,
+      "span_x_m": 93.52,
+      "span_z_m": 61.96,
+      "lat": 15.967441,
+      "lon": 108.283227,
+      "approx_floors": 30
+    }
+  ]
+}

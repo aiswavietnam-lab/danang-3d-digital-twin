@@ -1,0 +1,597 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "lanes": {
+    "DATA_RESEARCH_1TO1": {
+      "output_format": "JSON đặc tả kiến trúc thực tế 1:1 cho từng địa danh/khu vực",
+      "required_fields": [
+        "landmark_id",
+        "official_name",
+        "dimensions_real_m",
+        "stories_or_spans",
+        "materials_palette",
+        "night_lighting_spec",
+        "world_anchor_gltf",
+        "wgs84",
+        "reference_sources",
+        "mesh_blueprint_parts"
+      ],
+      "drive_output_dir": "01_DATA_REFS/research_1to1"
+    },
+    "LANDMARK_3D_HERO": {
+      "triangle_budget": [
+        20000,
+        95000
+      ],
+      "max_draw_calls": 24,
+      "max_glb_mb": 15.0,
+      "min_uv_coverage_pct": 80.0,
+      "required_pbr_maps": [
+        "baseColorTexture",
+        "normalTexture",
+        "metallicRoughnessTexture",
+        "emissiveTexture (optional/recommended for night bridges & towers)"
+      ],
+      "origin_rule": "Local Origin (0,0,0), Y-up glTF 2.0, chân móng min_y trong [-1.0, 0.0]m, khớp đúng span_m ngoài thực địa.",
+      "zero_nan_inf": true
+    },
+    "TILE_LOD3_MICROBLOCK": {
+      "size_m": [
+        1000.0,
+        1000.0
+      ],
+      "terrain_rule": "Giữ tên mesh chứa TERRAIN, khớp biên 0.000m với tile cha trong danang-3d-digital-twin.",
+      "triangle_budget": [
+        15000,
+        180000
+      ],
+      "max_draw_calls": 18,
+      "max_glb_mb": 18.0,
+      "required_pbr_maps": [
+        "baseColorTexture",
+        "normalTexture"
+      ],
+      "drive_output_dir": "02_ASSETS_3D/microblocks"
+    }
+  },
+  "priority_hero_landmarks_16": [
+    {
+      "id": "cau_rong",
+      "name": "Cầu Rồng (Sông Hàn)",
+      "category": "bridges",
+      "tile_id": "T_E01_N00",
+      "lat": 16.061,
+      "lon": 108.2275,
+      "x": 8288.68,
+      "ground_y": 0.05,
+      "z": 4897.52,
+      "height_m": 38.0,
+      "span_m": [
+        666.0,
+        37.5
+      ],
+      "cutout_radius_m": 340.0,
+      "priority": 1,
+      "depends_on_research": "DATA_01_BRIDGES_WATERFRONT",
+      "arch_spec_summary": "Cầu vòm thép hình rồng vàng 666m, 5 nhịp, 6 làn xe, đầu rồng phun lửa/nước hướng Đông.",
+      "glb_rel": "landmarks/cau_rong.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_rong_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_tran_thi_ly",
+      "name": "Cầu Trần Thị Lý",
+      "category": "bridges",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0503,
+      "lon": 108.2286,
+      "x": 8406.33,
+      "ground_y": 0.05,
+      "z": 6088.34,
+      "height_m": 145.0,
+      "span_m": [
+        731.0,
+        35.5
+      ],
+      "cutout_radius_m": 370.0,
+      "priority": 1,
+      "depends_on_research": "DATA_01_BRIDGES_WATERFRONT",
+      "arch_spec_summary": "Tháp bê tông nghiêng 12 độ cao 145m hình cánh buồm, hệ dây văng 3 mặt phẳng, dầm hộp dự ứng lực.",
+      "glb_rel": "landmarks/cau_tran_thi_ly.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_tran_thi_ly_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_song_han",
+      "name": "Cầu Sông Hàn (Cầu Quay)",
+      "category": "bridges",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0721,
+      "lon": 108.2266,
+      "x": 8192.43,
+      "ground_y": 0.05,
+      "z": 3662.11,
+      "height_m": 42.0,
+      "span_m": [
+        487.7,
+        12.9
+      ],
+      "cutout_radius_m": 260.0,
+      "priority": 1,
+      "depends_on_research": "DATA_01_BRIDGES_WATERFRONT",
+      "arch_spec_summary": "Cầu dây văng quay giữa sông Hàn, trụ tháp chữ A vươn cao 2 bên nhịp quay trung tâm.",
+      "glb_rel": "landmarks/cau_song_han.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_song_han_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_thuan_phuoc",
+      "name": "Cầu Thuận Phước (Vịnh Đà Nẵng)",
+      "category": "bridges",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0947,
+      "lon": 108.2208,
+      "x": 7572.11,
+      "ground_y": 0.05,
+      "z": 1146.56,
+      "height_m": 80.0,
+      "span_m": [
+        1856.0,
+        18.0
+      ],
+      "cutout_radius_m": 450.0,
+      "priority": 2,
+      "depends_on_research": "DATA_01_BRIDGES_WATERFRONT",
+      "arch_spec_summary": "Cầu treo dây võng dài 1.856m bắc qua cửa biển Sông Hàn, 2 trụ tháp đôi 80m, tĩnh không 27m.",
+      "glb_rel": "landmarks/cau_thuan_phuoc.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_thuan_phuoc_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_vang_bana",
+      "name": "Cầu Vàng (Bà Nà Hills)",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_W02_S01",
+      "lat": 15.9951,
+      "lon": 107.9964,
+      "x": -16427.64,
+      "ground_y": 1405.68,
+      "z": 12230.63,
+      "height_m": 32.0,
+      "span_m": [
+        150.0,
+        12.8
+      ],
+      "cutout_radius_m": 95.0,
+      "priority": 1,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Cầu đi bộ uốn cong dài 150m màu vàng đồng trên sườn núi Bà Nà, nâng đỡ bởi đôi bàn tay đá rêu phong khổng lồ.",
+      "glb_rel": "landmarks/cau_vang_bana.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_vang_bana_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "lang_phap_bana",
+      "name": "Quần thể Làng Pháp & Đỉnh Bà Nà",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_W02_S01",
+      "lat": 15.9979,
+      "lon": 107.9882,
+      "x": -17304.63,
+      "ground_y": 1453.67,
+      "z": 11919.11,
+      "height_m": 58.0,
+      "span_m": [
+        260.0,
+        210.0
+      ],
+      "cutout_radius_m": 180.0,
+      "priority": 1,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Quảng trường Du Dôme, Nhà thờ Saint Denis mái nhọn kiểu Gothic, cụm lâu đài cổ Châu Âu và Lâu đài Mặt Trăng.",
+      "glb_rel": "landmarks/lang_phap_bana.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/lang_phap_bana_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "chua_linh_ung_son_tra",
+      "name": "Chùa Linh Ứng Bãi Bụt & Tượng Quan Âm 67m",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_E01_N00",
+      "lat": 16.1003,
+      "lon": 108.2775,
+      "x": 13636.22,
+      "ground_y": 92.32,
+      "z": 523.2,
+      "height_m": 67.0,
+      "span_m": [
+        140.0,
+        110.0
+      ],
+      "cutout_radius_m": 110.0,
+      "priority": 1,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Tượng Phật Quan Thế Âm cao 67m đứng trên đài sen trắng hướng biển Đông + chính điện mái đao cong Sơn Trà.",
+      "glb_rel": "landmarks/chua_linh_ung_son_tra.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/chua_linh_ung_son_tra_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "hai_van_quan",
+      "name": "Di tích Hải Vân Quan (Đỉnh Đèo Hải Vân)",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_E00_N01",
+      "lat": 16.1886,
+      "lon": 108.131,
+      "x": -2032.06,
+      "ground_y": 467.26,
+      "z": -9308.27,
+      "height_m": 14.0,
+      "span_m": [
+        95.0,
+        75.0
+      ],
+      "cutout_radius_m": 80.0,
+      "priority": 1,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Cụm cửa ải đá cổ thời Nguyễn nằm trên yên ngựa Đèo Hải Vân cao ~476m, cổng vòm gạch đá rêu phong, tường thành hai cấp.",
+      "glb_rel": "landmarks/hai_van_quan.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/hai_van_quan_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "trung_tam_hanh_chinh_danang",
+      "name": "Trung tâm Hành chính TP. Đà Nẵng (Trái Bắp)",
+      "category": "cbd_skyscrapers",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0772,
+      "lon": 108.2225,
+      "x": 7753.93,
+      "ground_y": 10.29,
+      "z": 3094.47,
+      "height_m": 166.8,
+      "span_m": [
+        72.0,
+        72.0
+      ],
+      "cutout_radius_m": 55.0,
+      "priority": 1,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Tháp hình búp ngô elip xoắn 34 tầng + 2 hầm cao 166.8m, khối đế 4 tầng và vỏ kính lam nhôm đặc trưng.",
+      "glb_rel": "landmarks/trung_tam_hanh_chinh_danang.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+      "spec_rel": "01_DATA_REFS/research_1to1/trung_tam_hanh_chinh_danang_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "wyndham_soleil_my_khe",
+      "name": "Tổ hợp Wyndham Soleil Ánh Dương (Mỹ Khê)",
+      "category": "cbd_skyscrapers",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0686,
+      "lon": 108.2458,
+      "x": 10245.88,
+      "ground_y": 9.17,
+      "z": 4051.66,
+      "height_m": 196.0,
+      "span_m": [
+        135.0,
+        88.0
+      ],
+      "cutout_radius_m": 85.0,
+      "priority": 1,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Cụm 4 tòa tháp mặt biển 50–57 tầng (cao nhất ~196m) lấy cảm hứng rạn san hô sóng lượn ban công trắng.",
+      "glb_rel": "landmarks/wyndham_soleil_my_khe.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+      "spec_rel": "01_DATA_REFS/research_1to1/wyndham_soleil_my_khe_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "novotel_han_river",
+      "name": "Novotel Danang Premier Han River",
+      "category": "cbd_skyscrapers",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0793,
+      "lon": 108.2233,
+      "x": 7839.49,
+      "ground_y": 8.15,
+      "z": 2860.73,
+      "height_m": 155.4,
+      "span_m": [
+        62.0,
+        48.0
+      ],
+      "cutout_radius_m": 48.0,
+      "priority": 2,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Tháp khách sạn 37 tầng cao 155.4m bên bờ Tây sông Hàn, vách kính xanh bạc và tầng đế giật cấp.",
+      "glb_rel": "landmarks/novotel_han_river.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+      "spec_rel": "01_DATA_REFS/research_1to1/novotel_han_river_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "sun_wheel_asia_park",
+      "name": "Vòng quay Mặt Trời Sun Wheel (115m)",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0402,
+      "lon": 108.2279,
+      "x": 8331.46,
+      "ground_y": 0.27,
+      "z": 7212.33,
+      "height_m": 115.0,
+      "span_m": [
+        110.0,
+        60.0
+      ],
+      "cutout_radius_m": 75.0,
+      "priority": 2,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Vòng quay khổng lồ cao 115m đường kính ~100m với 64 cabin và hệ đèn LED rực rỡ ban đêm, cạnh Tháp Đồng Hồ.",
+      "glb_rel": "landmarks/sun_wheel_asia_park.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/sun_wheel_asia_park_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "ngu_hanh_son_thuy_son",
+      "name": "Danh thắng Ngũ Hành Sơn (Thủy Sơn & Tháp Xá Lợi)",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0028,
+      "lon": 108.2633,
+      "x": 12117.52,
+      "ground_y": 26.15,
+      "z": 11373.93,
+      "height_m": 45.0,
+      "span_m": [
+        180.0,
+        150.0
+      ],
+      "cutout_radius_m": 120.0,
+      "priority": 2,
+      "depends_on_research": "DATA_04_HERITAGE_AVIATION_PORT",
+      "arch_spec_summary": "Ngọn Thủy Sơn đá vôi + Bảo tháp Xá Lợi 7 tầng 28m, Chùa Linh Ứng Non Nước, Vọng Hải Đài.",
+      "glb_rel": "landmarks/ngu_hanh_son_thuy_son.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/ngu_hanh_son_thuy_son_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "san_bay_quoc_te_danang",
+      "name": "Cảng HKQT Đà Nẵng (Nhà ga T1/T2 & Tháp ATC)",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0545,
+      "lon": 108.2028,
+      "x": 5647.0,
+      "ground_y": 7.25,
+      "z": 5620.92,
+      "height_m": 42.0,
+      "span_m": [
+        320.0,
+        180.0
+      ],
+      "cutout_radius_m": 210.0,
+      "priority": 2,
+      "depends_on_research": "DATA_04_HERITAGE_AVIATION_PORT",
+      "arch_spec_summary": "Nhà ga T1, Nhà ga Quốc tế T2 mái cánh chim lượn và Đài kiểm soát không lưu đặc trưng giữa sân đỗ.",
+      "glb_rel": "landmarks/san_bay_quoc_te_danang.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/san_bay_quoc_te_danang_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "bao_tang_cham_nha_tho_con_ga",
+      "name": "Bảo tàng Chăm & Nhà thờ Con Gà",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0636,
+      "lon": 108.2229,
+      "x": 7796.71,
+      "ground_y": 8.68,
+      "z": 4608.15,
+      "height_m": 70.0,
+      "span_m": [
+        140.0,
+        120.0
+      ],
+      "cutout_radius_m": 80.0,
+      "priority": 2,
+      "depends_on_research": "DATA_04_HERITAGE_AVIATION_PORT",
+      "arch_spec_summary": "Cụm kiến trúc Pháp – Chăm dọc trục 2/9 – Trần Phú: Nhà thờ Chính tòa tháp chuông hồng 70m và Bảo tàng Chăm vàng cổ điển.",
+      "glb_rel": "landmarks/bao_tang_cham_nha_tho_con_ga.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/bao_tang_cham_nha_tho_con_ga_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cang_tien_sa_hai_dang_son_tra",
+      "name": "Cảng Tiên Sa, Hải đăng & Đỉnh Bàn Cờ",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_N00",
+      "lat": 16.1215,
+      "lon": 108.25,
+      "x": 10695.08,
+      "ground_y": 337.65,
+      "z": -1836.85,
+      "height_m": 28.0,
+      "span_m": [
+        260.0,
+        140.0
+      ],
+      "cutout_radius_m": 140.0,
+      "priority": 2,
+      "depends_on_research": "DATA_04_HERITAGE_AVIATION_PORT",
+      "arch_spec_summary": "Cầu cảng nước sâu Tiên Sa hướng vịnh Đà Nẵng kèm cần trục giàn, kết nối cung đường lên Đỉnh Bàn Cờ & Hải đăng Sơn Trà.",
+      "glb_rel": "landmarks/cang_tien_sa_hai_dang_son_tra.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/cang_tien_sa_hai_dang_son_tra_spec_1to1.json",
+      "status": "pending_1to1"
+    }
+  ],
+  "lod3_microblocks_8": [
+    {
+      "block_id": "MB_DN_BACH_DANG",
+      "title": "Trục Bạch Đằng – Trần Phú – Cầu Rồng (Hải Châu)",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.066,
+      "lon": 108.223,
+      "center_x": 7807.4,
+      "center_z": 4341.03,
+      "ground_y": 10.78,
+      "bounds": {
+        "x_min": 7307.4,
+        "x_max": 8307.4,
+        "z_min": 3841.03,
+        "z_max": 4841.03
+      },
+      "description": "Cốt lõi phố trung tâm bờ Tây Sông Hàn, Chợ Hàn, Bảo tàng Chăm, đầu Cầu Rồng.",
+      "glb_url": "./assets/microblocks/MB_DN_BACH_DANG.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_HAI_CHAU_CBD",
+      "title": "Cụm TTHC Trái Bắp – Novotel – Đầu Cầu Sông Hàn",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.077,
+      "lon": 108.2228,
+      "center_x": 7786.01,
+      "center_z": 3116.73,
+      "ground_y": 9.75,
+      "bounds": {
+        "x_min": 7286.01,
+        "x_max": 8286.01,
+        "z_min": 2616.73,
+        "z_max": 3616.73
+      },
+      "description": "Quần thể công trình cao tầng, trụ sở UBND và quảng trường bờ Tây sông Hàn.",
+      "glb_url": "./assets/microblocks/MB_DN_HAI_CHAU_CBD.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_MY_KHE",
+      "title": "Bờ biển Mỹ Khê – Phạm Văn Đồng – Võ Nguyên Giáp",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.0675,
+      "lon": 108.2455,
+      "center_x": 10213.8,
+      "center_z": 4174.09,
+      "ground_y": 9.93,
+      "bounds": {
+        "x_min": 9713.8,
+        "x_max": 10713.8,
+        "z_min": 3674.09,
+        "z_max": 4674.09
+      },
+      "description": "Mặt tiền khách sạn biển, quảng trường Công viên Biển Đông, dải cát trắng Mỹ Khê.",
+      "glb_url": "./assets/microblocks/MB_DN_MY_KHE.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_SON_TRA_CHUA",
+      "title": "Bán đảo Sơn Trà – Bãi Bụt – Chùa Linh Ứng",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.1003,
+      "lon": 108.2775,
+      "center_x": 13636.22,
+      "center_z": 523.2,
+      "ground_y": 92.32,
+      "bounds": {
+        "x_min": 13136.22,
+        "x_max": 14136.22,
+        "z_min": 23.2,
+        "z_max": 1023.2
+      },
+      "description": "Sườn núi ven biển Sơn Trà, cung đường Hoàng Sa uốn lượn và quần thể Chùa Linh Ứng.",
+      "glb_url": "./assets/microblocks/MB_DN_SON_TRA_CHUA.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_BANA_PEAK",
+      "title": "Đỉnh Bà Nà – Làng Pháp – Cầu Vàng (1.400+ m)",
+      "parent_tile_id": "T_W02_S01",
+      "lat": 15.9962,
+      "lon": 107.992,
+      "center_x": -16898.22,
+      "center_z": 12108.25,
+      "ground_y": 1376.91,
+      "bounds": {
+        "x_min": -17398.22,
+        "x_max": -16398.22,
+        "z_min": 11608.25,
+        "z_max": 12608.25
+      },
+      "description": "Tuyến cáp treo lên đỉnh Núi Chúa, cụm Làng Pháp, hầm rượu Debay và Vườn Thiên Thai.",
+      "glb_url": "./assets/microblocks/MB_DN_BANA_PEAK.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_HAI_VAN_PASS",
+      "title": "Đỉnh Đèo Hải Vân – Hải Vân Quan & Cầu Vòm Đồn Cả",
+      "parent_tile_id": "T_E00_N01",
+      "lat": 16.188,
+      "lon": 108.131,
+      "center_x": -2032.06,
+      "center_z": -9241.45,
+      "ground_y": 478.27,
+      "bounds": {
+        "x_min": -2532.06,
+        "x_max": -1532.06,
+        "z_min": -9741.45,
+        "z_max": -8741.45
+      },
+      "description": "Cung đèo khúc khuỷu Bắc-Nam, cửa ải Hải Vân Quan và tuyến đường sắt xuyên đèo.",
+      "glb_url": "./assets/microblocks/MB_DN_HAI_VAN_PASS.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_NGU_HANH_SON",
+      "title": "Quần thể Ngũ Hành Sơn – Làng Đá Non Nước",
+      "parent_tile_id": "T_E01_S01",
+      "lat": 16.0028,
+      "lon": 108.2633,
+      "center_x": 12117.52,
+      "center_z": 11373.93,
+      "ground_y": 26.15,
+      "bounds": {
+        "x_min": 11617.52,
+        "x_max": 12617.52,
+        "z_min": 10873.93,
+        "z_max": 11873.93
+      },
+      "description": "Cụm núi đá cẩm thạch Thủy Sơn, Mộc Sơn, Hỏa Sơn, chùa chiền và phố đá mỹ nghệ.",
+      "glb_url": "./assets/microblocks/MB_DN_NGU_HANH_SON.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_NGUYEN_TAT_THANH",
+      "title": "Vịnh Đà Nẵng – Trục Nguyễn Tất Thành – Cầu Thuận Phước",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.086,
+      "lon": 108.202,
+      "center_x": 5561.44,
+      "center_z": 2114.97,
+      "ground_y": -0.3,
+      "bounds": {
+        "x_min": 5061.44,
+        "x_max": 6061.44,
+        "z_min": 1614.97,
+        "z_max": 2614.97
+      },
+      "description": "Khu đô thị vịnh biển Xuân Hà – Thuận Phước và cửa sông Hàn ra vịnh.",
+      "glb_url": "./assets/microblocks/MB_DN_NGUYEN_TAT_THANH.glb",
+      "status": "pending"
+    }
+  ]
+}

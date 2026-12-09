@@ -1,0 +1,1616 @@
+{
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "title": "TP. Đà Nẵng 3D · Bản Sao Số Địa Hình & Đô Thị 2.400 km²",
+  "viewer_engine_version": "1.0.0-danang-blendmax",
+  "generated_at_utc": "2026-12-09T04:37:27.635241+00:00",
+  "origin": {
+    "origin_name": "Tâm Vịnh Đà Nẵng Master Anchor (16.1050°N, 108.1500°E)",
+    "origin_wgs84": {
+      "lat": 16.105,
+      "lon": 108.15
+    },
+    "projection": "Local Web-Mercator Ground-Scale (R_EARTH=6378137.0, cos_lat0=cos(16.105°)=0.96075449)",
+    "axes_right_handed_gltf": {
+      "+X": "Hướng Đông (E_local_m = (mx - mx0) * cos_lat0)",
+      "+Y": "Cao độ mét so với mực nước biển (Terrarium DEM Z13, sea=-0.30m, water_plane=+0.05m)",
+      "+Z": "Hướng Nam (Z_gltf = -(my - my0) * cos_lat0, -Z là hướng Bắc)"
+    },
+    "pure_python_transform_formula": {
+      "R_EARTH": 6378137.0,
+      "MX0": 12039202.929292537,
+      "MY0": 1816885.5574133282,
+      "COS_LAT0": 0.9607549502304282,
+      "latlon_to_gltf": "mx=R*rad(lon); my=R*ln(tan(pi/4+rad(lat)/2)); x=(mx-MX0)*COS_LAT0; z=-(my-MY0)*COS_LAT0"
+    }
+  },
+  "grid_bounds": {
+    "gx_min": -3,
+    "gx_max": 2,
+    "gy_min": -2,
+    "gy_max": 1,
+    "world_x_min": -35000.0,
+    "world_x_max": 25000.0,
+    "world_z_min": -15000.0,
+    "world_z_max": 25000.0
+  },
+  "sea_surface_url": "./assets/tiles/DANANG_SEA_SURFACE.glb",
+  "sea_surface_bytes": 1236,
+  "tiles": [
+    {
+      "tile_id": "T_W03_S02",
+      "blend_tag": "T_m3_m2",
+      "gx": -3,
+      "gy": -2,
+      "ix": -3,
+      "iz": 2,
+      "center_x": -30000.0,
+      "center_z": 20000.0,
+      "bounds_gltf": {
+        "x_min": -35000.0,
+        "x_max": -25000.0,
+        "z_min": 15000.0,
+        "z_max": 25000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.880295,
+        "lat_max": 15.970207,
+        "lon_min": 107.822747,
+        "lon_max": 107.916248
+      },
+      "elevation_m": {
+        "min_y_m": 13.443,
+        "max_y_m": 1233.109,
+        "median_y_m": 479.403
+      },
+      "glb_url": "./assets/tiles/T_W03_S02.glb",
+      "glb_bytes": 1738396,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W03_S02_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W03_S02_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 2837,
+      "roads_polys": 2223
+    },
+    {
+      "tile_id": "T_W03_S01",
+      "blend_tag": "T_m3_m1",
+      "gx": -3,
+      "gy": -1,
+      "ix": -3,
+      "iz": 1,
+      "center_x": -30000.0,
+      "center_z": 10000.0,
+      "bounds_gltf": {
+        "x_min": -35000.0,
+        "x_max": -25000.0,
+        "z_min": 5000.0,
+        "z_max": 15000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.970207,
+        "lat_max": 16.060079,
+        "lon_min": 107.822747,
+        "lon_max": 107.916248
+      },
+      "elevation_m": {
+        "min_y_m": 289.803,
+        "max_y_m": 1506.011,
+        "median_y_m": 445.911
+      },
+      "glb_url": "./assets/tiles/T_W03_S01.glb",
+      "glb_bytes": 1715244,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W03_S01_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W03_S01_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 1822,
+      "roads_polys": 1189
+    },
+    {
+      "tile_id": "T_W03_N00",
+      "blend_tag": "T_m3_0",
+      "gx": -3,
+      "gy": 0,
+      "ix": -3,
+      "iz": 0,
+      "center_x": -30000.0,
+      "center_z": -0.0,
+      "bounds_gltf": {
+        "x_min": -35000.0,
+        "x_max": -25000.0,
+        "z_min": -5000.0,
+        "z_max": 5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.060079,
+        "lat_max": 16.149911,
+        "lon_min": 107.822747,
+        "lon_max": 107.916248
+      },
+      "elevation_m": {
+        "min_y_m": 65.262,
+        "max_y_m": 1358.86,
+        "median_y_m": 483.582
+      },
+      "glb_url": "./assets/tiles/T_W03_N00.glb",
+      "glb_bytes": 1452644,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W03_N00_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W03_N00_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 17,
+      "roads_polys": 1490
+    },
+    {
+      "tile_id": "T_W03_N01",
+      "blend_tag": "T_m3_1",
+      "gx": -3,
+      "gy": 1,
+      "ix": -3,
+      "iz": -1,
+      "center_x": -30000.0,
+      "center_z": -10000.0,
+      "bounds_gltf": {
+        "x_min": -35000.0,
+        "x_max": -25000.0,
+        "z_min": -15000.0,
+        "z_max": -5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.149911,
+        "lat_max": 16.239701,
+        "lon_min": 107.822747,
+        "lon_max": 107.916248
+      },
+      "elevation_m": {
+        "min_y_m": 16.496,
+        "max_y_m": 1453.055,
+        "median_y_m": 576.701
+      },
+      "glb_url": "./assets/tiles/T_W03_N01.glb",
+      "glb_bytes": 1617176,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W03_N01_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W03_N01_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 379,
+      "roads_polys": 1221
+    },
+    {
+      "tile_id": "T_W02_S02",
+      "blend_tag": "T_m2_m2",
+      "gx": -2,
+      "gy": -2,
+      "ix": -2,
+      "iz": 2,
+      "center_x": -20000.0,
+      "center_z": 20000.0,
+      "bounds_gltf": {
+        "x_min": -25000.0,
+        "x_max": -15000.0,
+        "z_min": 15000.0,
+        "z_max": 25000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.880295,
+        "lat_max": 15.970207,
+        "lon_min": 107.916248,
+        "lon_max": 108.009749
+      },
+      "elevation_m": {
+        "min_y_m": 107.88,
+        "max_y_m": 1254.359,
+        "median_y_m": 663.824
+      },
+      "glb_url": "./assets/tiles/T_W02_S02.glb",
+      "glb_bytes": 1668500,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W02_S02_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W02_S02_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 2079,
+      "roads_polys": 1961
+    },
+    {
+      "tile_id": "T_W02_S01",
+      "blend_tag": "T_m2_m1",
+      "gx": -2,
+      "gy": -1,
+      "ix": -2,
+      "iz": 1,
+      "center_x": -20000.0,
+      "center_z": 10000.0,
+      "bounds_gltf": {
+        "x_min": -25000.0,
+        "x_max": -15000.0,
+        "z_min": 5000.0,
+        "z_max": 15000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.970207,
+        "lat_max": 16.060079,
+        "lon_min": 107.916248,
+        "lon_max": 108.009749
+      },
+      "elevation_m": {
+        "min_y_m": 146.49,
+        "max_y_m": 1486.898,
+        "median_y_m": 532.009
+      },
+      "glb_url": "./assets/tiles/T_W02_S01.glb",
+      "glb_bytes": 1650768,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W02_S01_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W02_S01_satellite.jpg",
+      "gis_summary_url": "./assets/gis/T_W02_S01_gis_summary.json",
+      "highrise_polys": 0,
+      "lowrise_polys": 2024,
+      "roads_polys": 1009
+    },
+    {
+      "tile_id": "T_W02_N00",
+      "blend_tag": "T_m2_0",
+      "gx": -2,
+      "gy": 0,
+      "ix": -2,
+      "iz": 0,
+      "center_x": -20000.0,
+      "center_z": -0.0,
+      "bounds_gltf": {
+        "x_min": -25000.0,
+        "x_max": -15000.0,
+        "z_min": -5000.0,
+        "z_max": 5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.060079,
+        "lat_max": 16.149911,
+        "lon_min": 107.916248,
+        "lon_max": 108.009749
+      },
+      "elevation_m": {
+        "min_y_m": 4.04,
+        "max_y_m": 1148.422,
+        "median_y_m": 356.164
+      },
+      "glb_url": "./assets/tiles/T_W02_N00.glb",
+      "glb_bytes": 1740440,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W02_N00_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W02_N00_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 4369,
+      "roads_polys": 2567
+    },
+    {
+      "tile_id": "T_W02_N01",
+      "blend_tag": "T_m2_1",
+      "gx": -2,
+      "gy": 1,
+      "ix": -2,
+      "iz": -1,
+      "center_x": -20000.0,
+      "center_z": -10000.0,
+      "bounds_gltf": {
+        "x_min": -25000.0,
+        "x_max": -15000.0,
+        "z_min": -15000.0,
+        "z_max": -5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.149911,
+        "lat_max": 16.239701,
+        "lon_min": 107.916248,
+        "lon_max": 108.009749
+      },
+      "elevation_m": {
+        "min_y_m": 4.737,
+        "max_y_m": 1595.719,
+        "median_y_m": 533.794
+      },
+      "glb_url": "./assets/tiles/T_W02_N01.glb",
+      "glb_bytes": 1449900,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W02_N01_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W02_N01_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 17,
+      "roads_polys": 97
+    },
+    {
+      "tile_id": "T_W01_S02",
+      "blend_tag": "T_m1_m2",
+      "gx": -1,
+      "gy": -2,
+      "ix": -1,
+      "iz": 2,
+      "center_x": -10000.0,
+      "center_z": 20000.0,
+      "bounds_gltf": {
+        "x_min": -15000.0,
+        "x_max": -5000.0,
+        "z_min": 15000.0,
+        "z_max": 25000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.880295,
+        "lat_max": 15.970207,
+        "lon_min": 108.009749,
+        "lon_max": 108.10325
+      },
+      "elevation_m": {
+        "min_y_m": 5.842,
+        "max_y_m": 1073.61,
+        "median_y_m": 215.285
+      },
+      "glb_url": "./assets/tiles/T_W01_S02.glb",
+      "glb_bytes": 1883976,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W01_S02_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W01_S02_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 5831,
+      "roads_polys": 4944
+    },
+    {
+      "tile_id": "T_W01_S01",
+      "blend_tag": "T_m1_m1",
+      "gx": -1,
+      "gy": -1,
+      "ix": -1,
+      "iz": 1,
+      "center_x": -10000.0,
+      "center_z": 10000.0,
+      "bounds_gltf": {
+        "x_min": -15000.0,
+        "x_max": -5000.0,
+        "z_min": 5000.0,
+        "z_max": 15000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.970207,
+        "lat_max": 16.060079,
+        "lon_min": 108.009749,
+        "lon_max": 108.10325
+      },
+      "elevation_m": {
+        "min_y_m": 2.32,
+        "max_y_m": 1116.016,
+        "median_y_m": 52.88
+      },
+      "glb_url": "./assets/tiles/T_W01_S01.glb",
+      "glb_bytes": 2640180,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W01_S01_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W01_S01_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 32679,
+      "roads_polys": 14430
+    },
+    {
+      "tile_id": "T_W01_N00",
+      "blend_tag": "T_m1_0",
+      "gx": -1,
+      "gy": 0,
+      "ix": -1,
+      "iz": 0,
+      "center_x": -10000.0,
+      "center_z": -0.0,
+      "bounds_gltf": {
+        "x_min": -15000.0,
+        "x_max": -5000.0,
+        "z_min": -5000.0,
+        "z_max": 5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.060079,
+        "lat_max": 16.149911,
+        "lon_min": 108.009749,
+        "lon_max": 108.10325
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 895.251,
+        "median_y_m": 77.492
+      },
+      "glb_url": "./assets/tiles/T_W01_N00.glb",
+      "glb_bytes": 2283596,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W01_N00_trees.bin",
+      "trees_count": 4497,
+      "satellite_url": "./assets/gis/T_W01_N00_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 16296,
+      "roads_polys": 17715
+    },
+    {
+      "tile_id": "T_W01_N01",
+      "blend_tag": "T_m1_1",
+      "gx": -1,
+      "gy": 1,
+      "ix": -1,
+      "iz": -1,
+      "center_x": -10000.0,
+      "center_z": -10000.0,
+      "bounds_gltf": {
+        "x_min": -15000.0,
+        "x_max": -5000.0,
+        "z_min": -15000.0,
+        "z_max": -5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.149911,
+        "lat_max": 16.239701,
+        "lon_min": 108.009749,
+        "lon_max": 108.10325
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 1307.567,
+        "median_y_m": 370.443
+      },
+      "glb_url": "./assets/tiles/T_W01_N01.glb",
+      "glb_bytes": 1634052,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_W01_N01_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_W01_N01_satellite.jpg",
+      "gis_summary_url": "./assets/gis/T_W01_N01_gis_summary.json",
+      "highrise_polys": 0,
+      "lowrise_polys": 177,
+      "roads_polys": 3492
+    },
+    {
+      "tile_id": "T_E00_S02",
+      "blend_tag": "T_0_m2",
+      "gx": 0,
+      "gy": -2,
+      "ix": 0,
+      "iz": 2,
+      "center_x": 0.0,
+      "center_z": 20000.0,
+      "bounds_gltf": {
+        "x_min": -5000.0,
+        "x_max": 5000.0,
+        "z_min": 15000.0,
+        "z_max": 25000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.880295,
+        "lat_max": 15.970207,
+        "lon_min": 108.10325,
+        "lon_max": 108.19675
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 242.412,
+        "median_y_m": 10.135
+      },
+      "glb_url": "./assets/tiles/T_E00_S02.glb",
+      "glb_bytes": 2683816,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_E00_S02_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_E00_S02_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 24815,
+      "roads_polys": 33472
+    },
+    {
+      "tile_id": "T_E00_S01",
+      "blend_tag": "T_0_m1",
+      "gx": 0,
+      "gy": -1,
+      "ix": 0,
+      "iz": 1,
+      "center_x": 0.0,
+      "center_z": 10000.0,
+      "bounds_gltf": {
+        "x_min": -5000.0,
+        "x_max": 5000.0,
+        "z_min": 5000.0,
+        "z_max": 15000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.970207,
+        "lat_max": 16.060079,
+        "lon_min": 108.10325,
+        "lon_max": 108.19675
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 348.074,
+        "median_y_m": 12.365
+      },
+      "glb_url": "./assets/tiles/T_E00_S01.glb",
+      "glb_bytes": 2228212,
+      "extra_glb_url": "./assets/tiles/T_E00_S01_buildings.glb",
+      "extra_glb_bytes": 21507420,
+      "trees_url": "./assets/tiles/T_E00_S01_trees.bin",
+      "trees_count": 4496,
+      "satellite_url": "./assets/gis/T_E00_S01_satellite.jpg",
+      "gis_summary_url": "./assets/gis/T_E00_S01_gis_summary.json",
+      "highrise_polys": 0,
+      "lowrise_polys": 969232,
+      "roads_polys": 55776,
+      "extra_glb_urls": [
+        "./assets/tiles/T_E00_S01_buildings.glb"
+      ]
+    },
+    {
+      "tile_id": "T_E00_N00",
+      "blend_tag": "T_0_0",
+      "gx": 0,
+      "gy": 0,
+      "ix": 0,
+      "iz": 0,
+      "center_x": 0.0,
+      "center_z": -0.0,
+      "bounds_gltf": {
+        "x_min": -5000.0,
+        "x_max": 5000.0,
+        "z_min": -5000.0,
+        "z_max": 5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.060079,
+        "lat_max": 16.149911,
+        "lon_min": 108.10325,
+        "lon_max": 108.19675
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 273.449,
+        "median_y_m": -0.3
+      },
+      "glb_url": "./assets/tiles/T_E00_N00.glb",
+      "glb_bytes": 2139728,
+      "extra_glb_url": "./assets/tiles/T_E00_N00_buildings.glb",
+      "extra_glb_bytes": 18788700,
+      "trees_url": "./assets/tiles/T_E00_N00_trees.bin",
+      "trees_count": 4457,
+      "satellite_url": "./assets/gis/T_E00_N00_satellite.jpg",
+      "gis_summary_url": "./assets/gis/T_E00_N00_gis_summary.json",
+      "highrise_polys": 648,
+      "lowrise_polys": 863573,
+      "roads_polys": 42468,
+      "extra_glb_urls": [
+        "./assets/tiles/T_E00_N00_buildings.glb"
+      ]
+    },
+    {
+      "tile_id": "T_E00_N01",
+      "blend_tag": "T_0_1",
+      "gx": 0,
+      "gy": 1,
+      "ix": 0,
+      "iz": -1,
+      "center_x": 0.0,
+      "center_z": -10000.0,
+      "bounds_gltf": {
+        "x_min": -5000.0,
+        "x_max": 5000.0,
+        "z_min": -15000.0,
+        "z_max": -5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.149911,
+        "lat_max": 16.239701,
+        "lon_min": 108.10325,
+        "lon_max": 108.19675
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 1166.001,
+        "median_y_m": -0.3
+      },
+      "glb_url": "./assets/tiles/T_E00_N01.glb",
+      "glb_bytes": 1591032,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_E00_N01_trees.bin",
+      "trees_count": 4500,
+      "satellite_url": "./assets/gis/T_E00_N01_satellite.jpg",
+      "gis_summary_url": "./assets/gis/T_E00_N01_gis_summary.json",
+      "highrise_polys": 0,
+      "lowrise_polys": 707,
+      "roads_polys": 2353
+    },
+    {
+      "tile_id": "T_E01_S02",
+      "blend_tag": "T_1_m2",
+      "gx": 1,
+      "gy": -2,
+      "ix": 1,
+      "iz": 2,
+      "center_x": 10000.0,
+      "center_z": 20000.0,
+      "bounds_gltf": {
+        "x_min": 5000.0,
+        "x_max": 15000.0,
+        "z_min": 15000.0,
+        "z_max": 25000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.880295,
+        "lat_max": 15.970207,
+        "lon_min": 108.19675,
+        "lon_max": 108.290251
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 27.376,
+        "median_y_m": 7.34
+      },
+      "glb_url": "./assets/tiles/T_E01_S02.glb",
+      "glb_bytes": 4783324,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_E01_S02_trees.bin",
+      "trees_count": 4280,
+      "satellite_url": "./assets/gis/T_E01_S02_satellite.jpg",
+      "gis_summary_url": "./assets/gis/T_E01_S02_gis_summary.json",
+      "highrise_polys": 174,
+      "lowrise_polys": 109469,
+      "roads_polys": 46237
+    },
+    {
+      "tile_id": "T_E01_S01",
+      "blend_tag": "T_1_m1",
+      "gx": 1,
+      "gy": -1,
+      "ix": 1,
+      "iz": 1,
+      "center_x": 10000.0,
+      "center_z": 10000.0,
+      "bounds_gltf": {
+        "x_min": 5000.0,
+        "x_max": 15000.0,
+        "z_min": 5000.0,
+        "z_max": 15000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.970207,
+        "lat_max": 16.060079,
+        "lon_min": 108.19675,
+        "lon_max": 108.290251
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 87.758,
+        "median_y_m": 3.859
+      },
+      "glb_url": "./assets/tiles/T_E01_S01.glb",
+      "glb_bytes": 2471484,
+      "extra_glb_url": "./assets/tiles/T_E01_S01_buildings.glb",
+      "extra_glb_bytes": 26750084,
+      "trees_url": "./assets/tiles/T_E01_S01_trees.bin",
+      "trees_count": 4462,
+      "satellite_url": "./assets/gis/T_E01_S01_satellite.jpg",
+      "gis_summary_url": "./assets/gis/T_E01_S01_gis_summary.json",
+      "highrise_polys": 2301,
+      "lowrise_polys": 1227666,
+      "roads_polys": 64172,
+      "extra_glb_urls": [
+        "./assets/tiles/T_E01_S01_buildings.glb",
+        "./assets/tiles/T_E01_S01_buildings_e.glb"
+      ]
+    },
+    {
+      "tile_id": "T_E01_N00",
+      "blend_tag": "T_1_0",
+      "gx": 1,
+      "gy": 0,
+      "ix": 1,
+      "iz": 0,
+      "center_x": 10000.0,
+      "center_z": -0.0,
+      "bounds_gltf": {
+        "x_min": 5000.0,
+        "x_max": 15000.0,
+        "z_min": -5000.0,
+        "z_max": 5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.060079,
+        "lat_max": 16.149911,
+        "lon_min": 108.19675,
+        "lon_max": 108.290251
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 682.268,
+        "median_y_m": 0.15
+      },
+      "glb_url": "./assets/tiles/T_E01_N00.glb",
+      "glb_bytes": 2004400,
+      "extra_glb_url": "./assets/tiles/T_E01_N00_buildings.glb",
+      "extra_glb_bytes": 18090772,
+      "trees_url": "./assets/tiles/T_E01_N00_trees.bin",
+      "trees_count": 4391,
+      "satellite_url": "./assets/gis/T_E01_N00_satellite.jpg",
+      "gis_summary_url": "./assets/gis/T_E01_N00_gis_summary.json",
+      "highrise_polys": 4358,
+      "lowrise_polys": 836429,
+      "roads_polys": 30218,
+      "extra_glb_urls": [
+        "./assets/tiles/T_E01_N00_buildings.glb"
+      ]
+    },
+    {
+      "tile_id": "T_E01_N01",
+      "blend_tag": "T_1_1",
+      "gx": 1,
+      "gy": 1,
+      "ix": 1,
+      "iz": -1,
+      "center_x": 10000.0,
+      "center_z": -10000.0,
+      "bounds_gltf": {
+        "x_min": 5000.0,
+        "x_max": 15000.0,
+        "z_min": -15000.0,
+        "z_max": -5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.149911,
+        "lat_max": 16.239701,
+        "lon_min": 108.19675,
+        "lon_max": 108.290251
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 303.397,
+        "median_y_m": -0.3
+      },
+      "glb_url": "./assets/tiles/T_E01_N01.glb",
+      "glb_bytes": 1423880,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_E01_N01_trees.bin",
+      "trees_count": 1167,
+      "satellite_url": "./assets/gis/T_E01_N01_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 111,
+      "roads_polys": 91
+    },
+    {
+      "tile_id": "T_E02_S02",
+      "blend_tag": "T_2_m2",
+      "gx": 2,
+      "gy": -2,
+      "ix": 2,
+      "iz": 2,
+      "center_x": 20000.0,
+      "center_z": 20000.0,
+      "bounds_gltf": {
+        "x_min": 15000.0,
+        "x_max": 25000.0,
+        "z_min": 15000.0,
+        "z_max": 25000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.880295,
+        "lat_max": 15.970207,
+        "lon_min": 108.290251,
+        "lon_max": 108.383752
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 22.013,
+        "median_y_m": -0.3
+      },
+      "glb_url": "./assets/tiles/T_E02_S02.glb",
+      "glb_bytes": 11412460,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_E02_S02_trees.bin",
+      "trees_count": 4470,
+      "satellite_url": "./assets/gis/T_E02_S02_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 31,
+      "lowrise_polys": 429485,
+      "roads_polys": 23546
+    },
+    {
+      "tile_id": "T_E02_S01",
+      "blend_tag": "T_2_m1",
+      "gx": 2,
+      "gy": -1,
+      "ix": 2,
+      "iz": 1,
+      "center_x": 20000.0,
+      "center_z": 10000.0,
+      "bounds_gltf": {
+        "x_min": 15000.0,
+        "x_max": 25000.0,
+        "z_min": 5000.0,
+        "z_max": 15000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 15.970207,
+        "lat_max": 16.060079,
+        "lon_min": 108.290251,
+        "lon_max": 108.383752
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": -0.3,
+        "median_y_m": -0.3
+      },
+      "glb_url": "./assets/tiles/T_E02_S01.glb",
+      "glb_bytes": 1154552,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": null,
+      "trees_count": 0,
+      "satellite_url": "./assets/gis/T_E02_S01_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 0,
+      "roads_polys": 0
+    },
+    {
+      "tile_id": "T_E02_N00",
+      "blend_tag": "T_2_0",
+      "gx": 2,
+      "gy": 0,
+      "ix": 2,
+      "iz": 0,
+      "center_x": 20000.0,
+      "center_z": -0.0,
+      "bounds_gltf": {
+        "x_min": 15000.0,
+        "x_max": 25000.0,
+        "z_min": -5000.0,
+        "z_max": 5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.060079,
+        "lat_max": 16.149911,
+        "lon_min": 108.290251,
+        "lon_max": 108.383752
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": 555.634,
+        "median_y_m": -0.3
+      },
+      "glb_url": "./assets/tiles/T_E02_N00.glb",
+      "glb_bytes": 1494568,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": "./assets/tiles/T_E02_N00_trees.bin",
+      "trees_count": 4468,
+      "satellite_url": "./assets/gis/T_E02_N00_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 2294,
+      "roads_polys": 1644
+    },
+    {
+      "tile_id": "T_E02_N01",
+      "blend_tag": "T_2_1",
+      "gx": 2,
+      "gy": 1,
+      "ix": 2,
+      "iz": -1,
+      "center_x": 20000.0,
+      "center_z": -10000.0,
+      "bounds_gltf": {
+        "x_min": 15000.0,
+        "x_max": 25000.0,
+        "z_min": -15000.0,
+        "z_max": -5000.0
+      },
+      "bounds_wgs84": {
+        "lat_min": 16.149911,
+        "lat_max": 16.239701,
+        "lon_min": 108.290251,
+        "lon_max": 108.383752
+      },
+      "elevation_m": {
+        "min_y_m": -0.3,
+        "max_y_m": -0.3,
+        "median_y_m": -0.3
+      },
+      "glb_url": "./assets/tiles/T_E02_N01.glb",
+      "glb_bytes": 1150000,
+      "extra_glb_url": null,
+      "extra_glb_bytes": 0,
+      "trees_url": null,
+      "trees_count": 0,
+      "satellite_url": "./assets/gis/T_E02_N01_satellite.jpg",
+      "gis_summary_url": null,
+      "highrise_polys": 0,
+      "lowrise_polys": 0,
+      "roads_polys": 0
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "cau_rong",
+      "name": "Cầu Rồng (Sông Hàn)",
+      "category": "bridges",
+      "tile_id": "T_E01_N00",
+      "lat": 16.061,
+      "lon": 108.2275,
+      "x": 8288.68,
+      "ground_y": 0.05,
+      "z": 4897.52,
+      "height_m": 38.0,
+      "span_m": [
+        666.0,
+        37.5
+      ],
+      "cutout_radius_m": 340.0,
+      "priority": 1,
+      "depends_on_research": "DATA_01_BRIDGES_WATERFRONT",
+      "arch_spec_summary": "Cầu vòm thép hình rồng vàng 666m, 5 nhịp, 6 làn xe, đầu rồng phun lửa/nước hướng Đông.",
+      "glb_rel": "landmarks/cau_rong.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_rong_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_tran_thi_ly",
+      "name": "Cầu Trần Thị Lý",
+      "category": "bridges",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0503,
+      "lon": 108.2286,
+      "x": 8406.33,
+      "ground_y": 0.05,
+      "z": 6088.34,
+      "height_m": 145.0,
+      "span_m": [
+        731.0,
+        35.5
+      ],
+      "cutout_radius_m": 370.0,
+      "priority": 1,
+      "depends_on_research": "DATA_01_BRIDGES_WATERFRONT",
+      "arch_spec_summary": "Tháp bê tông nghiêng 12 độ cao 145m hình cánh buồm, hệ dây văng 3 mặt phẳng, dầm hộp dự ứng lực.",
+      "glb_rel": "landmarks/cau_tran_thi_ly.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_tran_thi_ly_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_song_han",
+      "name": "Cầu Sông Hàn (Cầu Quay)",
+      "category": "bridges",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0721,
+      "lon": 108.2266,
+      "x": 8192.43,
+      "ground_y": 0.05,
+      "z": 3662.11,
+      "height_m": 42.0,
+      "span_m": [
+        487.7,
+        12.9
+      ],
+      "cutout_radius_m": 260.0,
+      "priority": 1,
+      "depends_on_research": "DATA_01_BRIDGES_WATERFRONT",
+      "arch_spec_summary": "Cầu dây văng quay giữa sông Hàn, trụ tháp chữ A vươn cao 2 bên nhịp quay trung tâm.",
+      "glb_rel": "landmarks/cau_song_han.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_song_han_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_thuan_phuoc",
+      "name": "Cầu Thuận Phước (Vịnh Đà Nẵng)",
+      "category": "bridges",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0947,
+      "lon": 108.2208,
+      "x": 7572.11,
+      "ground_y": 0.05,
+      "z": 1146.56,
+      "height_m": 80.0,
+      "span_m": [
+        1856.0,
+        18.0
+      ],
+      "cutout_radius_m": 450.0,
+      "priority": 2,
+      "depends_on_research": "DATA_01_BRIDGES_WATERFRONT",
+      "arch_spec_summary": "Cầu treo dây võng dài 1.856m bắc qua cửa biển Sông Hàn, 2 trụ tháp đôi 80m, tĩnh không 27m.",
+      "glb_rel": "landmarks/cau_thuan_phuoc.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_thuan_phuoc_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cau_vang_bana",
+      "name": "Cầu Vàng (Bà Nà Hills)",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_W02_S01",
+      "lat": 15.9951,
+      "lon": 107.9964,
+      "x": -16427.64,
+      "ground_y": 1405.68,
+      "z": 12230.63,
+      "height_m": 32.0,
+      "span_m": [
+        150.0,
+        12.8
+      ],
+      "cutout_radius_m": 95.0,
+      "priority": 1,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Cầu đi bộ uốn cong dài 150m màu vàng đồng trên sườn núi Bà Nà, nâng đỡ bởi đôi bàn tay đá rêu phong khổng lồ.",
+      "glb_rel": "landmarks/cau_vang_bana.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/cau_vang_bana_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "lang_phap_bana",
+      "name": "Quần thể Làng Pháp & Đỉnh Bà Nà",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_W02_S01",
+      "lat": 15.9979,
+      "lon": 107.9882,
+      "x": -17304.63,
+      "ground_y": 1453.67,
+      "z": 11919.11,
+      "height_m": 58.0,
+      "span_m": [
+        260.0,
+        210.0
+      ],
+      "cutout_radius_m": 180.0,
+      "priority": 1,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Quảng trường Du Dôme, Nhà thờ Saint Denis mái nhọn kiểu Gothic, cụm lâu đài cổ Châu Âu và Lâu đài Mặt Trăng.",
+      "glb_rel": "landmarks/lang_phap_bana.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/lang_phap_bana_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "chua_linh_ung_son_tra",
+      "name": "Chùa Linh Ứng Bãi Bụt & Tượng Quan Âm 67m",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_E01_N00",
+      "lat": 16.1003,
+      "lon": 108.2775,
+      "x": 13636.22,
+      "ground_y": 92.32,
+      "z": 523.2,
+      "height_m": 67.0,
+      "span_m": [
+        140.0,
+        110.0
+      ],
+      "cutout_radius_m": 110.0,
+      "priority": 1,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Tượng Phật Quan Thế Âm cao 67m đứng trên đài sen trắng hướng biển Đông + chính điện mái đao cong Sơn Trà.",
+      "glb_rel": "landmarks/chua_linh_ung_son_tra.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/chua_linh_ung_son_tra_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "hai_van_quan",
+      "name": "Di tích Hải Vân Quan (Đỉnh Đèo Hải Vân)",
+      "category": "bana_sontra_haivan",
+      "tile_id": "T_E00_N01",
+      "lat": 16.1886,
+      "lon": 108.131,
+      "x": -2032.06,
+      "ground_y": 467.26,
+      "z": -9308.27,
+      "height_m": 14.0,
+      "span_m": [
+        95.0,
+        75.0
+      ],
+      "cutout_radius_m": 80.0,
+      "priority": 1,
+      "depends_on_research": "DATA_02_BANA_SONTRA_HAIVAN",
+      "arch_spec_summary": "Cụm cửa ải đá cổ thời Nguyễn nằm trên yên ngựa Đèo Hải Vân cao ~476m, cổng vòm gạch đá rêu phong, tường thành hai cấp.",
+      "glb_rel": "landmarks/hai_van_quan.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+      "spec_rel": "01_DATA_REFS/research_1to1/hai_van_quan_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "trung_tam_hanh_chinh_danang",
+      "name": "Trung tâm Hành chính TP. Đà Nẵng (Trái Bắp)",
+      "category": "cbd_skyscrapers",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0772,
+      "lon": 108.2225,
+      "x": 7753.93,
+      "ground_y": 10.29,
+      "z": 3094.47,
+      "height_m": 166.8,
+      "span_m": [
+        72.0,
+        72.0
+      ],
+      "cutout_radius_m": 55.0,
+      "priority": 1,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Tháp hình búp ngô elip xoắn 34 tầng + 2 hầm cao 166.8m, khối đế 4 tầng và vỏ kính lam nhôm đặc trưng.",
+      "glb_rel": "landmarks/trung_tam_hanh_chinh_danang.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+      "spec_rel": "01_DATA_REFS/research_1to1/trung_tam_hanh_chinh_danang_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "wyndham_soleil_my_khe",
+      "name": "Tổ hợp Wyndham Soleil Ánh Dương (Mỹ Khê)",
+      "category": "cbd_skyscrapers",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0686,
+      "lon": 108.2458,
+      "x": 10245.88,
+      "ground_y": 9.17,
+      "z": 4051.66,
+      "height_m": 196.0,
+      "span_m": [
+        135.0,
+        88.0
+      ],
+      "cutout_radius_m": 85.0,
+      "priority": 1,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Cụm 4 tòa tháp mặt biển 50–57 tầng (cao nhất ~196m) lấy cảm hứng rạn san hô sóng lượn ban công trắng.",
+      "glb_rel": "landmarks/wyndham_soleil_my_khe.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+      "spec_rel": "01_DATA_REFS/research_1to1/wyndham_soleil_my_khe_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "novotel_han_river",
+      "name": "Novotel Danang Premier Han River",
+      "category": "cbd_skyscrapers",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0793,
+      "lon": 108.2233,
+      "x": 7839.49,
+      "ground_y": 8.15,
+      "z": 2860.73,
+      "height_m": 155.4,
+      "span_m": [
+        62.0,
+        48.0
+      ],
+      "cutout_radius_m": 48.0,
+      "priority": 2,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Tháp khách sạn 37 tầng cao 155.4m bên bờ Tây sông Hàn, vách kính xanh bạc và tầng đế giật cấp.",
+      "glb_rel": "landmarks/novotel_han_river.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/cbd_skyscrapers",
+      "spec_rel": "01_DATA_REFS/research_1to1/novotel_han_river_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "sun_wheel_asia_park",
+      "name": "Vòng quay Mặt Trời Sun Wheel (115m)",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0402,
+      "lon": 108.2279,
+      "x": 8331.46,
+      "ground_y": 0.27,
+      "z": 7212.33,
+      "height_m": 115.0,
+      "span_m": [
+        110.0,
+        60.0
+      ],
+      "cutout_radius_m": 75.0,
+      "priority": 2,
+      "depends_on_research": "DATA_03_CBD_TOWERS_COAST",
+      "arch_spec_summary": "Vòng quay khổng lồ cao 115m đường kính ~100m với 64 cabin và hệ đèn LED rực rỡ ban đêm, cạnh Tháp Đồng Hồ.",
+      "glb_rel": "landmarks/sun_wheel_asia_park.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/sun_wheel_asia_park_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "ngu_hanh_son_thuy_son",
+      "name": "Danh thắng Ngũ Hành Sơn (Thủy Sơn & Tháp Xá Lợi)",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0028,
+      "lon": 108.2633,
+      "x": 12117.52,
+      "ground_y": 26.15,
+      "z": 11373.93,
+      "height_m": 45.0,
+      "span_m": [
+        180.0,
+        150.0
+      ],
+      "cutout_radius_m": 120.0,
+      "priority": 2,
+      "depends_on_research": "DATA_04_HERITAGE_AVIATION_PORT",
+      "arch_spec_summary": "Ngọn Thủy Sơn đá vôi + Bảo tháp Xá Lợi 7 tầng 28m, Chùa Linh Ứng Non Nước, Vọng Hải Đài.",
+      "glb_rel": "landmarks/ngu_hanh_son_thuy_son.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/ngu_hanh_son_thuy_son_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "san_bay_quoc_te_danang",
+      "name": "Cảng HKQT Đà Nẵng (Nhà ga T1/T2 & Tháp ATC)",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_S01",
+      "lat": 16.0545,
+      "lon": 108.2028,
+      "x": 5647.0,
+      "ground_y": 7.25,
+      "z": 5620.92,
+      "height_m": 42.0,
+      "span_m": [
+        320.0,
+        180.0
+      ],
+      "cutout_radius_m": 210.0,
+      "priority": 2,
+      "depends_on_research": "DATA_04_HERITAGE_AVIATION_PORT",
+      "arch_spec_summary": "Nhà ga T1, Nhà ga Quốc tế T2 mái cánh chim lượn và Đài kiểm soát không lưu đặc trưng giữa sân đỗ.",
+      "glb_rel": "landmarks/san_bay_quoc_te_danang.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/san_bay_quoc_te_danang_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "bao_tang_cham_nha_tho_con_ga",
+      "name": "Bảo tàng Chăm & Nhà thờ Con Gà",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_N00",
+      "lat": 16.0636,
+      "lon": 108.2229,
+      "x": 7796.71,
+      "ground_y": 8.68,
+      "z": 4608.15,
+      "height_m": 70.0,
+      "span_m": [
+        140.0,
+        120.0
+      ],
+      "cutout_radius_m": 80.0,
+      "priority": 2,
+      "depends_on_research": "DATA_04_HERITAGE_AVIATION_PORT",
+      "arch_spec_summary": "Cụm kiến trúc Pháp – Chăm dọc trục 2/9 – Trần Phú: Nhà thờ Chính tòa tháp chuông hồng 70m và Bảo tàng Chăm vàng cổ điển.",
+      "glb_rel": "landmarks/bao_tang_cham_nha_tho_con_ga.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/bao_tang_cham_nha_tho_con_ga_spec_1to1.json",
+      "status": "pending_1to1"
+    },
+    {
+      "id": "cang_tien_sa_hai_dang_son_tra",
+      "name": "Cảng Tiên Sa, Hải đăng & Đỉnh Bàn Cờ",
+      "category": "heritage_infra",
+      "tile_id": "T_E01_N00",
+      "lat": 16.1215,
+      "lon": 108.25,
+      "x": 10695.08,
+      "ground_y": 337.65,
+      "z": -1836.85,
+      "height_m": 28.0,
+      "span_m": [
+        260.0,
+        140.0
+      ],
+      "cutout_radius_m": 140.0,
+      "priority": 2,
+      "depends_on_research": "DATA_04_HERITAGE_AVIATION_PORT",
+      "arch_spec_summary": "Cầu cảng nước sâu Tiên Sa hướng vịnh Đà Nẵng kèm cần trục giàn, kết nối cung đường lên Đỉnh Bàn Cờ & Hải đăng Sơn Trà.",
+      "glb_rel": "landmarks/cang_tien_sa_hai_dang_son_tra.glb",
+      "target_drive_subfolder": "02_ASSETS_3D/landmarks/heritage_infra",
+      "spec_rel": "01_DATA_REFS/research_1to1/cang_tien_sa_hai_dang_son_tra_spec_1to1.json",
+      "status": "pending_1to1"
+    }
+  ],
+  "microblocks": [
+    {
+      "block_id": "MB_DN_BACH_DANG",
+      "title": "Trục Bạch Đằng – Trần Phú – Cầu Rồng (Hải Châu)",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.066,
+      "lon": 108.223,
+      "center_x": 7807.4,
+      "center_z": 4341.03,
+      "ground_y": 10.78,
+      "bounds": {
+        "x_min": 7307.4,
+        "x_max": 8307.4,
+        "z_min": 3841.03,
+        "z_max": 4841.03
+      },
+      "description": "Cốt lõi phố trung tâm bờ Tây Sông Hàn, Chợ Hàn, Bảo tàng Chăm, đầu Cầu Rồng.",
+      "glb_url": "./assets/microblocks/MB_DN_BACH_DANG.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_HAI_CHAU_CBD",
+      "title": "Cụm TTHC Trái Bắp – Novotel – Đầu Cầu Sông Hàn",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.077,
+      "lon": 108.2228,
+      "center_x": 7786.01,
+      "center_z": 3116.73,
+      "ground_y": 9.75,
+      "bounds": {
+        "x_min": 7286.01,
+        "x_max": 8286.01,
+        "z_min": 2616.73,
+        "z_max": 3616.73
+      },
+      "description": "Quần thể công trình cao tầng, trụ sở UBND và quảng trường bờ Tây sông Hàn.",
+      "glb_url": "./assets/microblocks/MB_DN_HAI_CHAU_CBD.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_MY_KHE",
+      "title": "Bờ biển Mỹ Khê – Phạm Văn Đồng – Võ Nguyên Giáp",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.0675,
+      "lon": 108.2455,
+      "center_x": 10213.8,
+      "center_z": 4174.09,
+      "ground_y": 9.93,
+      "bounds": {
+        "x_min": 9713.8,
+        "x_max": 10713.8,
+        "z_min": 3674.09,
+        "z_max": 4674.09
+      },
+      "description": "Mặt tiền khách sạn biển, quảng trường Công viên Biển Đông, dải cát trắng Mỹ Khê.",
+      "glb_url": "./assets/microblocks/MB_DN_MY_KHE.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_SON_TRA_CHUA",
+      "title": "Bán đảo Sơn Trà – Bãi Bụt – Chùa Linh Ứng",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.1003,
+      "lon": 108.2775,
+      "center_x": 13636.22,
+      "center_z": 523.2,
+      "ground_y": 92.32,
+      "bounds": {
+        "x_min": 13136.22,
+        "x_max": 14136.22,
+        "z_min": 23.2,
+        "z_max": 1023.2
+      },
+      "description": "Sườn núi ven biển Sơn Trà, cung đường Hoàng Sa uốn lượn và quần thể Chùa Linh Ứng.",
+      "glb_url": "./assets/microblocks/MB_DN_SON_TRA_CHUA.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_BANA_PEAK",
+      "title": "Đỉnh Bà Nà – Làng Pháp – Cầu Vàng (1.400+ m)",
+      "parent_tile_id": "T_W02_S01",
+      "lat": 15.9962,
+      "lon": 107.992,
+      "center_x": -16898.22,
+      "center_z": 12108.25,
+      "ground_y": 1376.91,
+      "bounds": {
+        "x_min": -17398.22,
+        "x_max": -16398.22,
+        "z_min": 11608.25,
+        "z_max": 12608.25
+      },
+      "description": "Tuyến cáp treo lên đỉnh Núi Chúa, cụm Làng Pháp, hầm rượu Debay và Vườn Thiên Thai.",
+      "glb_url": "./assets/microblocks/MB_DN_BANA_PEAK.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_HAI_VAN_PASS",
+      "title": "Đỉnh Đèo Hải Vân – Hải Vân Quan & Cầu Vòm Đồn Cả",
+      "parent_tile_id": "T_E00_N01",
+      "lat": 16.188,
+      "lon": 108.131,
+      "center_x": -2032.06,
+      "center_z": -9241.45,
+      "ground_y": 478.27,
+      "bounds": {
+        "x_min": -2532.06,
+        "x_max": -1532.06,
+        "z_min": -9741.45,
+        "z_max": -8741.45
+      },
+      "description": "Cung đèo khúc khuỷu Bắc-Nam, cửa ải Hải Vân Quan và tuyến đường sắt xuyên đèo.",
+      "glb_url": "./assets/microblocks/MB_DN_HAI_VAN_PASS.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_NGU_HANH_SON",
+      "title": "Quần thể Ngũ Hành Sơn – Làng Đá Non Nước",
+      "parent_tile_id": "T_E01_S01",
+      "lat": 16.0028,
+      "lon": 108.2633,
+      "center_x": 12117.52,
+      "center_z": 11373.93,
+      "ground_y": 26.15,
+      "bounds": {
+        "x_min": 11617.52,
+        "x_max": 12617.52,
+        "z_min": 10873.93,
+        "z_max": 11873.93
+      },
+      "description": "Cụm núi đá cẩm thạch Thủy Sơn, Mộc Sơn, Hỏa Sơn, chùa chiền và phố đá mỹ nghệ.",
+      "glb_url": "./assets/microblocks/MB_DN_NGU_HANH_SON.glb",
+      "status": "pending"
+    },
+    {
+      "block_id": "MB_DN_NGUYEN_TAT_THANH",
+      "title": "Vịnh Đà Nẵng – Trục Nguyễn Tất Thành – Cầu Thuận Phước",
+      "parent_tile_id": "T_E01_N00",
+      "lat": 16.086,
+      "lon": 108.202,
+      "center_x": 5561.44,
+      "center_z": 2114.97,
+      "ground_y": -0.3,
+      "bounds": {
+        "x_min": 5061.44,
+        "x_max": 6061.44,
+        "z_min": 1614.97,
+        "z_max": 2614.97
+      },
+      "description": "Khu đô thị vịnh biển Xuân Hà – Thuận Phước và cửa sông Hàn ra vịnh.",
+      "glb_url": "./assets/microblocks/MB_DN_NGUYEN_TAT_THANH.glb",
+      "status": "pending"
+    }
+  ],
+  "camera_presets": [
+    {
+      "id": "overview",
+      "label": "Toàn cảnh Đà Nẵng",
+      "x": 6417.05,
+      "y": 8.59,
+      "z": 4118.44,
+      "dist": 26000,
+      "pitch": 0.58,
+      "yaw": -0.45,
+      "lat": 16.068,
+      "lon": 108.21
+    },
+    {
+      "id": "cau_rong",
+      "label": "Cầu Rồng & Sông Hàn",
+      "x": 8235.21,
+      "y": 5.0,
+      "z": 4674.92,
+      "dist": 2200,
+      "pitch": 0.48,
+      "yaw": -0.55,
+      "lat": 16.063,
+      "lon": 108.227
+    },
+    {
+      "id": "my_khe",
+      "label": "Biển Mỹ Khê – Soleil",
+      "x": 10267.27,
+      "y": 5.97,
+      "z": 4341.03,
+      "dist": 2400,
+      "pitch": 0.45,
+      "yaw": -1.15,
+      "lat": 16.066,
+      "lon": 108.246
+    },
+    {
+      "id": "son_tra",
+      "label": "Bán đảo Sơn Trà – Chùa Linh Ứng",
+      "x": 12620.19,
+      "y": 159.74,
+      "z": -0.0,
+      "dist": 6500,
+      "pitch": 0.5,
+      "yaw": -0.75,
+      "lat": 16.105,
+      "lon": 108.268
+    },
+    {
+      "id": "ba_na",
+      "label": "Bà Nà Hills – Cầu Vàng",
+      "x": -16898.22,
+      "y": 1379.99,
+      "z": 12130.5,
+      "dist": 5200,
+      "pitch": 0.46,
+      "yaw": 0.65,
+      "lat": 15.996,
+      "lon": 107.992
+    },
+    {
+      "id": "hai_van",
+      "label": "Đèo Hải Vân",
+      "x": -2032.06,
+      "y": 478.27,
+      "z": -9241.45,
+      "dist": 6200,
+      "pitch": 0.48,
+      "yaw": -0.35,
+      "lat": 16.188,
+      "lon": 108.131
+    },
+    {
+      "id": "ngu_hanh_son",
+      "label": "Ngũ Hành Sơn",
+      "x": 12085.43,
+      "y": 38.97,
+      "z": 11351.68,
+      "dist": 3800,
+      "pitch": 0.5,
+      "yaw": -0.6,
+      "lat": 16.003,
+      "lon": 108.263
+    },
+    {
+      "id": "san_bay",
+      "label": "Sân bay & Vịnh Đà Nẵng",
+      "x": 5561.44,
+      "y": 5.0,
+      "z": 4786.22,
+      "dist": 4600,
+      "pitch": 0.52,
+      "yaw": 0.25,
+      "lat": 16.062,
+      "lon": 108.202
+    }
+  ],
+  "stats": {
+    "total_tiles": 24,
+    "total_area_km2": 2400.0,
+    "total_buildings": 273255,
+    "total_highrise": 165,
+    "total_lowrise": 273090,
+    "total_trees": 95188,
+    "landmarks_total": 16,
+    "landmarks_ready": 0,
+    "microblocks_total": 8,
+    "microblocks_ready": 0,
+    "total_tasks": 28
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "tile_id": "T_E00_N01",
+  "blend_tag": "T_0_1",
+  "gx": 0,
+  "gy": 1,
+  "bounds_gltf": {
+    "x_min": -5000.0,
+    "x_max": 5000.0,
+    "z_min": -15000.0,
+    "z_max": -5000.0
+  },
+  "bounds_wgs84": {
+    "lat_min": 16.149911,
+    "lat_max": 16.239701,
+    "lon_min": 108.10325,
+    "lon_max": 108.19675
+  },
+  "elevation_m": {
+    "min_y_m": -0.3,
+    "max_y_m": 1166.001,
+    "median_y_m": -0.3
+  },
+  "counts": {
+    "highrise_polys": 0,
+    "lowrise_polys": 707,
+    "roads_main_polys": 1602,
+    "roads_alley_polys": 751,
+    "trees": 4500
+  },
+  "highrise_clusters": []
+}
