@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+  "worker_id": "dn_loop_02_c9e2",
+  "generated_at_utc": "2026-12-10T03:30:00Z",
+  "landmark_id": "thanh_dien_hai_cho_han",
+  "official_name": "Di tích Quốc gia Đặc biệt Thành Điện Hải & Chợ Hàn Trung Tâm",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_N00",
+  "wgs84": {
+    "lat": 16.0778,
+    "lon": 108.2216,
+    "thanh_dien_hai_latlon": [
+      16.0778,
+      108.2216
+    ],
+    "cho_han_latlon": [
+      16.068,
+      108.2244
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 7657.67,
+    "ground_y": 8.5,
+    "z": 3027.68,
+    "tile_id": "T_E01_N00",
+    "bearing_deg": 4.0,
+    "cutout_radius_m": 130.0,
+    "coord_formula_error_m": 0.0,
+    "sub_anchors": {
+      "cho_han_actual_world_gltf": {
+        "x": 7957.14,
+        "ground_y": 4.5,
+        "z": 4118.44,
+        "tile_id": "T_E01_N00"
+      }
+    }
+  },
+  "dimensions_real_m": {
+    "citadel_perimeter_m": 556.0,
+    "citadel_outer_square_side_m": 139.0,
+    "citadel_wall_height_m": 5.2,
+    "citadel_wall_thickness_base_m": 3.5,
+    "moat_depth_m": 3.2,
+    "moat_width_m": 11.0,
+    "bastion_corner_count": 4,
+    "cho_han_site_area_m2": 28000.0,
+    "cho_han_footprint_l_m": 115.0,
+    "cho_han_footprint_w_m": 72.0,
+    "cho_han_ridge_height_m": 14.5,
+    "registry_span_m": [
+      210.0,
+      180.0
+    ],
+    "registry_height_m": 18.0
+  },
+  "stories_or_spans": {
+    "thanh_dien_hai": "Kiến trúc pháo đài kiểu Vauban hình vuông 4 góc lồi, tường 2 lớp (thành ngoài cao >5 m, thành trong thấp hơn), chu vi 556 m, 2 cổng chính phía Đông & phía Nam có cầu bắc qua hào sâu >3 m; bên trong có 5 khẩu thần công cổ hướng ra sông Hàn & tượng đài Danh tướng Nguyễn Tri Phương.",
+    "cho_han": "Nhà lồng chợ trung tâm 2 tầng khang trang (xây mới 1989–1991 trên diện tích 28.000 m²), gồm 576 gian hàng bên trong và 36 ki-ốt bao quanh 4 mặt phố Trần Phú – Bạch Đằng – Hùng Vương – Nguyễn Thái Học.",
+    "heritage_status": "Di tích lịch sử Quốc gia Đặc biệt (Thành Điện Hải, khởi đắp 1813 thời Gia Long, xây gạch 1823 thời Minh Mạng, gia cố Vauban 1847 thời Thiệu Trị)."
+  },
+  "materials_palette": {
+    "citadel_ancient_brick_laterite": {
+      "hex": "#8B5A42",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "note": "Gạch nung cổ & đá ong vữa mật mía rêu phong tường Thành Điện Hải"
+    },
+    "citadel_moss_stone_trim": {
+      "hex": "#666C5B",
+      "metallic": 0.0,
+      "roughness": 0.92,
+      "note": "Đá thanh ốp chân tường & thành hào rêu phong"
+    },
+    "moat_water_surface": {
+      "hex": "#2B5B63",
+      "metallic": 0.05,
+      "roughness": 0.14,
+      "note": "Mặt nước hào phòng thủ tĩnh lặng xanh ngọc trầm"
+    },
+    "cannon_cast_iron_patina": {
+      "hex": "#34383B",
+      "metallic": 0.78,
+      "roughness": 0.58,
+      "note": "Gang đúc cổ 5 khẩu thần công trên ụ pháo"
+    },
+    "cho_han_stucco_cream_yellow": {
+      "hex": "#E8D5A8",
+      "metallic": 0.0,
+      "roughness": 0.76,
+      "note": "Tường sơn vôi vàng kem mặt tiền Chợ Hàn"
+    },
+    "cho_han_terracotta_roof": {
+      "hex": "#B44C32",
+      "metallic": 0.05,
+      "roughness": 0.68,
+      "note": "Mái ngói/tôn giả ngói đỏ cam 2 tầng giật cấp thông gió"
+    },
+    "courtyard_grass_greenery": {
+      "hex": "#4D7A3B",
+      "metallic": 0.0,
+      "roughness": 0.88,
+      "note": "Thảm cỏ xanh và tán cây đa cổ thụ trong khuôn viên thành"
+    }
+  },
+  "night_lighting_spec": {
+    "enabled": true,
+    "schedule_local": "18:00-22:30",
+    "primary_emissive_hex": "#FFCC70",
+    "accent_emissive_hex": "#FFE8B6",
+    "color_temp_k": 3000,
+    "fixture_layout": "Đèn pha chiếu hắt chân tường gạch cổ Thành Điện Hải và 2 cổng thành (vàng ấm 3000K), đèn đường viền hào nước, kết hợp đèn bảng hiệu & sảnh vòm sáng tại Chợ Hàn (4000K).",
+    "water_reflection_intensity": 0.6
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "TDH_Vauban_Outer_Inner_Walls",
+      "role": "Tường thành gạch cổ 2 lớp hình vuông hơi lõm giữa với 4 pháo đài góc lồi, chu vi 556 m, cao 5.2 m",
+      "approx_tris": 14500,
+      "material_key": "citadel_ancient_brick_laterite"
+    },
+    {
+      "part_name": "TDH_Moat_And_Arched_Bridges",
+      "role": "Hào nước sâu 3.2 m rộng 11 m bao quanh 4 mặt + 2 cầu đá vòm dẫn vào cổng Đông và cổng Nam",
+      "approx_tris": 6800,
+      "material_key": "moat_water_surface"
+    },
+    {
+      "part_name": "TDH_Gates_Cannons_Courtyard",
+      "role": "2 cổng thành vòm gạch mái ngói, 5 khẩu thần công gang cổ đặt trên ụ pháo, sân cỏ & tượng đài Nguyễn Tri Phương",
+      "approx_tris": 9400,
+      "material_key": "cannon_cast_iron_patina"
+    },
+    {
+      "part_name": "CH_Market_Hall_2F_Facade",
+      "role": "Khối nhà lồng Chợ Hàn 2 tầng, hành lang vòm mặt tiền đường Trần Phú – Bạch Đằng & 36 ki-ốt viền ngoài",
+      "approx_tris": 11200,
+      "material_key": "cho_han_stucco_cream_yellow"
+    },
+    {
+      "part_name": "CH_Clerestory_Pitched_Roof",
+      "role": "Hệ mái dốc giật cấp 2 tầng có cửa mái thông gió tự nhiên màu đỏ cam đặc trưng",
+      "approx_tris": 5600,
+      "material_key": "cho_han_terracotta_roof"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Bảo tàng Đà Nẵng & Di tích Thành Điện Hải – Danang Fantasticity",
+      "url": "https://danangfantasticity.com/bao-tang-da-nang-24-tran-phu"
+    },
+    {
+      "title": "Thành Điện Hải: Pháo đài bị lãng quên của Đà Nẵng – A21 Tours",
+      "url": "https://a21tours.com/vn/attractions/dien-hai-citadel"
+    },
+    {
+      "title": "Chợ Hàn – Wikipedia tiếng Việt",
+      "url": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_H%C3%A0n"
+    },
+    {
+      "title": "Chợ Hàn Đà Nẵng – Vinpearl",
+      "url": "https://vinpearl.com/vi/luon-lo-cho-han-da-nang-tat-tan-tat-nhung-dieu-ban-nen-biet"
+    },
+    {
+      "title": "Quyết định 63/2023/QĐ-UBND Quy chế quản lý kiến trúc TP. Đà Nẵng – Pháp Luật",
+      "url": "https://phapluat.gov.vn/legal-documents/164940"
+    }
+  ],
+  "gis_crosscheck": {
+    "parent_tile_id": "T_E01_N00",
+    "tile_elevation_range_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 682.268,
+      "median_y_m": 0.15
+    },
+    "tile_building_count": {
+      "highrise_polys": 4358,
+      "lowrise_polys": 836429,
+      "roads_main_polys": 7849,
+      "roads_alley_polys": 22369,
+      "trees": 4391
+    }
+  }
+}

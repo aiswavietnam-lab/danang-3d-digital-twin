@@ -11,13 +11,14 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import struct
 import subprocess
 import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Tuple
+from typing import Any, Callable, Dict, List, Set, Tuple
 
 import numpy as np
 
@@ -430,17 +431,87 @@ def rebase_microblock_glb_to_real_dem(
     }
 
 
-def compress_draco_batch(files: List[Path]) -> None:
+def parse_canonical_asset(stem: str) -> Tuple[str, int]:
+    """Chuẩn hóa tên tài sản từ Drive: tách hậu tố trùng ' (1)' và phiên bản '_v2'."""
+    s = re.sub(r"\s*\(\d+\)$", "", stem.strip())
+    m = re.search(r"_v(\d+)$", s)
+    ver = int(m.group(1)) if m else 1
+    if m:
+        s = s[: m.start()]
+    return s, ver
+
+
+def select_best_drive_glbs(
+    src_root: Path, valid_ids: Set[str], max_mb: float = 24.0
+) -> Dict[str, List[Dict[str, Any]]]:
+    """Gom ứng viên GLB hợp lệ theo canonical_id, sắp xếp giảm dần theo (version, mtime)."""
+    grouped: Dict[str, List[Dict[str, Any]]] = {}
+    if not src_root.exists():
+        return grouped
+    for gp in sorted(src_root.rglob("*.glb")):
+        cid, ver = parse_canonical_asset(gp.stem)
+        if cid not in valid_ids:
+            continue
+        try:
+            info = verify_glb_basic(gp, max_mb=max_mb)
+        except Exception as e:
+            print(f"[SKIP_BAD_GLB] {gp.name}: {e}")
+            continue
+        st = gp.stat()
+        grouped.setdefault(cid, []).append({
+            "canonical_id": cid,
+            "version": ver,
+            "mtime": float(st.st_mtime),
+            "size": int(st.st_size),
+            "path": gp,
+            "source_name": gp.name,
+            "info": info,
+        })
+    for cid in grouped:
+        grouped[cid].sort(key=lambda x: (x["version"], x["mtime"], x["size"]), reverse=True)
+    return grouped
+
+
+def cleanup_duplicate_asset_files(dst_root: Path, valid_ids: Set[str]) -> int:
+    """Xóa mọi tệp GLB thừa (*_v2.glb, * (1).glb...) trong thư mục tài sản web."""
+    removed = 0
+    if not dst_root.exists():
+        return 0
+    for gp in dst_root.glob("*.glb"):
+        if gp.stem not in valid_ids:
+            gp.unlink()
+            removed += 1
+    return removed
+
+
+def compress_draco_batch(files: List[Any]) -> None:
     if not files or not DRACO_WORKER.exists() or not shutil.which("node"):
         return
-    jobs = [{"filePath": str(f), "kind": "landmark"} for f in files]
+    jobs = []
+    for item in files:
+        if isinstance(item, tuple):
+            fp, kind = item
+        else:
+            fp, kind = item, "landmark"
+        jobs.append({"filePath": str(fp), "kind": kind})
     with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as tf:
         json.dump(jobs, tf)
         jpath = tf.name
     try:
         env = dict(os.environ)
         env["HCMC_TOOLS_NODE_MODULES"] = TOOLS_NM
-        subprocess.run(["node", str(DRACO_WORKER), jpath], check=True, env=env)
+        proc = subprocess.run(["node", str(DRACO_WORKER), jpath], check=True, env=env, capture_output=True, text=True, encoding="utf-8")
+        if proc.stdout.strip():
+            try:
+                res_list = json.loads(proc.stdout.strip().splitlines()[-1])
+                ok_cnt = sum(1 for r in res_list if r.get("ok") and not r.get("skipped"))
+                skip_cnt = sum(1 for r in res_list if r.get("skipped"))
+                err_items = [r for r in res_list if not r.get("ok")]
+                print(f"[DRACO_BATCH] compressed={ok_cnt}, skipped={skip_cnt}, errors={len(err_items)}")
+                for er in err_items:
+                    print(f"  [DRACO_ERR] {er.get('filePath')}: {er.get('error')}")
+            except Exception:
+                pass
     finally:
         if os.path.exists(jpath):
             os.remove(jpath)
@@ -468,109 +539,207 @@ def compute_landmark_skirt_m(lm: Dict[str, Any], real_dem_fn: Callable[[np.ndarr
     return 0.0
 
 
+def sync_task_board_state(drive_root: Path) -> Dict[str, Any]:
+    """Đồng bộ trạng thái TASK_BOARD.json giữa Local và Drive từ 00_STATE/results/."""
+    src_results = drive_root / "00_STATE" / "results"
+    tb_path = REPO_DIR / "state" / "TASK_BOARD.json"
+    tb = json.loads(tb_path.read_text(encoding="utf-8"))
+    if src_results.exists():
+        done_ids = {p.name[:-len("_result.json")] for p in src_results.glob("*_result.json")}
+        for t in tb.get("tasks", []):
+            if t["task_id"] in done_ids:
+                if t.get("status") == "pending":
+                    t["status"] = "ready_for_qa"
+                    t["version"] = max(int(t.get("version", 0)), 1)
+                elif t.get("status") == "ready_for_qa":
+                    t["version"] = max(int(t.get("version", 0)), 1)
+        tb["updated_at_utc"] = datetime.now(timezone.utc).isoformat()
+        tb_json = json.dumps(tb, ensure_ascii=False, indent=2)
+        tb_tmp = tb_path.with_suffix(".json.tmp")
+        tb_tmp.write_text(tb_json, encoding="utf-8")
+        tb_tmp.replace(tb_path)
+
+        drive_tb = drive_root / "00_STATE" / "TASK_BOARD.json"
+        drive_tmp = drive_tb.with_suffix(".json.tmp")
+        drive_tmp.write_text(tb_json, encoding="utf-8")
+        drive_tmp.replace(drive_tb)
+    return tb
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--drive-dir", default=str(DEFAULT_DRIVE_PROJECT))
     ap.add_argument("--push", action="store_true")
     ap.add_argument("--force-microblocks", action="store_true", help="Ép copy lại bản Drive và rebase lại toàn bộ 10 tiểu khu")
+    ap.add_argument("--task-board-only", action="store_true", help="Chỉ đồng bộ TASK_BOARD.json giữa Local và Drive")
     args = ap.parse_args()
 
     drive_root = Path(args.drive_dir)
     if not drive_root.exists():
         raise RuntimeError(f"Không thấy thư mục Drive: {drive_root}")
 
+    if args.task_board_only:
+        tb = sync_task_board_state(drive_root)
+        counts: Dict[str, int] = {}
+        for t in tb.get("tasks", []):
+            s = t.get("status", "unknown")
+            counts[s] = counts.get(s, 0) + 1
+        print(f"SYNC_BOARD_OK: {counts} | updated_at_utc={tb.get('updated_at_utc')}")
+        return
+
     real_dem_fn = build_real_dem_sampler(REPO_DIR)
 
-    # 1. Đồng bộ research_1to1 JSON
+    wi_path = REPO_DIR / "api" / "world-index.json"
+    wi = json.loads(wi_path.read_text(encoding="utf-8"))
+    valid_lm_ids = {x["id"] for x in wi.get("landmarks", [])}
+    valid_mb_ids = {x["block_id"] for x in wi.get("microblocks", [])}
+
+    source_map_path = REPO_DIR / "state" / "drive_sync_source_map.json"
+    if source_map_path.exists():
+        source_map = json.loads(source_map_path.read_text(encoding="utf-8"))
+    else:
+        source_map = {"landmarks": {}, "microblocks": {}}
+    source_map.setdefault("landmarks", {})
+    source_map.setdefault("microblocks", {})
+
+    # 1. Đồng bộ research_1to1 JSON (chuẩn hóa bỏ ' (1)' và chọn bản mới nhất)
     src_res = drive_root / "01_DATA_REFS" / "research_1to1"
     dst_res = REPO_DIR / "assets" / "gis" / "research_1to1"
     dst_res.mkdir(parents=True, exist_ok=True)
     synced_specs = 0
     if src_res.exists():
-        for jp in src_res.glob("*.json"):
-            shutil.copy2(jp, dst_res / jp.name)
+        best_specs: Dict[str, Path] = {}
+        for jp in sorted(src_res.glob("*.json")):
+            clean_stem = re.sub(r"\s*\(\d+\)$", "", jp.stem.strip())
+            prev = best_specs.get(clean_stem)
+            if prev is None or jp.stat().st_mtime > prev.stat().st_mtime:
+                best_specs[clean_stem] = jp
+        for clean_stem, jp in sorted(best_specs.items()):
+            dst_j = dst_res / f"{clean_stem}.json"
+            if not dst_j.exists() or jp.stat().st_mtime > dst_j.stat().st_mtime:
+                shutil.copy2(jp, dst_j)
             synced_specs += 1
+        for extra_j in dst_res.glob("*.json"):
+            if re.search(r"\s*\(\d+\)$", extra_j.stem):
+                extra_j.unlink()
 
-    # 2. Đồng bộ Hero Landmarks GLB
+    # 2. Đồng bộ Hero Landmarks GLB (chọn bản v2 / mtime cao nhất về đúng tên chuẩn <id>.glb)
     src_lm_root = drive_root / "02_ASSETS_3D" / "landmarks"
     dst_lm_root = REPO_DIR / "assets" / "landmarks"
     dst_lm_root.mkdir(parents=True, exist_ok=True)
-    copied_glbs: List[Path] = []
-    ready_lm_ids = set()
-    if src_lm_root.exists():
-        for gp in src_lm_root.rglob("*.glb"):
-            dst = dst_lm_root / gp.name
-            if not dst.exists() or gp.stat().st_mtime > dst.stat().st_mtime:
-                try:
-                    verify_glb_basic(gp, max_mb=24.0)
-                    shutil.copy2(gp, dst)
-                    copied_glbs.append(dst)
-                except Exception as e:
-                    print(f"[SKIP_BAD_LM] {gp.name}: {e}")
-                    continue
-            ready_lm_ids.add(gp.stem)
+    draco_jobs: List[Tuple[Path, str]] = []
+    ready_lm_versions: Dict[str, int] = {}
+    lm_candidates = select_best_drive_glbs(src_lm_root, valid_lm_ids, max_mb=24.0)
+    for cid, cands in sorted(lm_candidates.items()):
+        best = cands[0]
+        dst = dst_lm_root / f"{cid}.glb"
+        prev_rec = source_map["landmarks"].get(cid, {})
+        need_update = (
+            (not dst.exists())
+            or prev_rec.get("source_name") != best["source_name"]
+            or abs(float(prev_rec.get("mtime", 0.0)) - best["mtime"]) > 1.0
+            or int(prev_rec.get("size", 0)) != best["size"]
+        )
+        if need_update:
+            tmp_dst = dst.with_suffix(".glb.sync.tmp")
+            shutil.copy2(best["path"], tmp_dst)
+            tmp_dst.replace(dst)
+            draco_jobs.append((dst, "landmark"))
+            source_map["landmarks"][cid] = {
+                "source_name": best["source_name"],
+                "version": best["version"],
+                "mtime": best["mtime"],
+                "size": best["size"],
+            }
+            print(f"[SYNC_LM] {cid:36s} <- {best['source_name']} (v{best['version']}, {best['size']/1e6:.2f} MB)")
+        ready_lm_versions[cid] = int(source_map["landmarks"].get(cid, {}).get("version", best["version"]))
+    removed_lm_dups = cleanup_duplicate_asset_files(dst_lm_root, valid_lm_ids)
 
     # 3. Đồng bộ Microblocks GLB & chạy DEM-Conformal Rebasing trước khi nén Draco
     src_mb_root = drive_root / "02_ASSETS_3D" / "microblocks"
     dst_mb_root = REPO_DIR / "assets" / "microblocks"
     dst_mb_root.mkdir(parents=True, exist_ok=True)
-    ready_mb_ids = set()
+    ready_mb_versions: Dict[str, int] = {}
     rebased_count = 0
-    if src_mb_root.exists():
-        for gp in sorted(src_mb_root.rglob("*.glb")):
-            dst = dst_mb_root / gp.name
-            need_update = args.force_microblocks or (not dst.exists()) or (gp.stat().st_mtime > dst.stat().st_mtime)
-            if need_update:
+    mb_candidates = select_best_drive_glbs(src_mb_root, valid_mb_ids, max_mb=24.0)
+    for cid, cands in sorted(mb_candidates.items()):
+        dst = dst_mb_root / f"{cid}.glb"
+        best_top = cands[0]
+        prev_rec = source_map["microblocks"].get(cid, {})
+        need_update = (
+            args.force_microblocks
+            or (not dst.exists())
+            or prev_rec.get("source_name") != best_top["source_name"]
+            or abs(float(prev_rec.get("mtime", 0.0)) - best_top["mtime"]) > 1.0
+            or int(prev_rec.get("size", 0)) != best_top["size"]
+        )
+        if need_update:
+            picked = None
+            for cand in cands:
+                tmp_dst = dst.with_suffix(".glb.sync.tmp")
                 try:
-                    verify_glb_basic(gp, max_mb=24.0)
-                    shutil.copy2(gp, dst)
-                    rb_info = rebase_microblock_glb_to_real_dem(dst, real_dem_fn)
+                    shutil.copy2(cand["path"], tmp_dst)
+                    rb_info = rebase_microblock_glb_to_real_dem(tmp_dst, real_dem_fn)
+                    tmp_dst.replace(dst)
                     rebased_count += 1
+                    picked = cand
                     print(
-                        f"[REBASE_MB] {gp.stem:32s} | kept={rb_info['kept']} | removed={rb_info['removed']} {rb_info.get('removed_names', [])} | accs={rb_info.get('accessors_rebased', 0)}"
+                        f"[REBASE_MB] {cid:30s} <- {cand['source_name']} (v{cand['version']}) | "
+                        f"kept={rb_info['kept']} | removed={rb_info['removed']} {rb_info.get('removed_names', [])} | accs={rb_info.get('accessors_rebased', 0)}"
                     )
-                    copied_glbs.append(dst)
+                    draco_jobs.append((dst, "microblock"))
+                    source_map["microblocks"][cid] = {
+                        "source_name": cand["source_name"],
+                        "version": cand["version"],
+                        "mtime": cand["mtime"],
+                        "size": cand["size"],
+                    }
+                    break
                 except Exception as e:
-                    print(f"[SKIP_BAD_MB] {gp.name}: {e}")
-                    continue
-            ready_mb_ids.add(gp.stem)
+                    if tmp_dst.exists():
+                        tmp_dst.unlink()
+                    print(f"[SKIP_BAD_MB] {cand['source_name']}: {e}")
+            if picked is None:
+                continue
+        ready_mb_versions[cid] = int(source_map["microblocks"].get(cid, {}).get("version", best_top["version"]))
+    removed_mb_dups = cleanup_duplicate_asset_files(dst_mb_root, valid_mb_ids)
 
-    if copied_glbs:
-        compress_draco_batch(copied_glbs)
+    if draco_jobs:
+        compress_draco_batch(draco_jobs)
 
-    # 4. Cập nhật world-index.json & TASK_BOARD.json
-    wi_path = REPO_DIR / "api" / "world-index.json"
-    wi = json.loads(wi_path.read_text(encoding="utf-8"))
+    source_map["updated_at_utc"] = datetime.now(timezone.utc).isoformat()
+    source_map_tmp = source_map_path.with_suffix(".json.tmp")
+    source_map_tmp.write_text(json.dumps(source_map, ensure_ascii=False, indent=2), encoding="utf-8")
+    source_map_tmp.replace(source_map_path)
+
+    # 4. Cập nhật world-index.json (gắn cache-buster ?v=<sync_tag>) & TASK_BOARD.json
+    sync_tag = datetime.now(timezone.utc).strftime("%Y%m%d%H%M")
     for lm in wi.get("landmarks", []):
-        if lm["id"] in ready_lm_ids or (dst_lm_root / f"{lm['id']}.glb").exists():
+        lid = lm["id"]
+        if lid in ready_lm_versions or (dst_lm_root / f"{lid}.glb").exists():
             lm["status"] = "ready"
             lm["glb_ready"] = True
-            lm["glb_url"] = f"./assets/landmarks/{lm['id']}.glb"
+            lm["glb_url"] = f"./assets/landmarks/{lid}.glb?v={sync_tag}"
+            lm["asset_version"] = ready_lm_versions.get(lid, int(lm.get("asset_version", 1)))
             lm["foundation_skirt_m"] = compute_landmark_skirt_m(lm, real_dem_fn)
     for mb in wi.get("microblocks", []):
-        if mb["block_id"] in ready_mb_ids or (dst_mb_root / f"{mb['block_id']}.glb").exists():
+        bid = mb["block_id"]
+        if bid in ready_mb_versions or (dst_mb_root / f"{bid}.glb").exists():
             mb["status"] = "ready"
             mb["glb_ready"] = True
-            mb["glb_url"] = f"./assets/microblocks/{mb['block_id']}.glb"
+            mb["glb_url"] = f"./assets/microblocks/{bid}.glb?v={sync_tag}"
+            mb["asset_version"] = ready_mb_versions.get(bid, int(mb.get("asset_version", 1)))
     wi["stats"]["landmarks_ready"] = sum(1 for x in wi.get("landmarks", []) if x.get("glb_ready"))
     wi["stats"]["microblocks_ready"] = sum(1 for x in wi.get("microblocks", []) if x.get("glb_ready"))
     wi["generated_at_utc"] = datetime.now(timezone.utc).isoformat()
     wi_path.write_text(json.dumps(wi, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Đồng bộ trạng thái task từ Drive results/
-    src_results = drive_root / "00_STATE" / "results"
-    tb_path = REPO_DIR / "state" / "TASK_BOARD.json"
-    tb = json.loads(tb_path.read_text(encoding="utf-8"))
-    if src_results.exists():
-        done_ids = {p.stem.replace("_result", "") for p in src_results.glob("*_result.json")}
-        for t in tb.get("tasks", []):
-            if t["task_id"] in done_ids and t["status"] == "pending":
-                t["status"] = "ready_for_qa"
-        tb["updated_at_utc"] = datetime.now(timezone.utc).isoformat()
-        tb_path.write_text(json.dumps(tb, ensure_ascii=False, indent=2), encoding="utf-8")
+    # Đồng bộ trạng thái task từ Drive results/ lên cả Local và Drive
+    sync_task_board_state(drive_root)
 
     print(
-        f"SYNC_OK: specs={synced_specs}, new_glbs={len(copied_glbs)}, rebased_mbs={rebased_count}, "
+        f"SYNC_OK: specs={synced_specs}, synced_glbs={len(draco_jobs)}, rebased_mbs={rebased_count}, "
+        f"removed_dups=({removed_lm_dups},{removed_mb_dups}), "
         f"landmarks_ready={wi['stats']['landmarks_ready']}, microblocks_ready={wi['stats']['microblocks_ready']}"
     )
 

@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_03_CBD_TOWERS_COAST",
+  "worker_id": "dn_loop_11_7c4e",
+  "landmark_id": "novotel_han_river",
+  "target_id": "novotel_han_river",
+  "official_name": "Khách Sạn & Căn Hộ Cao Cấp Novotel Danang Premier Han River (36 Bạch Đằng — Sky36)",
+  "category": "cbd_skyscrapers",
+  "tile_id": "T_E01_N00",
+  "wgs84": {
+    "lat": 16.0793,
+    "lon": 108.2233,
+    "address": "36 Bạch Đằng, Phường Thạch Thang, Quận Hải Châu, TP. Đà Nẵng",
+    "gis_physical_parcel_wgs84": {
+      "lat": 16.077238,
+      "lon": 108.223569,
+      "note": "Thửa đất 36 Bạch Đằng ngoài thực địa nằm phía Đông TTHC qua đường Trần Phú; tọa độ neo Registry (16.0793, 108.2233) dịch 234m về phía Bắc dọc bờ Tây sông Hàn để tách biệt vùng cutout_radius_m không chồng lấn với TTHC."
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 7839.49,
+    "y": 8.15,
+    "z": 2860.73,
+    "ground_y": 8.15,
+    "cutout_radius_m": 48.0,
+    "registry_span_m": [
+      62.0,
+      48.0
+    ],
+    "registry_height_m": 155.4,
+    "satellite_verification": {
+      "tile_file": "T_E01_N00_satellite.jpg",
+      "pixel_uv_1024": [
+        290,
+        804
+      ],
+      "mean_11x11_rgb_hex": "#485042"
+    },
+    "gis_verified_clusters": {
+      "novotel_36_bach_dang_gltf": {
+        "x": 7868.27,
+        "y_ground_m": 7.68,
+        "z": 3090.19,
+        "gis_crown_height_m": 169.04,
+        "gis_bbox_span_m": [
+          53.36,
+          44.75
+        ]
+      }
+    }
+  },
+  "dimensions_real_m": {
+    "architectural_height_m": 155.4,
+    "wikipedia_listed_height_m": 156.0,
+    "top_occupied_floor_height_m": 150.0,
+    "site_land_area_m2": 3728.0,
+    "podium_footprint_length_m": 58.0,
+    "podium_footprint_width_m": 44.5,
+    "podium_height_m": 21.0,
+    "tower_slab_length_m": 46.0,
+    "tower_slab_width_m": 24.5,
+    "typical_floor_to_floor_m": 3.85,
+    "sky36_rooftop_crown_height_m": 14.5,
+    "outdoor_pool_terrace_elevation_m": 16.5,
+    "hero_asset_envelope_m": {
+      "span_x_m": 62.0,
+      "span_z_m": 48.0,
+      "max_height_m": 155.4,
+      "foundation_min_y_m": -0.7
+    }
+  },
+  "stories_or_spans": {
+    "stories_above_ground": 37,
+    "basements": 3,
+    "podium_stories": 5,
+    "hotel_rooms_and_suites": 323,
+    "serviced_apartments": 95,
+    "premier_executive_lounge_floor": 29,
+    "sky36_bar_floors": [
+      35,
+      36,
+      37
+    ],
+    "opening_date": "2013-04",
+    "developer": "Sun Group",
+    "operator": "Accor (Novotel)",
+    "total_investment_vnd_billion": 1400,
+    "orientation_bearings_deg": {
+      "east_han_river_facade_bearing_deg": 100.0,
+      "tower_long_axis_bearing_deg": 10.0
+    }
+  },
+  "materials_palette": [
+    {
+      "part": "tower_silver_blue_curtain_wall",
+      "material_type": "Vách kính hộp phản quang xanh bạc (Silver-Blue Reflective Low-E Glass) phẳng hiện đại hướng thẳng ra sông Hàn",
+      "base_color_hex": "#3B6E8C",
+      "roughness": 0.12,
+      "metallic": 0.48
+    },
+    {
+      "part": "vertical_aluminum_fins_and_spandrels",
+      "material_type": "Hệ đố nhôm đứng & tấm ốp nhôm xám bạc ánh kim chia nhịp mặt đứng và viền bo hai cạnh đầu hồi",
+      "base_color_hex": "#C4CCD4",
+      "roughness": 0.3,
+      "metallic": 0.76
+    },
+    {
+      "part": "stepped_podium_granite_and_louvers",
+      "material_type": "Khối đế 5 tầng giật cấp ốp đá granite xám trắng kết hợp lam nhôm thông gió và sảnh kính cao 2 tầng",
+      "base_color_hex": "#B8BEC5",
+      "dark_granite_plinth_hex": "#34383D",
+      "roughness": 0.46,
+      "metallic": 0.15
+    },
+    {
+      "part": "podium_splash_pool_deck",
+      "material_type": "Hồ bơi ngoài trời trên sân thượng khối đế tầng 4 nhìn ra đường Bạch Đằng & sàn gỗ composite",
+      "base_color_hex": "#18A6BE",
+      "deck_wood_hex": "#7E5A3B",
+      "roughness": 0.16,
+      "metallic": 0.0
+    },
+    {
+      "part": "sky36_rooftop_glass_frame_crown",
+      "material_type": "Khung vương miện thép – kính trong suốt 3 tầng đỉnh (Sky36 Lounge & Rooftop Bar) kèm vòm đèn LED nghệ thuật",
+      "base_color_hex": "#E6ECF2",
+      "roughness": 0.24,
+      "metallic": 0.82
+    }
+  ],
+  "night_lighting_spec": {
+    "full_facade_pixel_led_matrix": {
+      "pattern": "Hệ dải đèn LED RGB lập trình chạy ngang theo từng đai sàn trên toàn bộ mặt đứng chính hướng Đông (sông Hàn) và hai mặt bên, nổi tiếng với trình diễn ánh sáng đêm bên sông Hàn",
+      "primary_emissive_hex": "#00D4FF",
+      "secondary_gradient_hex": [
+        "#9B5DE5",
+        "#FF4D8D"
+      ],
+      "horizontal_band_pitch_m": 3.85
+    },
+    "sky36_rooftop_beacon": {
+      "crown_signage_text": "NOVOTEL / SKY36",
+      "novotel_logo_emissive_hex": "#2B8CFF",
+      "sky36_neon_lounge_hex": "#DF57FF",
+      "rooftop_halo_ring_hex": "#FFFFFF"
+    },
+    "hotel_guestroom_and_podium": {
+      "guestroom_warm_hex": "#FFE2AA",
+      "window_occupancy_ratio": 0.58,
+      "podium_entrance_canopy_hex": "#FFF0C2"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "NOVOTEL_STEPPED_RIVERFRONT_PODIUM_5F",
+      "local_bbox_hint_m": [
+        58.0,
+        21.0,
+        44.5
+      ],
+      "geometry_guide": "Khối đế 5 tầng giật cấp mặt tiền Bạch Đằng, sảnh đón khách mái canopy kính vươn rộng phía Đông, tầng 4 mở sân thượng có hồ bơi ngoài trời và quầy bar nhìn thẳng ra sông Hàn."
+    },
+    {
+      "part_name": "NOVOTEL_MAIN_SLAB_TOWER_F6_TO_F34",
+      "local_bbox_hint_m": [
+        46.0,
+        120.0,
+        24.5
+      ],
+      "geometry_guide": "Tháp khách sạn & căn hộ mặt bằng chữ nhật vát nhẹ 2 biên đầu hồi Bắc – Nam, mặt dựng kính xanh bạc chia lưới đố nhôm sắc nét cùng các thanh nẹp LED ngang mỗi tầng; các tầng căn hộ có logia kính âm gọn."
+    },
+    {
+      "part_name": "NOVOTEL_SKY36_CROWN_F35_TO_F37",
+      "local_bbox_hint_m": [
+        44.0,
+        14.4,
+        23.0
+      ],
+      "geometry_guide": "Tổ hợp Sky36 trên tầng 35–37 cao tới 155.4m gồm không gian bar ngoài trời giật cấp, vách chắn gió kính cao, khung vòm thép chiếu sáng nghệ thuật và bảng hiệu chữ NOVOTEL phát sáng trên trán mái."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Danh sách tòa nhà cao nhất Việt Nam (Novotel Danang Premier Han River — 37 tầng, cao 155.4m–156m, sàn cao nhất 150m) – Wikipedia",
+      "url": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_t%C3%B2a_nh%C3%A0_cao_nh%E1%BA%A5t_Vi%E1%BB%87t_Nam"
+    },
+    {
+      "title": "Thông số quy mô Novotel Danang Premier Han River (36 Bạch Đằng, diện tích 3.728 m², 37 tầng cao 155m, vốn đầu tư 1.400 tỷ đồng, khai trương 2013) – SunHome",
+      "url": "https://sunhome.com.vn/sun-group-da-nang/"
+    },
+    {
+      "title": "Hồ sơ kỹ thuật Tòa căn hộ khách sạn 5 sao Novotel Danang Premier Han River (323 phòng & suite + 95 căn hộ cao cấp, nhà hàng The Square, Sky36, quản lý bởi Accor) – PGTech",
+      "url": "https://pgtech.com.vn/khach-san-resort/du-an-cai-tao-toa-can-ho-khach-san-5-sao-novotel-danang-premier-han-river-tai-da-nang"
+    },
+    {
+      "title": "Hồ sơ Tập đoàn Sun Group — Khai trương Novotel Danang Premier Han River 36 Bạch Đằng & tiện ích Sky36 – Sun Group Dự Án",
+      "url": "https://sungroup-duan.com/gioi-thieu/"
+    }
+  ]
+}

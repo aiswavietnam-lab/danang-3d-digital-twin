@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+  "worker_id": "dn_loop_02_c9e2",
+  "generated_at_utc": "2026-12-10T03:30:00Z",
+  "landmark_id": "cang_lien_chieu",
+  "official_name": "Bến Cảng Nước Sâu Liên Chiểu (Chân Đèo Hải Vân)",
+  "category": "heritage_infra",
+  "tile_id": "T_E00_N00",
+  "wgs84": {
+    "lat": 16.143,
+    "lon": 108.133,
+    "breakwater_tip_latlon": [
+      16.1465,
+      108.141
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": -1818.16,
+    "ground_y": 94.47,
+    "z": -4230.55,
+    "tile_id": "T_E00_N00",
+    "bearing_deg": 62.0,
+    "cutout_radius_m": 320.0,
+    "coord_formula_error_m": 0.0,
+    "marine_apron_sea_level_y_m": 3.5,
+    "datum_note": "Registry ground_y=94.47 m lấy mẫu tại sườn mũi Nam Hải Vân; mặt bến cảng & đê chắn sóng thực địa nằm ở cao trình +3.5 m so với mực nước biển (y=0.0 m)."
+  },
+  "dimensions_real_m": {
+    "breakwater_revetment_total_m": 1170.0,
+    "revetment_length_m": 573.0,
+    "breakwater_length_m": 597.0,
+    "starter_quay_length_m": 750.0,
+    "planned_quay_extension_m": 900.0,
+    "hero_apron_length_m": 680.0,
+    "hero_apron_width_m": 260.0,
+    "shipping_channel_length_m": 7300.0,
+    "shipping_channel_width_m": 160.0,
+    "dredged_depth_m": -14.0,
+    "access_road_seg1_length_m": 1200.0,
+    "access_road_seg1_width_m": 30.0,
+    "sts_crane_portal_height_m": 35.0,
+    "sts_crane_boom_outreach_m": 52.0,
+    "registry_span_m": [
+      680.0,
+      260.0
+    ],
+    "registry_height_m": 35.0
+  },
+  "stories_or_spans": {
+    "starter_berths": 2,
+    "vessel_capacity": "Tàu tổng hợp/hàng rời trọng tải đến 100.000 DWT; tàu container sức chứa 6.000 – 8.000 TEU.",
+    "groundbreaking_date": "2022-12-14",
+    "shared_infra_investment_vnd_billion": 3426.3,
+    "access_road_lanes": "Đoạn 01 dài 1,2 km quy mô 6 làn xe (rộng 30 m) nối cổng cảng đến chân cầu vượt đường sắt; Đoạn 02 các nhánh nút giao 2 làn (rộng 8 m) kết nối QL1A (Nguyễn Văn Cừ)."
+  },
+  "materials_palette": {
+    "wharf_heavy_concrete": {
+      "hex": "#9EA2A5",
+      "metallic": 0.0,
+      "roughness": 0.86,
+      "note": "Bê tông mác cao chịu mặn mặt cầu cảng & bãi container"
+    },
+    "breakwater_tetrapod_rock": {
+      "hex": "#6B6F72",
+      "metallic": 0.0,
+      "roughness": 0.94,
+      "note": "Khối phá sóng bê tông Tetrapod & đá hộc đê chắn sóng 1.170 m"
+    },
+    "sts_crane_safety_blue": {
+      "hex": "#1B5E9A",
+      "metallic": 0.74,
+      "roughness": 0.36,
+      "note": "Khung thép cần trục giàn STS (Ship-to-Shore) xanh dương công nghiệp"
+    },
+    "sts_crane_accent_orange": {
+      "hex": "#E05A1E",
+      "metallic": 0.7,
+      "roughness": 0.38,
+      "note": "Đầu cần, cabin & vạch cảnh báo an toàn cam đỏ"
+    },
+    "container_corrugated_multi": {
+      "hex": "#C83E2B",
+      "metallic": 0.55,
+      "roughness": 0.52,
+      "note": "Container thép sóng 40ft (đỏ gạch #C83E2B, xanh dương #235789, xanh rêu #2E6F40, vàng #D99B26)"
+    },
+    "asphalt_access_road": {
+      "hex": "#3C4044",
+      "metallic": 0.0,
+      "roughness": 0.82,
+      "note": "Mặt đường nhựa kết nối 6 làn rộng 30 m"
+    },
+    "seawater_deep_channel": {
+      "hex": "#174A66",
+      "metallic": 0.04,
+      "roughness": 0.12,
+      "note": "Luồng tàu nước sâu nạo vét -14 m vịnh Đà Nẵng"
+    }
+  },
+  "night_lighting_spec": {
+    "enabled": true,
+    "schedule_local": "18:00-05:30",
+    "primary_emissive_hex": "#E6F2FF",
+    "accent_emissive_hex": "#FF4D3B",
+    "color_temp_k": 5000,
+    "fixture_layout": "Trụ đèn pha cao áp LED trắng lạnh (5000K, cao 25–30 m) chiếu sáng toàn bãi container và tuyến cầu cảng; đèn báo hiệu hàng hải nhấp nháy đỏ/xanh lá tại mũi đê chắn sóng và đèn cảnh báo hàng không đỏ trên đỉnh cần cẩu STS.",
+    "water_reflection_intensity": 0.9
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "CLC_Quay_Apron_680x260",
+      "role": "Bến cầu cảng bê tông dự ứng lực dài 680–750 m, rộng 260 m, cọc trụ cắm sâu xuống đáy biển, bích neo tàu & đệm chống va cao su",
+      "approx_tris": 9600,
+      "material_key": "wharf_heavy_concrete"
+    },
+    {
+      "part_name": "CLC_Breakwater_Revetment_1170m",
+      "role": "Tuyến kè chắn sóng 573 m + đê chắn sóng 597 m cong ôm lấy khu nước cảng, mặt ngoài phủ đá hộc & khối Tetrapod, mũi đê có trụ đèn hải đăng dẫn luồng",
+      "approx_tris": 14200,
+      "material_key": "breakwater_tetrapod_rock"
+    },
+    {
+      "part_name": "CLC_STS_Gantry_Cranes_x4",
+      "role": "4 cần trục giàn STS bốc xếp container tàu 8.000 TEU (khung cổng cao 35 m, tầm với 52 m, cabin điều khiển & xe con)",
+      "approx_tris": 18400,
+      "material_key": "sts_crane_safety_blue"
+    },
+    {
+      "part_name": "CLC_Container_Stacks_RTG",
+      "role": "Các dãy container 40ft xếp chồng 3–4 tầng trên bãi hậu cần & cẩu khung bánh lốp RTG",
+      "approx_tris": 11500,
+      "material_key": "container_corrugated_multi"
+    },
+    {
+      "part_name": "CLC_Port_Gate_And_6Lane_Road",
+      "role": "Cổng cảng, nhà điều hành hải quan & đoạn đầu đường kết nối 6 làn rộng 30 m về hướng QL1A",
+      "approx_tris": 5800,
+      "material_key": "asphalt_access_road"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Khởi công xây dựng Bến cảng Liên Chiểu, phần cơ sở hạ tầng dùng chung – Thương Hiệu & Công Luận",
+      "url": "https://thuonghieucongluan.com.vn/chu-tich-nuoc-nguyen-xuan-phuc-du-le-khoi-cong-xay-cang-lien-chieu-a185273.html"
+    },
+    {
+      "title": "Quy hoạch bến cảng Liên Chiểu & hạ tầng logistics Đà Nẵng – Báo Đầu Tư",
+      "url": "https://baodautu.vn/phe-duyet-san-bay-quang-tri-5822-ty-dong-phu-yen-tim-nha-dau-tu-cho-23-du-an-d158213.html"
+    }
+  ],
+  "gis_crosscheck": {
+    "parent_tile_id": "T_E00_N00",
+    "tile_elevation_range_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 273.449,
+      "median_y_m": -0.3
+    },
+    "tile_building_count": {
+      "highrise_polys": 648,
+      "lowrise_polys": 863573,
+      "roads_main_polys": 9053,
+      "roads_alley_polys": 33415,
+      "trees": 4457
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_05_SONTRA_RESORTS_BEACHES",
+  "worker_id": "dn_loop_11_f536",
+  "landmark_id": "sontra_ban_co_bay_but",
+  "target_id": "sontra_ban_co_bay_but",
+  "official_name": "Bán Đảo Sơn Trà — Đỉnh Bàn Cờ (696–700m), Trạm Rada 29 (621m), Cây Đa Ngàn Năm & Bãi Bụt",
+  "category": "bana_sontra_haivan",
+  "tile_id": "T_E01_N00",
+  "secondary_tiles": [
+    "T_E02_N00"
+  ],
+  "wgs84": {
+    "lat": 16.1205,
+    "lon": 108.2738,
+    "sub_sites": [
+      {
+        "name": "Đỉnh Bàn Cờ & Trạm Rada 29 (Neo chính)",
+        "lat": 16.1205,
+        "lon": 108.2738,
+        "gltf_x": 13240.5,
+        "ground_y_m": 494.13,
+        "gltf_z": -1725.52,
+        "tile_id": "T_E01_N00",
+        "note": "Tượng Đế Thích bên bàn cờ đá ở độ cao thực địa 696–700 m ASL; Trạm Rada 29 ở 621 m ASL"
+      },
+      {
+        "name": "Cây Đa Ngàn Năm Sơn Trà (Cây Đa Di Sản)",
+        "lat": 16.1232,
+        "lon": 108.3082,
+        "gltf_x": 16919.61,
+        "ground_y_m": 412.0,
+        "gltf_z": -2026.11,
+        "tile_id": "T_E02_N00",
+        "note": "Khu vực sườn Đông Bắc gần ngã ba Bãi Bắc (T_E02_N00), cây đa núi cao >1.000 năm tuổi, cao 22 m, chu vi thân+rễ phụ 85 m"
+      },
+      {
+        "name": "Chùa Linh Ứng Bãi Bụt & Tượng Quan Âm 67m",
+        "lat": 16.1003,
+        "lon": 108.2775,
+        "gltf_x": 13636.22,
+        "ground_y_m": 92.32,
+        "gltf_z": 523.2,
+        "tile_id": "T_E01_N00",
+        "note": "Vịnh Bãi Bụt phía Nam bán đảo (T_E01_N00), điểm nhấn tâm linh hướng biển Đông"
+      },
+      {
+        "name": "InterContinental Danang Sun Peninsula (Bãi Bắc)",
+        "lat": 16.1195,
+        "lon": 108.3035,
+        "gltf_x": 16416.94,
+        "ground_y_m": 211.29,
+        "gltf_z": -1614.19,
+        "tile_id": "T_E02_N00",
+        "note": "Khu nghỉ dưỡng 4 tầng bám địa hình sườn vịnh Bãi Bắc (T_E02_N00)"
+      }
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 13240.5,
+    "y": 494.13,
+    "z": -1725.52,
+    "ground_y": 494.13,
+    "cutout_radius_m": 95.0,
+    "registry_span_m": [
+      110.0,
+      90.0
+    ],
+    "registry_height_m": 18.0,
+    "gis_tile_elevation_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 682.268,
+      "median_y_m": 0.15
+    },
+    "gis_tile_counts": {
+      "highrise_polys": 4358,
+      "lowrise_polys": 836429,
+      "roads_main_polys": 7849,
+      "roads_alley_polys": 22369,
+      "trees": 4391
+    }
+  },
+  "dimensions_real_m": {
+    "dinh_ban_co_summit": {
+      "real_elevation_asl_m": 696.0,
+      "summit_elevation_range_m": [
+        696.0,
+        700.0
+      ],
+      "viewing_terrace_diameter_m": 18.0,
+      "de_thich_statue_height_m": 2.1,
+      "stone_chessboard_size_m": [
+        1.4,
+        1.4,
+        0.85
+      ],
+      "stairway_steps_to_peak": 45
+    },
+    "tram_rada_29": {
+      "real_elevation_asl_m": 621.0,
+      "radome_count": 3,
+      "radome_diameter_m": 14.5,
+      "radome_height_m": 16.5,
+      "scan_radius_km": 300.0,
+      "compound_footprint_m": [
+        110.0,
+        90.0
+      ]
+    },
+    "cay_da_ngan_nam": {
+      "age_years": 1000,
+      "discovered_year": 1771,
+      "tree_height_m": 22.0,
+      "trunk_and_aerial_roots_circumference_m": 85.0,
+      "canopy_diameter_m": 27.0,
+      "aerial_root_pillars_count": 26,
+      "site_elevation_asl_m": 700.0
+    },
+    "son_tra_nature_reserve_ecology": {
+      "total_area_ha": 4439.0,
+      "forestry_land_ha": 4180.0,
+      "forested_area_ha": 3431.0,
+      "natural_forest_ha": 2806.0,
+      "planted_forest_ha": 625.0,
+      "forest_cover_ratio_pct": 77.3,
+      "higher_plant_species": 298,
+      "red_shanked_douc_langur_population_est": 2000,
+      "canopy_height_bands_m": {
+        "coastal_rock_scrub_0_150m": [
+          4.0,
+          10.0
+        ],
+        "mid_slope_evergreen_150_450m": [
+          14.0,
+          24.0
+        ],
+        "montane_cloud_forest_450_700m": [
+          10.0,
+          18.0
+        ]
+      },
+      "tree_density_stems_per_ha": {
+        "dense_primary_forest": 650,
+        "secondary_edge_and_roadside": 320,
+        "coastal_granite_bluff": 90
+      }
+    },
+    "bay_but_coastal_cove": {
+      "cove_width_m": 620.0,
+      "beach_sand_strip_length_m": 380.0,
+      "linh_ung_terrace_elevation_m": 92.32,
+      "quan_am_statue_height_m": 67.0
+    }
+  },
+  "stories_or_spans": {
+    "radome_spheres_total": 3,
+    "radome_military_pkkq": 2,
+    "radome_civil_aviation_1990": 1,
+    "mountain_ring_road_lanes": 2,
+    "mountain_ring_road_width_m": 6.5,
+    "major_streams_count": 20,
+    "intercontinental_terraced_levels": 4
+  },
+  "materials_palette": [
+    {
+      "part": "radome_composite_shells",
+      "material": "Sơn composite trắng mờ chống muối biển & bức xạ (Trạm Rada 29)",
+      "base_color_hex": "#ECEEEB",
+      "roughness": 0.42,
+      "metallic": 0.05
+    },
+    {
+      "part": "dinh_ban_co_stone_terrace_and_statue",
+      "material": "Đá granite xám tự nhiên & tượng đồng/đá giả cổ Đế Thích",
+      "base_color_hex": "#8B8A84",
+      "roughness": 0.78,
+      "metallic": 0.08
+    },
+    {
+      "part": "cay_da_bark_and_aerial_roots",
+      "material": "Vỏ cây đa cổ thụ xám nâu phủ rêu ẩm nhiệt đới",
+      "base_color_hex": "#5C5346",
+      "roughness": 0.9,
+      "metallic": 0.0
+    },
+    {
+      "part": "son_tra_tropical_forest_canopy",
+      "material": "Tán rừng thường xanh nhiệt đới (chò chai, dẻ cau, dầu lá bóng)",
+      "base_color_hex": "#2D4F2E",
+      "roughness": 0.84,
+      "metallic": 0.0
+    },
+    {
+      "part": "coastal_granite_boulders_bay_but",
+      "material": "Đá tảng granite ven bờ Bãi Bụt bào mòn sóng biển",
+      "base_color_hex": "#7D7A72",
+      "roughness": 0.76,
+      "metallic": 0.0
+    },
+    {
+      "part": "asphalt_mountain_pass_road",
+      "material": "Bê tông nhựa đường đèo Hoàng Sa – Đỉnh Bàn Cờ có hộ lan thép",
+      "base_color_hex": "#4B4E52",
+      "roughness": 0.85,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "aviation_obstruction_beacons": {
+      "location": "Đỉnh 3 vòm cầu Trạm Rada 29 & cột ăng-ten viễn thông",
+      "color_hex": "#FF2A1A",
+      "emissive_intensity": 3.5,
+      "pattern": "Nhấp nháy cảnh báo hàng không đỏ 0.8 Hz"
+    },
+    "dinh_ban_co_terrace": {
+      "color_hex": "#FFD699",
+      "kelvin": 3000,
+      "emissive_intensity": 0.8,
+      "note": "Chiếu sáng tối giản bảo tồn hệ sinh thái đêm; đóng cửa tham quan sau 19:00"
+    },
+    "bay_but_and_hoang_sa_road": {
+      "color_hex": "#FFE1A8",
+      "kelvin": 3200,
+      "emissive_intensity": 1.6,
+      "note": "Đèn đường ven biển Hoàng Sa và hắt sáng tượng Quan Âm 67 m Chùa Linh Ứng"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "dinh_ban_co_viewing_deck_and_de_thich",
+      "geometry": "Sân quan sát đá bậc thang đường kính 18m, lan can đá, bàn cờ đá 1.4x1.4m & tượng Đế Thích cao 2.1m",
+      "lod_target": "LOD3_HERO"
+    },
+    {
+      "part_id": "tram_rada_29_three_radomes",
+      "geometry": "3 khối cầu geodesic composite trắng đường kính 14.5m trên bệ bê tông bát giác + nhà điều hành kỹ thuật & hàng rào an ninh",
+      "lod_target": "LOD3_HERO"
+    },
+    {
+      "part_id": "cay_da_ngan_nam_heritage_banyan",
+      "geometry": "Thân chính + 26 cột rễ phụ đan liên kết chu vi 85m, tán lá xếp tầng rộng 27m cao 22m + sàn gỗ quan sát",
+      "lod_target": "LOD3_HERO"
+    },
+    {
+      "part_id": "son_tra_forest_biome_instances",
+      "geometry": "Hệ thống cây instancing phân 3 đai cao độ (0–150m, 150–450m, 450–700m), phủ 77.3% diện tích bán đảo",
+      "lod_target": "LOD2_BIOME"
+    },
+    {
+      "part_id": "bay_but_coastal_rock_and_road_ribbon",
+      "geometry": "Bờ đá granite Bãi Bụt, dải cát cong 380m và tuyến đèo uốn lượn rộng 6.5m bám sát địa hình DEM",
+      "lod_target": "LOD2_TERRAIN"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Trạm Rada 29 — Ban Quản lý Bán đảo Sơn Trà và các bãi biển du lịch Đà Nẵng",
+      "url": "http://sontra.danang.vn/index.php/2019/04/14/tram-rada-29/",
+      "verified_facts": "Độ cao 621m ASL, 3 quả cầu composite trắng (2 quân sự PKKQ + 1 hàng không dân dụng 1990), bán kính quét 300km"
+    },
+    {
+      "title": "Khu bảo tồn thiên nhiên Sơn Trà — Cục Du lịch Quốc gia Việt Nam (VNAT)",
+      "url": "https://vietnamtourism.vn/index.php/tourism/items/2712",
+      "verified_facts": "Tổng diện tích 4.439 ha, đất lâm nghiệp 4.180 ha, đất có rừng 3.431 ha (tự nhiên 2.806 ha, trồng 625 ha), 298 loài thực vật bậc cao"
+    },
+    {
+      "title": "Khu bảo tồn thiên nhiên Sơn Trà — Wikipedia tiếng Việt",
+      "url": "https://vi.wikipedia.org/wiki/Khu_b%E1%BA%A3o_t%E1%BB%93n_thi%C3%AAn_nhi%C3%AAn_S%C6%A1n_Tr%C3%A0",
+      "verified_facts": "Diện tích 43,7 km², 20 con suối chảy quanh năm, tọa độ bán đảo Sơn Trà"
+    },
+    {
+      "title": "Cây đa ngàn năm Sơn Trà — MIA.vn",
+      "url": "https://mia.vn/cam-nang-du-lich/cay-da-ngan-nam-son-tra-15449",
+      "verified_facts": "Tuổi >1.000 năm, cao 22 m, chu vi thân chính và chùm thân phụ 85 m, độ cao ~700 m ASL"
+    },
+    {
+      "title": "Đỉnh Bàn Cờ Đà Nẵng — Nam Thiên Travel",
+      "url": "https://namthientravel.com.vn/dinh-ban-co-da-nang/",
+      "verified_facts": "Đỉnh cao 696–700 m ASL, tượng Đế Thích bên bàn cờ đá, giờ mở cửa 7h30–19h00"
+    },
+    {
+      "title": "Băng rừng Sơn Trà 'săn' voọc chà vá — VnExpress Du lịch",
+      "url": "https://vnexpress.net/bang-rung-son-tra-san-vooc-cha-va-5092285.html",
+      "verified_facts": "Quần thể ~2.000 cá thể voọc chà vá chân nâu, tượng Quan Âm Chùa Linh Ứng cao 67 m hoàn thành 2010"
+    }
+  ]
+}

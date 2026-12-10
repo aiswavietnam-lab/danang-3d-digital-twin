@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+  "worker_id": "dn_loop_02_c9e2",
+  "generated_at_utc": "2026-12-10T03:30:00Z",
+  "landmark_id": "hoa_xuan_stadium_urban",
+  "official_name": "Sân Vận Động Hòa Xuân (20.500 Chỗ) & Khu Đô Thị Sinh Thái Hòa Xuân",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_S01",
+  "wgs84": {
+    "lat": 16.0395,
+    "lon": 108.2225,
+    "registry_gateway_latlon": [
+      16.0395,
+      108.2225
+    ],
+    "stadium_pitch_actual_latlon": [
+      15.9992,
+      108.2233
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 7753.93,
+    "ground_y": 6.29,
+    "z": 7290.23,
+    "tile_id": "T_E01_S01",
+    "bearing_deg": 2.0,
+    "cutout_radius_m": 170.0,
+    "coord_formula_error_m": 0.0,
+    "sub_anchors": {
+      "stadium_actual_pitch_gltf": {
+        "x": 7839.49,
+        "ground_y": 4.0,
+        "z": 11774.47,
+        "tile_id": "T_E01_S01"
+      }
+    }
+  },
+  "dimensions_real_m": {
+    "stadium_footprint_l_m": 245.0,
+    "stadium_footprint_w_m": 195.0,
+    "stadium_canopy_height_m": 32.0,
+    "floodlight_mast_height_m": 45.0,
+    "stadium_site_area_m2": 66530.0,
+    "fifa_pitch_length_m": 105.0,
+    "fifa_pitch_width_m": 68.0,
+    "hoa_xuan_urban_area_ha": 450.0,
+    "nguyen_phuoc_lan_boulevard_width_m": 33.0,
+    "registry_span_m": [
+      245.0,
+      195.0
+    ],
+    "registry_height_m": 32.0
+  },
+  "stories_or_spans": {
+    "seating_capacity": 20500,
+    "stands_configuration": "4 khán đài chuyên dụng bóng đá (không có đường piste điền kinh): Khán đài A cao 5 tầng có mái vòm thép uốn cong và vách kính/lam nhôm đục lỗ; các khán đài B, C, D cao 1 tầng.",
+    "year_completed": 2016,
+    "construction_cost_vnd_billion": 300.0,
+    "home_club": "SHB Đà Nẵng",
+    "urban_district_profile": "Khu đô thị sinh thái bán đảo Hòa Xuân (450 ha, 3 mặt giáp sông Hàn – sông Cẩm Lệ – sông Cổ Cò/Đô Tỏa) với trục đại lộ Nguyễn Phước Lan, nhà phố thương mại 3–4 tầng, biệt thự ven sông & công viên."
+  },
+  "materials_palette": {
+    "canopy_roof_white_steel": {
+      "hex": "#EDF1F5",
+      "metallic": 0.35,
+      "roughness": 0.32,
+      "note": "Mái vòm thép & màng căng màu trắng bạc uốn cong khán đài A"
+    },
+    "stand_a_curtain_glass": {
+      "hex": "#3B6E8C",
+      "metallic": 0.15,
+      "roughness": 0.1,
+      "note": "Vách kính xanh lam & lam nhôm đục lỗ mặt tiền khán đài A"
+    },
+    "concrete_bowl_structure": {
+      "hex": "#C2C6CA",
+      "metallic": 0.0,
+      "roughness": 0.82,
+      "note": "Khung bê tông bậc khán đài A, B, C, D & lối đi"
+    },
+    "stadium_seats_orange_blue": {
+      "hex": "#E86A17",
+      "metallic": 0.05,
+      "roughness": 0.55,
+      "note": "Ghế khán đài sắc cam SHB Đà Nẵng (#E86A17) phối xanh dương (#1E5AA8)"
+    },
+    "fifa_turf_grass": {
+      "hex": "#357A2E",
+      "metallic": 0.0,
+      "roughness": 0.88,
+      "note": "Cỏ tự nhiên Zeon Zoysia / Princess 77 Bermuda cắt sọc sân FIFA 105×68 m"
+    },
+    "urban_shophouse_plaster": {
+      "hex": "#F2ECE1",
+      "metallic": 0.0,
+      "roughness": 0.78,
+      "note": "Tường sơn trắng kem các dãy nhà phố 3–4 tầng KĐT Hòa Xuân"
+    }
+  },
+  "night_lighting_spec": {
+    "enabled": true,
+    "schedule_local": "18:00-22:30 (matchdays)",
+    "primary_emissive_hex": "#F5FAFF",
+    "accent_emissive_hex": "#FF8C2E",
+    "color_temp_k": 5700,
+    "fixture_layout": "4 giàn trụ đèn pha sân vận động góc cao 45 m công suất lớn (5700K trắng ngày chuẩn truyền hình), kết hợp hắt sáng vòm mái khán đài A và đèn đường LED dọc trục đại lộ Nguyễn Phước Lan.",
+    "water_reflection_intensity": 0.55
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "HX_FIFA_Pitch_105x68",
+      "role": "Mặt sân cỏ FIFA 105 × 68 m cắt sọc ngang, vạch vôi trắng, 2 khung thành & khu kỹ thuật",
+      "approx_tris": 2400,
+      "material_key": "fifa_turf_grass"
+    },
+    {
+      "part_name": "HX_Stand_A_5F_Curved_Canopy",
+      "role": "Khán đài A cao 5 tầng, vách kính/tấm nhôm đục lỗ mặt ngoài & kết cấu giàn không gian mái vòm trắng uốn cong cao 32 m",
+      "approx_tris": 18600,
+      "material_key": "canopy_roof_white_steel"
+    },
+    {
+      "part_name": "HX_Stands_BCD_Concrete_Tiered",
+      "role": "3 khán đài B, C, D cao 1 tầng bao sát mặt sân (không đường piste) với bậc ghế cam – xanh dương",
+      "approx_tris": 13400,
+      "material_key": "stadium_seats_orange_blue"
+    },
+    {
+      "part_name": "HX_Floodlight_Masts_x4",
+      "role": "4 trụ tháp đèn pha giàn thép cao 45 m tại 4 góc sân kèm cụm chóa đèn LED",
+      "approx_tris": 6200,
+      "material_key": "concrete_bowl_structure"
+    },
+    {
+      "part_name": "HX_Plaza_And_Urban_Context",
+      "role": "Quảng trường sân bãi đỗ xe 66.530 m², đường viền & dãy nhà phố 3–4 tầng đặc trưng KĐT Hòa Xuân",
+      "approx_tris": 8400,
+      "material_key": "urban_shophouse_plaster"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Sân vận động Chi Lăng (2016) / Sân vận động Hòa Xuân – Wikipedia tiếng Việt",
+      "url": "https://vi.wikipedia.org/wiki/S%C3%A2n_v%E1%BA%ADn_%C4%91%E1%BB%99ng_Chi_L%C4%83ng_(2016)"
+    },
+    {
+      "title": "Hoa Xuan Stadium (vách kính & tấm nhôm đục lỗ) – Quân Đạt & Partners",
+      "url": "https://qdp.vn/vi/projects/hoa-xuan-stadium/"
+    },
+    {
+      "title": "Sân vận động Hòa Xuân – Sân nhà CLB SHB Đà Nẵng – Bongda24h",
+      "url": "https://bongda24h.vn/tieu-su/san-van-dong-hoa-xuan-517-260866.html"
+    },
+    {
+      "title": "Khu Đô thị Sinh thái Hòa Xuân (450 ha) – KimDia",
+      "url": "https://www.kimdia.com/khu-bat-dong-san/khu-do-thi-sinh-thai-hoa-xuan.html"
+    },
+    {
+      "title": "Khu đô thị sinh thái ven sông Hòa Xuân – NhaDep",
+      "url": "https://www.nhadep.net/khu-do-thi-sinh-thai-ven-song-hoa-xuan-khu-do-thi-sinh-thai-bac-nhat-da-nang/"
+    }
+  ],
+  "gis_crosscheck": {
+    "parent_tile_id": "T_E01_S01",
+    "tile_elevation_range_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 87.758,
+      "median_y_m": 3.859
+    },
+    "tile_building_count": {
+      "highrise_polys": 2301,
+      "lowrise_polys": 1227666,
+      "roads_main_polys": 14629,
+      "roads_alley_polys": 49543,
+      "trees": 4462
+    }
+  }
+}

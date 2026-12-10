@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_02_BANA_SONTRA_HAIVAN",
+  "worker_id": "dn_loop_01_b7c3",
+  "generated_at_utc": "2026-12-10T03:15:00Z",
+  "landmark_id": "cau_vang_bana",
+  "official_name": "Cầu Vàng — Sun World Ba Na Hills (Golden Bridge)",
+  "category": "bana_sontra_haivan",
+  "tile_id": "T_W02_S01",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+  "downstream_hero_task_id": "HERO_1TO1_CAU_VANG_BANA",
+  "wgs84": {
+    "lat": 15.9951,
+    "lon": 107.9964
+  },
+  "world_anchor_gltf": {
+    "x": -16427.64,
+    "y": 1405.68,
+    "z": 12230.63,
+    "ground_y_m": 1405.68,
+    "cutout_radius_m": 95.0,
+    "anchor_error_m": 0.0
+  },
+  "satellite_gis_verification": {
+    "tile_id": "T_W02_S01",
+    "blend_tag": "T_m2_m1",
+    "tile_bounds_gltf": {
+      "x_min": -25000.0,
+      "x_max": -15000.0,
+      "z_min": 5000.0,
+      "z_max": 15000.0
+    },
+    "tile_bounds_wgs84": {
+      "lat_min": 15.970207,
+      "lat_max": 16.060079,
+      "lon_min": 107.916248,
+      "lon_max": 108.009749
+    },
+    "tile_elevation_range_m": {
+      "min_y_m": 146.49,
+      "max_y_m": 1486.898,
+      "median_y_m": 532.009
+    },
+    "tile_counts": {
+      "highrise_polys": 0,
+      "lowrise_polys": 2024,
+      "roads_main_polys": 218,
+      "roads_alley_polys": 791,
+      "trees": 4500
+    },
+    "satellite_asset": "01_DATA_REFS/gis_tiles/T_W02_S01_satellite.jpg",
+    "verification_sheet": "01_DATA_REFS/references/DATA_02_BANA_SONTRA_HAIVAN_sat_ref.png"
+  },
+  "dimensions_real_m": {
+    "total_length_m": 150.0,
+    "exact_measured_length_m": 148.6,
+    "deck_width_total_m": 5.0,
+    "pedestrian_walkway_width_m": 3.0,
+    "side_planter_width_each_m": 1.0,
+    "max_span_m": 21.2,
+    "giant_hands_height_m": 23.8,
+    "giant_hands_span_width_m": 12.8,
+    "finger_diameter_m": 2.0,
+    "deck_plank_thickness_m": 0.05,
+    "elevation_asl_m": 1414.0,
+    "registry_ground_y_m": 1405.68,
+    "overall_envelope_m": {
+      "length_x_m": 150.0,
+      "width_z_m": 12.8,
+      "height_y_m": 32.0
+    }
+  },
+  "stories_or_spans": {
+    "structure_type": "Curved mountain-slope pedestrian viaduct supported by twin sculptural mossy stone hands and steel tube piers",
+    "spans_count": 8,
+    "piers_count": 7,
+    "abutments_count": 2,
+    "longest_span_m": 21.2,
+    "architect_designer": "TA Landscape Architecture (KTS Vũ Việt Anh, KTS Phạm Thị Ái Thủy)",
+    "developer": "Sun Group (Sun World Ba Na Hills)",
+    "inaugurated": "2018-06"
+  },
+  "orientation": {
+    "curvature_description": "Horseshoe-arc pedestrian deck curving outward along the eastern cliff face of Thien Thai Garden, linking Marseille Cable Car Station to Le Jardin D'Amour",
+    "facing_direction": "East-Northeast overlooking Da Nang coastal plain and Son Tra Peninsula",
+    "local_origin_rule": "Local Origin (0,0,0) at bridge arc midpoint deck-to-hand saddle; min_y in [-1.0, 0.0] anchored to slope skirt"
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_gold_titanium_steel",
+      "part": "Outer curved fascia shell, titanium-plated stainless steel balustrades & handrail",
+      "base_color_hex": "#D4AF37",
+      "metallic": 0.88,
+      "roughness": 0.24,
+      "notes": "Gold-plated steel fascia plates and mirror-brushed titanium-plated stainless steel railing catching mountain sunlight"
+    },
+    {
+      "material_id": "mat_weathered_moss_stone_hands",
+      "part": "Twin giant mossy stone hands (wire-mesh/RC armature with sculpted mortar finish)",
+      "base_color_hex": "#7D7A6E",
+      "accent_moss_hex": "#4E5D42",
+      "metallic": 0.0,
+      "roughness": 0.88,
+      "notes": "Weathered grey-ochre sculpted stone with fissure cracks and mossy patina along knuckle ridges and wrist base"
+    },
+    {
+      "material_id": "mat_kieng_wood_deck",
+      "part": "Pedestrian walkway timber decking (gỗ kiềng dày 5cm)",
+      "base_color_hex": "#8C6239",
+      "metallic": 0.0,
+      "roughness": 0.72,
+      "notes": "5 cm thick transverse hardwood planks with subtle weathering"
+    },
+    {
+      "material_id": "mat_lobelia_flowerbed",
+      "part": "Twin 1m-wide perimeter Lobelia Chrysanthemum flower borders",
+      "base_color_hex": "#6B4E9B",
+      "foliage_hex": "#3B5E38",
+      "metallic": 0.0,
+      "roughness": 0.85,
+      "notes": "Purple Lobelia Chrysanthemum blooms contrasting against golden railing"
+    },
+    {
+      "material_id": "mat_steel_piers_girders",
+      "part": "7 tubular steel piers, spider struts & I-beam under-deck girders",
+      "base_color_hex": "#5E5B52",
+      "metallic": 0.75,
+      "roughness": 0.48,
+      "notes": "Dark bronze-grey structural steel underbelly"
+    }
+  ],
+  "night_lighting_spec": {
+    "enabled": true,
+    "mode": "Warm architectural handrail LED strip + upward grazing floodlights on mossy hands",
+    "handrail_led_kelvin": 3000,
+    "handrail_emissive_hex": "#FFD670",
+    "hands_uplight_kelvin": 3500,
+    "hands_emissive_hex": "#FFE4A3",
+    "fog_interaction": "High-altitude mist at 1,414m creates soft volumetric warm golden glow along the 150m curve"
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "curved_deck_walkway",
+      "desc": "148.6m–150m curved arc deck (3m timber walkway + 2x1m flowerbeds), 8 spans",
+      "tri_budget_share": 0.18
+    },
+    {
+      "part_id": "gold_fascia_and_balustrades",
+      "desc": "Outer gold-plated fascia ribs and continuous titanium-gold stainless steel handrails/balusters",
+      "tri_budget_share": 0.18
+    },
+    {
+      "part_id": "giant_mossy_hands_twin",
+      "desc": "Hero sculpted pair of weathered mossy stone hands (23.8m high x 12.8m wide, ~2m diameter fingers) cradling bridge belly",
+      "tri_budget_share": 0.4
+    },
+    {
+      "part_id": "underdeck_ibeams_and_piers",
+      "desc": "7 tubular steel piers, spider struts, I-beam longitudinal girders, 2 end abutments",
+      "tri_budget_share": 0.14
+    },
+    {
+      "part_id": "lobelia_planters_and_slope_skirt",
+      "desc": "Continuous perimeter flowerbeds + rock slope grounding skirt (min_y in [-1.0, 0.0])",
+      "tri_budget_share": 0.1
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Cầu Vàng – Wikipedia tiếng Việt",
+      "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_V%C3%A0ng"
+    },
+    {
+      "title": "Cầu vàng - kỳ quan mới và cơ hội của du lịch - Báo Thanh Niên",
+      "url": "https://thanhnien.vn/cau-vang-ky-quan-moi-va-co-hoi-cua-du-lich-1851050567.htm"
+    },
+    {
+      "title": "Golden Bridge - DyLan Hotel Đà Nẵng (ArchDaily citation)",
+      "url": "http://www.dylanhotel.com.vn/en/tin-tuc-xem-cau-vang-tiep-tuc-chinh-phuc-the-gioi/"
+    },
+    {
+      "title": "Cầu Vàng Đà Nẵng - Vietravel",
+      "url": "https://travel.com.vn/tin-tuc-du-lich/cau-vang-da-nang-v18315.aspx"
+    }
+  ]
+}

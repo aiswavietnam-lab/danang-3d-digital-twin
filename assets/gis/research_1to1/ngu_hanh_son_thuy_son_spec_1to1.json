@@ -1,0 +1,376 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_04_HERITAGE_AVIATION_PORT",
+  "worker_id": "dn_loop_02_7f4a",
+  "account": "phiet.gemini@gmail.com",
+  "landmark_id": "ngu_hanh_son_thuy_son",
+  "official_name": "Di Tích Quốc Gia Đặc Biệt Danh Thắng Ngũ Hành Sơn (Ngọn Thủy Sơn, Bảo Tháp Xá Lợi, Chùa Linh Ứng Non Nước & Chùa Tam Thai)",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_S01",
+  "address": "81 Huyền Trân Công Chúa, Phường Hòa Hải, Quận Ngũ Hành Sơn, TP. Đà Nẵng",
+  "architects_and_history": {
+    "heritage_ranking": "Xếp hạng Di tích Quốc gia Đặc biệt năm 2018; hệ thống Ma nhai Ngũ Hành Sơn (78 văn bia khắc trên vách đá & hang động) được UNESCO công nhận là Di sản Tư liệu thuộc Chương trình Ký ức Thế giới khu vực Châu Á – Thái Bình Dương tháng 11/2022.",
+    "pagodas_chronology": "Chùa Tam Thai trên đỉnh Thượng Thai khởi dựng từ năm 1630 dưới thời Chúa Nguyễn và được Vua Minh Mạng trùng tu lớn năm 1825 (kèm Vọng Giang Đài và Vọng Hải Đài); Chùa Linh Ứng Non Nước ở sườn Đông Hạ Thai được Vua Minh Mạng ban biển ngự chế 'Ứng Chân Tự' và xây mới Bảo tháp Xá Lợi 7 tầng giai đoạn 1997–2003.",
+    "glass_elevator": "Tháp thang máy lồng kính bán lộ thiên cao 43.0 m gần Cổng Đông (Cổng số 2) đưa vào vận hành phục vụ du khách lên thẳng khu Hạ Thai – Chùa Linh Ứng."
+  },
+  "wgs84": {
+    "lat": 16.0028,
+    "lon": 108.2633,
+    "sub_anchors": {
+      "thap_xa_loi_7_tang": {
+        "lat": 16.0024,
+        "lon": 108.2643,
+        "gltf_xz": [
+          12224.47,
+          11418.43
+        ]
+      },
+      "chua_linh_ung_non_nuoc": {
+        "lat": 16.0029,
+        "lon": 108.2641,
+        "gltf_xz": [
+          12203.08,
+          11362.8
+        ]
+      },
+      "thap_thang_may_kinh_43m": {
+        "lat": 16.0021,
+        "lon": 108.2639,
+        "gltf_xz": [
+          12181.69,
+          11451.81
+        ]
+      },
+      "vong_hai_dai_east": {
+        "lat": 16.003,
+        "lon": 108.2648,
+        "gltf_xz": [
+          12277.95,
+          11351.68
+        ]
+      },
+      "chua_tam_thai_thuong_thai": {
+        "lat": 16.0033,
+        "lon": 108.2625,
+        "gltf_xz": [
+          12031.96,
+          11318.3
+        ]
+      },
+      "vong_giang_dai_west": {
+        "lat": 16.0035,
+        "lon": 108.2618,
+        "gltf_xz": [
+          11957.09,
+          11296.05
+        ]
+      },
+      "dong_huyen_khong": {
+        "lat": 16.0039,
+        "lon": 108.2627,
+        "gltf_xz": [
+          12053.35,
+          11251.54
+        ]
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 12117.52,
+    "y": 26.15,
+    "z": 11373.93,
+    "ground_y": 26.15,
+    "tile_id": "T_E01_S01",
+    "cutout_radius_m": 120.0,
+    "local_origin_rule": "BẮT BUỘC đặt Local Origin (0,0,0) tại tâm neo hợp đồng (12117.52, 26.15, 11373.93) trên ô T_E01_S01. Do DEM Z13 đã nâng nền sườn Thủy Sơn lên ground_y = +26.15 m (đỉnh DEM vùng lân cận đạt 87.76 m), mô hình 3D Hero phải có chân váy đá vôi cẩm thạch cắm xuống min_y ∈ [-1.0, 0.0] m quanh vành cutout_radius_m = 120.0 m để tiệp khít địa hình không khe hở."
+  },
+  "orientation_and_rotation": {
+    "karst_ridge_axis_azimuth_deg": 58.0,
+    "main_facade_bearing_deg": 112.0,
+    "rotation_gltf_y_rad": -1.954769,
+    "huyen_tran_cong_chua_street_azimuth_deg": 152.0,
+    "orientation_notes": "Khối núi đá cẩm thạch Thủy Sơn trải dài theo trục Tây Nam – Đông Bắc (azimuth 58.0°). Quần thể Chùa Linh Ứng Non Nước, tượng Phật trắng 10 m, Bảo tháp Xá Lợi 7 tầng và Vọng Hải Đài ở đỉnh Hạ Thai xoay mặt chính về hướng Đông – Đông Nam (bearing 112.0°) nhìn ra biển Non Nước, còn Vọng Giang Đài ở Thượng Thai xoay hướng Tây (272.0°) nhìn về sông Cổ Cò."
+  },
+  "dimensions_real_m": {
+    "hero_bounding_span_x_m": 180.0,
+    "hero_bounding_span_z_m": 150.0,
+    "span_m": [
+      180.0,
+      150.0
+    ],
+    "max_structural_height_m": 45.0,
+    "full_thuy_son_geomorphology_ref": {
+      "total_area_ha": 15.0,
+      "full_karst_length_m": 650.0,
+      "full_karst_width_m": 230.0,
+      "natural_summit_elevation_msl_m": 106.0,
+      "hero_local_peak_above_anchor_m": 45.0
+    },
+    "thap_xa_loi_hexagonal_7_tang": {
+      "plan_geometry": "Lục giác đều 7 tầng (Hexagonal 7-storey stupa, xây dựng 1997–2003)",
+      "base_diameter_m": 16.8,
+      "top_tier_diameter_m": 7.4,
+      "structural_height_m": 28.0,
+      "lotus_spire_finial_m": 2.4,
+      "interior_statues_count": 200
+    },
+    "thap_thang_may_kinh": {
+      "shaft_footprint_lxw_m": [
+        7.2,
+        5.6
+      ],
+      "structural_height_m": 43.0,
+      "skybridge_walkway_lxw_m": [
+        18.5,
+        3.2
+      ],
+      "cabins_count": 2,
+      "capacity_persons_per_cabin": 20
+    },
+    "chua_linh_ung_and_chua_tam_thai": {
+      "chua_linh_ung_main_hall_lxwxh_m": [
+        28.0,
+        20.0,
+        13.5
+      ],
+      "white_shakyamuni_buddha_statue_height_m": 10.0,
+      "chua_tam_thai_main_hall_lxwxh_m": [
+        24.0,
+        18.0,
+        11.8
+      ],
+      "tam_quan_west_steps_count": 156,
+      "east_gate_steps_count": 108,
+      "vong_hai_dai_pavilion_lxwxh_m": [
+        8.5,
+        8.5,
+        7.6
+      ],
+      "vong_giang_dai_stele_pavilion_lxwxh_m": [
+        7.5,
+        7.5,
+        6.8
+      ],
+      "dong_huyen_khong_chamber_lxwxh_m": [
+        32.0,
+        26.0,
+        18.0
+      ]
+    }
+  },
+  "elevation_profile_m": {
+    "huyen_tran_cong_chua_foot_y_m": 4.8,
+    "dem_anchor_datum_y_m": 26.15,
+    "ha_thai_linh_ung_terrace_y_m": 46.5,
+    "thap_xa_loi_spire_tip_msl_m": 76.9,
+    "thuong_thai_natural_peak_msl_m": 106.0
+  },
+  "stories_or_spans": {
+    "tam_thai_three_peaks": "3 đỉnh núi đá cẩm thạch (Thượng Thai ở Tây Bắc, Trung Thai ở Nam, Hạ Thai ở Đông) liên kết bằng đường bậc đá xuyên Cổng Trời và hệ thống 6 hang động lớn (Huyền Không, Âm Phủ, Hoa Nghiêm, Vân Thông, Linh Nham, Tàng Chơn).",
+    "bao_thap_xa_loi": "7 tầng hình lục giác cao 28.0 m (tôn trí gần 200 tượng Phật, Bồ Tát, La Hán bằng đá và 40 bức phù điêu).",
+    "glass_elevator_tower": "Khung tháp thép – kính trong suốt cao 43.0 m gồm 2 cabin đối xứng và cầu dẫn bê tông giả đá nối vào sân Hạ Thai.",
+    "stone_stairways": "2 tuyến bậc đá cổ: Cổng Tây 156 bậc tam cấp lên Chùa Tam Thai; Cổng Đông 108 bậc đá lên Chùa Linh Ứng."
+  },
+  "materials_palette": [
+    {
+      "material_id": "MAT_THUY_SON_KARST_MARBLE_CLIFF",
+      "surface_target": "Vách núi đá vôi – cẩm thạch Thủy Sơn, Cổng Trời, vòm Động Huyền Không và các bậc đá cổ",
+      "base_color_hex": "#6B706B",
+      "secondary_variation_hex": "#49524A",
+      "roughness": 0.87,
+      "metallic": 0.0,
+      "normal_detail": "Vách đá karst cẩm thạch xám tro xen vân trắng hồng, rãnh nứt phong hóa đứng và rêu địa y ẩm"
+    },
+    {
+      "material_id": "MAT_XA_LOI_GLAZED_TERRACOTTA_ROOF",
+      "surface_target": "7 tầng mái đao lục giác Bảo tháp Xá Lợi, mái chồng diềm Chùa Linh Ứng, Chùa Tam Thai và Vọng Hải Đài",
+      "base_color_hex": "#B63E2A",
+      "secondary_variation_hex": "#C97D28",
+      "roughness": 0.5,
+      "metallic": 0.04,
+      "normal_detail": "Ngói âm dương tráng men đỏ gạch – vàng hoàng lưu ly, bờ nóc gắn lưỡng long chầu nguyệt"
+    },
+    {
+      "material_id": "MAT_PAGODA_IMPERIAL_OCHRE_WALL",
+      "surface_target": "Tường thân Tháp Xá Lợi, chính điện Chùa Linh Ứng, cổng Tam Quan Chùa Tam Thai",
+      "base_color_hex": "#EDD28E",
+      "secondary_variation_hex": "#D5B15F",
+      "roughness": 0.74,
+      "metallic": 0.0,
+      "normal_detail": "Vữa vôi tam hợp sơn vàng cổ kính miền Trung kèm ô hộc chữ Thọ và phù điêu rồng mây"
+    },
+    {
+      "material_id": "MAT_NON_NUOC_WHITE_MARBLE_STATUE",
+      "surface_target": "Tượng Phật Thích Ca trắng cao 10.0 m, lan can chạm sen, sư tử đá làng nghề Non Nước",
+      "base_color_hex": "#F3F1ED",
+      "secondary_variation_hex": "#DCD9D2",
+      "roughness": 0.34,
+      "metallic": 0.0,
+      "normal_detail": "Đá cẩm thạch trắng mịn mài bóng bán phần của làng đá mỹ nghệ Non Nước"
+    },
+    {
+      "material_id": "MAT_ELEVATOR_STEEL_TEMPERED_GLASS",
+      "surface_target": "Khung kết cấu tháp thang máy 43.0 m và lồng kính quan sát 2 cabin",
+      "base_color_hex": "#7D959E",
+      "secondary_variation_hex": "#4E5B61",
+      "roughness": 0.22,
+      "metallic": 0.65,
+      "normal_detail": "Khung giàn thép sơn xám ghi chống muối biển kết hợp vách kính cường lực xanh nhạt phản xạ bầu trời"
+    },
+    {
+      "material_id": "MAT_KARST_TROPICAL_CANOPY",
+      "surface_target": "Thảm cây bồ đề, đại (sứ), thông nhựa và dây leo bám sườn đá Thủy Sơn",
+      "base_color_hex": "#2F5434",
+      "secondary_variation_hex": "#416B3E",
+      "roughness": 0.84,
+      "metallic": 0.0,
+      "normal_detail": "Tán lá nhiệt đới xanh thẫm mọc xen các hốc đá vôi (khớp mã màu ảnh vệ tinh #949082)"
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_summary": "Chiếu sáng cảnh quan di sản tâm linh cường độ có kiểm soát: Bảo tháp Xá Lợi 7 tầng rực sáng vàng kim nhìn rõ từ trục Trường Sa – biển Non Nước, thang máy kính 43 m có dải đèn dẫn hướng dọc thân tháp, các vách đá cẩm thạch được hắt sáng nhẹ tạo chiều sâu nổi khối.",
+    "emissive_zones": [
+      {
+        "zone": "7-Storey Xa Loi Stupa Hexagonal Eaves",
+        "color_hex": "#FFD073",
+        "color_temp_k": 2800,
+        "intensity_cd_m2": 510,
+        "pattern": "Đèn LED ấm viền 7 tầng mái lục giác và đèn chiếu đỉnh bầu hồ lô Xá Lợi"
+      },
+      {
+        "zone": "Linh Ung & Tam Thai Sanctuary Courtyards",
+        "color_hex": "#FFC266",
+        "color_temp_k": 3000,
+        "intensity_cd_m2": 390,
+        "pattern": "Đèn lồng hiên chùa, đèn pha chiếu tôn tượng Phật Thích Ca trắng 10 m và cổng Tam Quan"
+      },
+      {
+        "zone": "43m Panoramic Glass Elevator Shaft & Skybridge",
+        "color_hex": "#E3F2FD",
+        "color_temp_k": 4200,
+        "intensity_cd_m2": 320,
+        "pattern": "Dải LED trắng dịu dọc trụ dẫn cabin kính và đèn lan can cầu nối vào Hạ Thai"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "THUY_SON_THREE_PEAKS_KARST_MASSIF",
+      "local_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        180.0,
+        150.0,
+        45.0
+      ],
+      "target_tris_budget": 18500,
+      "geometry_notes": "Khối núi đá vôi Thủy Sơn 3 đỉnh (Thượng Thai, Trung Thai, Hạ Thai) điêu khắc vách dựng đứng, hốc đá giếng trời Động Huyền Không, Cổng Trời và chân đế min_y = -0.95 m bám DEM ground_y = 26.15 m."
+    },
+    {
+      "part_name": "BAO_THAP_XA_LOI_7_TANG_HEXAGONAL",
+      "local_offset_m": [
+        52.0,
+        16.5,
+        22.0
+      ],
+      "approx_dims_lxwxh_m": [
+        17.0,
+        17.0,
+        30.4
+      ],
+      "target_tris_budget": 11500,
+      "geometry_notes": "Bảo tháp Xá Lợi lục giác 7 tầng cao 28.0 m + chóp 2.4 m, 42 đầu đao uốn cong, cửa vòm mỗi tầng và lan can đá xung quanh."
+    },
+    {
+      "part_name": "CHUA_LINH_UNG_AND_WHITE_BUDDHA_10M",
+      "local_offset_m": [
+        42.0,
+        18.0,
+        -8.0
+      ],
+      "approx_dims_lxwxh_m": [
+        46.0,
+        38.0,
+        13.5
+      ],
+      "target_tris_budget": 10500,
+      "geometry_notes": "Chính điện Chùa Linh Ứng Non Nước mái chồng diềm, sân chùa lát đá và tượng Phật Thích Ca trắng cao 10.0 m trên đài sen."
+    },
+    {
+      "part_name": "CHUA_TAM_THAI_VONG_GIANG_VONG_HAI_DAI",
+      "local_offset_m": [
+        -44.0,
+        22.0,
+        -24.0
+      ],
+      "approx_dims_lxwxh_m": [
+        54.0,
+        42.0,
+        12.0
+      ],
+      "target_tris_budget": 9500,
+      "geometry_notes": "Cụm Chùa Tam Thai cổ kính, cổng Tam Quan trên đỉnh tuyến 156 bậc đá, lầu Vọng Giang Đài ở mép Tây và lầu Vọng Hải Đài ở mép Đông."
+    },
+    {
+      "part_name": "GLASS_ELEVATOR_43M_AND_STONE_STAIRWAYS",
+      "local_offset_m": [
+        36.0,
+        -0.8,
+        42.0
+      ],
+      "approx_dims_lxwxh_m": [
+        24.0,
+        18.0,
+        43.0
+      ],
+      "target_tris_budget": 7500,
+      "geometry_notes": "Tháp thang máy lồng kính cao 43.0 m gồm khung thép, 2 cabin kính, cầu nối trên cao dài 18.5 m và tuyến bậc đá Cổng Đông – Cổng Tây."
+    }
+  ],
+  "gis_satellite_verification": {
+    "parent_tile_id": "T_E01_S01",
+    "tile_dem_min_max_y_m": [
+      -0.3,
+      87.758
+    ],
+    "anchor_satellite_sample": {
+      "pixel_xy": [
+        728,
+        652
+      ],
+      "patch_mean_rgb": [
+        148,
+        144,
+        130
+      ],
+      "patch_mean_hex": "#949082"
+    },
+    "coord_formula_deviation_m": 0.0
+  },
+  "reference_sources": [
+    {
+      "title": "Cổng Thông tin Du lịch TP. Đà Nẵng (Danang Fantasticity) — Danh thắng Ngũ Hành Sơn",
+      "url": "https://danangfantasticity.com/di-san-canh-quan/danh-thang-ngu-hanh-son",
+      "verified_facts": "Địa chỉ 81 Huyền Trân Công Chúa, Phường Hòa Hải, Ngũ Hành Sơn; gồm các điểm Động Âm Phủ, Động Huyền Không, Chùa Linh Ứng, Vọng Giang Đài, hệ thống bia ma nhai Di sản tư liệu khu vực và thang máy phục vụ du khách."
+    },
+    {
+      "title": "Tạp chí Nghiên cứu Phật học — Chùa Linh Ứng: Tam giác linh thiêng tại Đà Nẵng",
+      "url": "https://tapchinghiencuuphathoc.vn/chua-linh-ung-tam-giac-linh-thieng-tai-da-nang.html",
+      "verified_facts": "Chùa Linh Ứng Non Nước trên hòn Thủy Sơn có tượng Phật trắng cao 10 m, Bảo tháp Xá Lợi 7 tầng cao 28 m xây dựng từ năm 1997 thờ gần 200 tượng Phật/Bồ tát/La hán và hệ thống thang máy cao 43 m gồm cabin 2 chiều."
+    },
+    {
+      "title": "VietNam Booking — Cấu trúc Thượng Thai, Trung Thai, Hạ Thai ngọn Thủy Sơn Ngũ Hành Sơn",
+      "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/thuy-son-ngu-hanh-son.html",
+      "verified_facts": "Ngọn Thủy Sơn cao 106 m chia 3 đỉnh: Thượng Thai (Tây Bắc: Chùa Tam Thai, Vọng Giang Đài, Động Huyền Không, Hoa Nghiêm), Trung Thai (Nam: Thiên Long, Vân Thông), Hạ Thai (Đông: Chùa Linh Ứng, Tháp Xá Lợi, Vọng Hải Đài) cùng thang máy kính 43 m."
+    },
+    {
+      "title": "MIA.vn & TIA Wellness — Cổng Tây 156 bậc đá và quy mô 15 ha Thủy Sơn",
+      "url": "https://mia.vn/cam-nang-du-lich/thuy-son-ngu-hanh-son-da-nang-17862",
+      "verified_facts": "Thủy Sơn diện tích khoảng 15 ha, Cổng Tây gồm 156 bậc tam cấp dẫn lên Chùa Tam Thai, thang máy kính cao 43 m sức chứa 20 người/lượt."
+    }
+  ]
+}

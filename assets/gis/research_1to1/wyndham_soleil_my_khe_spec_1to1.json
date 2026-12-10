@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_03_CBD_TOWERS_COAST",
+  "worker_id": "dn_loop_11_7c4e",
+  "landmark_id": "wyndham_soleil_my_khe",
+  "target_id": "wyndham_soleil_my_khe",
+  "official_name": "Tổ Hợp Wyndham Soleil Danang (Ánh Dương Soleil Mỹ Khê — Cụm 4 Tháp San Hô 50–57 Tầng)",
+  "category": "cbd_skyscrapers",
+  "tile_id": "T_E01_N00",
+  "wgs84": {
+    "lat": 16.0686,
+    "lon": 108.2458,
+    "address": "Giao lộ Phạm Văn Đồng – Võ Nguyên Giáp – Hồ Nghinh – Morrison (Đối diện Công viên Biển Đông), Phường Phước Mỹ, Quận Sơn Trà, TP. Đà Nẵng",
+    "sub_towers_wgs84": {
+      "tower_d_ethereal_50f": {
+        "lat": 16.069512,
+        "lon": 108.244667
+      },
+      "tower_a1_nimbus_57f": {
+        "lat": 16.069762,
+        "lon": 108.244665
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 10245.88,
+    "y": 9.17,
+    "z": 4051.66,
+    "ground_y": 9.17,
+    "cutout_radius_m": 85.0,
+    "registry_span_m": [
+      135.0,
+      88.0
+    ],
+    "registry_height_m": 196.0,
+    "satellite_verification": {
+      "tile_file": "T_E01_N00_satellite.jpg",
+      "pixel_uv_1024": [
+        537,
+        926
+      ],
+      "mean_11x11_rgb_hex": "#898470"
+    },
+    "gis_verified_clusters": {
+      "soleil_ethereal_d_gltf": {
+        "x": 10124.74,
+        "y_ground_m": 6.03,
+        "z": 3950.2,
+        "gis_crown_height_m": 187.41,
+        "gis_bbox_span_m": [
+          45.32,
+          22.95
+        ]
+      },
+      "soleil_nimbus_a1_gltf": {
+        "x": 10124.46,
+        "y_ground_m": 5.75,
+        "z": 3922.38,
+        "gis_crown_height_m": 186.91,
+        "gis_bbox_span_m": [
+          47.05,
+          20.08
+        ]
+      },
+      "note": "Neo tổng thể tổ hợp đặt tại (10245.88, 9.17, 4051.66) theo LANDMARKS_MASTER_REGISTRY; toàn bộ 4 tháp + khối đế gói gọn trong 135.0m x 88.0m quanh Local Origin (0,0,0), chân móng min_y thuộc [-1.0, 0.0]m."
+    }
+  },
+  "dimensions_real_m": {
+    "registry_reference_height_m": 196.0,
+    "max_architectural_roof_height_57f_m": 199.0,
+    "secondary_towers_roof_height_50f_m": 180.0,
+    "gis_measured_ethereal_d_height_m": 187.41,
+    "site_land_area_m2": 21800.0,
+    "basement_total_floor_area_m2": 43323.0,
+    "basement_b1_clear_height_m": 6.0,
+    "basement_b2_clear_height_m": 3.2,
+    "complex_footprint_length_x_m": 135.0,
+    "complex_footprint_width_z_m": 88.0,
+    "podium_commercial_height_m": 22.5,
+    "single_tower_typical_plan_m": [
+      46.5,
+      23.0
+    ],
+    "skybridge_clear_span_m": 22.0,
+    "skybridge_elevation_levels_m": [
+      118.0,
+      148.0
+    ],
+    "typical_floor_to_floor_m": 3.35,
+    "elevator_max_travel_height_m": 164.0,
+    "hero_asset_envelope_m": {
+      "span_x_m": 135.0,
+      "span_z_m": 88.0,
+      "max_height_m": 196.0,
+      "foundation_min_y_m": -0.8
+    }
+  },
+  "stories_or_spans": {
+    "towers_count": 4,
+    "tower_breakdown": {
+      "tower_a1_nimbus_condotel": {
+        "stories": 57,
+        "height_m": 196.0
+      },
+      "tower_a2_condotel": {
+        "stories": 57,
+        "height_m": 196.0
+      },
+      "tower_b_wyndham_hotel": {
+        "stories": 50,
+        "height_m": 180.0
+      },
+      "tower_d_ethereal_condotel": {
+        "stories": 50,
+        "height_m": 180.0,
+        "units": 882,
+        "topped_out": "2018-04-21"
+      }
+    },
+    "basements": 2,
+    "podium_stories": 5,
+    "skybridges_count": 2,
+    "elevators_in_max_tower": 21,
+    "kone_vip_elevator_speed_mps": 3.5,
+    "architect": "Aedas (UK)",
+    "project_management": "Artelia (France)",
+    "operator": "Wyndham Hotel Group (USA)",
+    "developer": "PPC An Thịnh Đà Nẵng",
+    "construction_start_year": 2016,
+    "orientation_bearings_deg": {
+      "east_sea_front_vo_nguyen_giap_bearing_deg": 98.0,
+      "north_pham_van_dong_facade_bearing_deg": 8.0,
+      "tower_slab_long_axis_bearing_deg": 98.0
+    }
+  },
+  "materials_palette": [
+    {
+      "part": "coral_wave_balcony_spandrels",
+      "material_type": "Hệ gờ ban công bê tông cốt sợi GFRC & nhôm composite sơn trắng ngọc trai uốn lượn hữu cơ mô phỏng rạn san hô Bán đảo Sơn Trà",
+      "base_color_hex": "#F3F5F7",
+      "roughness": 0.36,
+      "metallic": 0.1
+    },
+    {
+      "part": "coastal_double_low_e_glazing",
+      "material_type": "Vách kính hộp Low-E hai lớp chịu gió bão cấp biển màu xanh dương đại dương phản chiếu Biển Mỹ Khê",
+      "base_color_hex": "#1F5F8B",
+      "roughness": 0.11,
+      "metallic": 0.45
+    },
+    {
+      "part": "balcony_laminated_glass_railing",
+      "material_type": "Lan can kính cường lực trong xanh băng chạy dọc mép ban công sóng lượn",
+      "base_color_hex": "#8CC6DF",
+      "roughness": 0.15,
+      "metallic": 0.25
+    },
+    {
+      "part": "skybridge_and_rooftop_infinity_pool",
+      "material_type": "Khung kết cấu thép bọc nhôm champagne tại cầu nối trên không (Sky Bridge) & lòng hồ bơi vô cực xanh ngọc đỉnh tháp",
+      "base_color_hex": "#D7C9B1",
+      "pool_water_hex": "#16B2C9",
+      "roughness": 0.28,
+      "metallic": 0.62
+    },
+    {
+      "part": "luxury_retail_podium_stone",
+      "material_type": "Đá travertine kem vàng & granite xám sẫm ốp khối đế trung tâm thương mại 5 tầng giáp 4 mặt phố",
+      "base_color_hex": "#D8CFC0",
+      "plinth_hex": "#42464B",
+      "roughness": 0.5,
+      "metallic": 0.06
+    }
+  ],
+  "night_lighting_spec": {
+    "coral_wave_ribbon_leds": {
+      "pattern": "Dải LED chạy ngầm dưới gờ mũi các tầng ban công lượn sóng tạo hiệu ứng sóng biển ánh dương",
+      "primary_emissive_hex": "#FFF2D6",
+      "accent_horizon_hex": "#4CE0FF"
+    },
+    "rooftop_infinity_pool_and_skybridge": {
+      "skybridge_soffit_emissive_hex": "#FFD27D",
+      "infinity_pool_underwater_hex": "#22E4FF",
+      "crown_logo_text": "WYNDHAM SOLEIL",
+      "crown_logo_hex": "#FFE082"
+    },
+    "condotel_guestroom_windows": {
+      "warm_interior_hex": "#FFE0A3",
+      "window_occupancy_ratio": 0.62
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "SOLEIL_PODIUM_4STREET_BLOCK_5F",
+      "local_bbox_hint_m": [
+        132.0,
+        22.5,
+        84.0
+      ],
+      "geometry_guide": "Khối đế thương mại 5 tầng bo cong các góc giao lộ Phạm Văn Đồng – Võ Nguyên Giáp – Hồ Nghinh – Morrison, có khe thông tầng đón gió biển và sảnh drop-off mái vòm lượn."
+    },
+    {
+      "part_name": "SOLEIL_TWIN_HIGH_TOWERS_A1_A2_57F",
+      "local_bbox_hint_m": [
+        47.0,
+        196.0,
+        23.0
+      ],
+      "geometry_guide": "Hai tòa tháp căn hộ 57 tầng cao 196.0m (Nimbus A1 & A2) bố trí lệch góc mở tầm nhìn hướng Đông ra biển Mỹ Khê; mỗi tầng có bản ban công biên dạng sin lệch pha nhau theo chiều cao tạo vân san hô 3D nổi thật."
+    },
+    {
+      "part_name": "SOLEIL_EAST_TOWERS_D_ETHEREAL_AND_B_HOTEL_50F",
+      "local_bbox_hint_m": [
+        45.5,
+        180.0,
+        22.5
+      ],
+      "geometry_guide": "Tháp D Ethereal (50 tầng, 180.0m, góc Đông Bắc sát Võ Nguyên Giáp – Phạm Văn Đồng) và Tháp B Khách sạn (50 tầng, 180.0m, góc Đông Nam), đồng bộ hệ ban công sóng trắng và vách kính xanh biển."
+    },
+    {
+      "part_name": "SOLEIL_AERIAL_SKYBRIDGES_AND_INFINITY_POOLS",
+      "local_bbox_hint_m": [
+        26.0,
+        8.5,
+        12.0
+      ],
+      "geometry_guide": "Hai cầu kính kết cấu thép trên không nối giữa các tháp ở vùng tầng cao (cốt ~118m & ~148m) kèm bể bơi vô cực tràn viền trên mái."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Wyndham Soleil Đà Nẵng (4 tòa tháp 50–57 tầng, cao 180–199m, diện tích khu đất 21.800 m², thiết kế Aedas Group, khởi công 3/2016) – Wikipedia",
+      "url": "https://vi.wikipedia.org/wiki/Wyndham_Soleil_%C4%90%C3%A0_N%E1%BA%B5ng"
+    },
+    {
+      "title": "Wyndham Soleil Danang đón nhận Kỷ lục Tòa nhà có nhiều thang máy nhất Việt Nam (2,2 ha, 4 mặt tiền Phạm Văn Đồng – Võ Nguyên Giáp – Hồ Nghinh – Morrison, thang KONE hành trình 164m) – The Soleil Đà Nẵng",
+      "url": "https://soleildanang.vn/wyndham-soleil-danang-don-nhan-ky-luc-toa-nha-co-nhieu-thang-may-nhat-viet-nam/"
+    },
+    {
+      "title": "Wyndham Soleil Danang giới thiệu tòa tháp Ethereal 50 tầng & tháp Nimbus 57 tầng (Aedas thiết kế rặng san hô, Artelia quản lý dự án) – VietNamNet",
+      "url": "https://vietnamnet.vn/wyndham-soleil-danang-gioi-thieu-toa-thap-ethereal-50-tang-686598.html"
+    },
+    {
+      "title": "Wyndham Soleil Danang mở bán 882 căn hộ khách sạn tháp Ethereal 50 tầng sát mặt đường Võ Nguyên Giáp – VietNamNet",
+      "url": "https://vietnamnet.vn/wyndham-soleil-danang-mo-ban-toa-can-ho-khach-san-view-bien-652051.html"
+    },
+    {
+      "title": "Thông số kỹ thuật 2 tầng hầm 43.323 m² (Hầm 1 cao 6,0m; Hầm 2 cao 3,2m) và cầu nối trên không Wyndham Soleil Đà Nẵng – Tansonland",
+      "url": "https://tansonland.com.vn/can-ho-wyndham-soleil-da-nang.html"
+    }
+  ]
+}

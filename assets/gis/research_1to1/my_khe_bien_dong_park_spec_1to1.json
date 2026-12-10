@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_05_SONTRA_RESORTS_BEACHES",
+  "worker_id": "dn_loop_11_f536",
+  "landmark_id": "my_khe_bien_dong_park",
+  "target_id": "my_khe_bien_dong_park",
+  "official_name": "Bãi Biển Mỹ Khê (Top 6 Forbes), Công Viên Biển Đông – Tượng Mẹ Âu Cơ & Trục Võ Nguyên Giáp",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_N00",
+  "secondary_tiles": [
+    "T_E01_S01"
+  ],
+  "wgs84": {
+    "lat": 16.0665,
+    "lon": 108.2468,
+    "sub_sites": [
+      {
+        "name": "Công viên Biển Đông & Tượng Mẹ Âu Cơ (Neo chính)",
+        "lat": 16.0665,
+        "lon": 108.2468,
+        "gltf_x": 10352.83,
+        "ground_y_m": 0.04,
+        "gltf_z": 4285.39,
+        "tile_id": "T_E01_N00",
+        "note": "Cuối đường Phạm Văn Đồng giao Võ Nguyên Giáp, quảng trường bồ câu trắng ~12.000 m²"
+      },
+      {
+        "name": "Nút giao Phạm Văn Đồng – Võ Nguyên Giáp (OSM Nominatim)",
+        "lat": 16.06835,
+        "lon": 108.24593,
+        "gltf_x": 10259.79,
+        "ground_y_m": 4.5,
+        "gltf_z": 4079.48,
+        "tile_id": "T_E01_N00",
+        "note": "Cửa ngõ trực diện bãi tắm Phạm Văn Đồng – Mỹ Khê & Wyndham Soleil"
+      },
+      {
+        "name": "Bãi tắm Mỹ Khê Trung tâm (Khu T20 – Công viên Mỹ Khê)",
+        "lat": 16.0598,
+        "lon": 108.2478,
+        "gltf_x": 10459.78,
+        "ground_y_m": 0.5,
+        "gltf_z": 5031.07,
+        "tile_id": "T_E01_S01",
+        "note": "Đoạn bãi cát lõi dài 900 m, bờ cát trắng mịn rộng 50–70 m"
+      },
+      {
+        "name": "Tổ hợp Wyndham Soleil Ánh Dương (Mỹ Khê)",
+        "lat": 16.0686,
+        "lon": 108.2458,
+        "gltf_x": 10245.88,
+        "ground_y_m": 9.17,
+        "gltf_z": 4051.66,
+        "tile_id": "T_E01_N00",
+        "note": "Điểm nhấn cao tầng mặt biển 50–57 tầng (196 m) đối diện Công viên Biển Đông"
+      }
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 10352.83,
+    "y": 0.04,
+    "z": 4285.39,
+    "ground_y": 0.04,
+    "cutout_radius_m": 130.0,
+    "registry_span_m": [
+      220.0,
+      140.0
+    ],
+    "registry_height_m": 16.0,
+    "gis_tile_elevation_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 682.268,
+      "median_y_m": 0.15
+    },
+    "gis_tile_counts": {
+      "highrise_polys": 4358,
+      "lowrise_polys": 836429,
+      "roads_main_polys": 7849,
+      "roads_alley_polys": 22369,
+      "trees": 4391
+    }
+  },
+  "dimensions_real_m": {
+    "cong_vien_bien_dong": {
+      "park_area_m2": 12000.0,
+      "plaza_footprint_m": [
+        220.0,
+        140.0
+      ],
+      "me_au_co_statue_height_m": 6.2,
+      "me_au_co_pedestal_m": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "colonnade_pillars_height_m": 8.5,
+      "pigeon_garden_established_year": 2009,
+      "pigeon_flock_count_range": [
+        1000,
+        2000
+      ]
+    },
+    "bai_bien_my_khe": {
+      "core_beach_length_m": 900.0,
+      "continuous_coastal_arc_km": 3.5,
+      "sand_berm_width_m": [
+        50.0,
+        70.0
+      ],
+      "beach_slope_deg": 2.5,
+      "water_salinity_pct_ref": 60.0,
+      "promenade_walkway_width_m": 8.0
+    },
+    "vo_nguyen_giap_boulevard": {
+      "road_length_m": 8090.0,
+      "right_of_way_width_m": 48.0,
+      "carriageway_lanes": 6,
+      "median_width_m": 4.0,
+      "coastal_sidewalk_width_m": 10.0,
+      "bearing_deg": 171.0
+    },
+    "coastal_vegetation_spec": {
+      "coconut_palm_row_spacing_m": 7.5,
+      "coconut_palm_height_m": [
+        9.0,
+        14.0
+      ],
+      "casuarina_windbreak_height_m": [
+        8.0,
+        12.0
+      ],
+      "lawn_coverage_pct": 38.0
+    }
+  },
+  "stories_or_spans": {
+    "park_levels": 1,
+    "statue_completion_date": "2007-07-01",
+    "official_naming_date": "2010-12",
+    "beach_access_zones": 3,
+    "adjacent_highrise_frontage_stories": [
+      20,
+      57
+    ]
+  },
+  "materials_palette": [
+    {
+      "part": "me_au_co_white_marble_statue",
+      "material": "Đá cẩm thạch trắng Non Nước điêu khắc (tác giả Lê Công Thành)",
+      "base_color_hex": "#F2F1EC",
+      "roughness": 0.35,
+      "metallic": 0.0
+    },
+    {
+      "part": "statue_black_granite_pedestal",
+      "material": "Đá hoa cương đen bóng ốp bệ hình hộp 3x3x3m",
+      "base_color_hex": "#1E2022",
+      "roughness": 0.22,
+      "metallic": 0.05
+    },
+    {
+      "part": "plaza_terracotta_pavers",
+      "material": "Gạch lát quảng trường màu đỏ gạch & đá granite xám xen kẽ",
+      "base_color_hex": "#A95A47",
+      "roughness": 0.78,
+      "metallic": 0.0
+    },
+    {
+      "part": "my_khe_white_fine_sand",
+      "material": "Cát biển trắng mịn hơi ấm ánh nắng nhiệt đới",
+      "base_color_hex": "#E7DEC8",
+      "roughness": 0.88,
+      "metallic": 0.0
+    },
+    {
+      "part": "east_sea_shallow_water",
+      "material": "Nước biển xanh ngọc độ dốc thoải phản xạ bầu trời",
+      "base_color_hex": "#1E7F9E",
+      "roughness": 0.12,
+      "metallic": 0.02
+    },
+    {
+      "part": "coastal_coconut_palms_and_turf",
+      "material": "Rặng dừa biển & thảm cỏ lá gừng công viên ven biển",
+      "base_color_hex": "#3B6E38",
+      "roughness": 0.82,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "me_au_co_monument_uplight": {
+      "color_hex": "#FFF0D4",
+      "kelvin": 3500,
+      "emissive_intensity": 2.4,
+      "note": "Đèn pha LED hắt chân tượng Mẹ Âu Cơ & dãy cột trắng quảng trường"
+    },
+    "vo_nguyen_giap_promenade": {
+      "color_hex": "#FFE4B5",
+      "kelvin": 4000,
+      "emissive_intensity": 2.0,
+      "pole_spacing_m": 28.0,
+      "note": "Hệ thống đèn cột cao áp kép dọc đại lộ Võ Nguyên Giáp và lối dạo biển"
+    },
+    "beach_safety_floodlights": {
+      "color_hex": "#E6F4FF",
+      "kelvin": 5000,
+      "emissive_intensity": 1.8,
+      "note": "Đèn chiếu bãi tắm đêm tại các chòi cứu hộ và bãi tắm Phạm Văn Đồng – Mỹ Khê"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "bien_dong_plaza_and_colonnade",
+      "geometry": "Quảng trường lát gạch đỏ 220x140m, hàng cột trắng biểu tượng cao 8.5m, bãi cỏ & chuồng Vườn chim Hòa Bình",
+      "lod_target": "LOD3_HERO"
+    },
+    {
+      "part_id": "me_au_co_statue_and_pedestal",
+      "geometry": "Bệ hình hộp granite đen 3x3x3m và tượng đá trắng Mẹ Âu Cơ cao 6.2m đặt tại tâm trục hướng biển",
+      "lod_target": "LOD3_HERO"
+    },
+    {
+      "part_id": "my_khe_sand_strip_and_promenade",
+      "geometry": "Dải cát trắng mịn rộng 50–70m dài 900m, kè đá chắn sóng, lối dạo lát đá rộng 8m & chòi cứu hộ gỗ",
+      "lod_target": "LOD2_COASTAL"
+    },
+    {
+      "part_id": "vo_nguyen_giap_road_corridor",
+      "geometry": "Mặt cắt đường 48m (6 làn xe, dải phân cách giữa 4m trồng dừa, vỉa hè biển 10m)",
+      "lod_target": "LOD2_INFRA"
+    },
+    {
+      "part_id": "coastal_palm_grove_and_beach_props",
+      "geometry": "Hàng dừa biển khoảng cách 7.5m, dù lá cọ bãi tắm, ghế tắm nắng & cột đèn promenade",
+      "lod_target": "LOD2_PROPS"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Công Viên Biển Đông Đà Nẵng: Quảng Trường Bồ Câu, Tượng Mẹ Âu Cơ — Tour Trips",
+      "url": "https://tourtrips.org/blogs/local/cong-vien-bien-dong-da-nang",
+      "verified_facts": "Diện tích ~12.000 m², tọa độ OSM 16.0683513, 108.2459339, tượng Mẹ Âu Cơ Lê Công Thành đá trắng (01/07/2007), bệ đá hoa cương đen ~3m mỗi chiều, Vườn chim Hòa Bình 03/2009 (1.000–2.000 bồ câu)"
+    },
+    {
+      "title": "Biển Mỹ Khê — Cổng thông tin du lịch thành phố Đà Nẵng (Danang Fantasticity)",
+      "url": "https://danangfantasticity.com/bien-vi/bien-my-khe",
+      "verified_facts": "Cách trung tâm 3–5 km qua trục Võ Nguyên Giáp – Trường Sa, Forbes bình chọn Top bãi biển quyến rũ nhất hành tinh, độ dốc thoải, sóng êm"
+    },
+    {
+      "title": "Đến biển Mỹ Khê Đà Nẵng — MIA.vn",
+      "url": "https://mia.vn/cam-nang-du-lich/bai-bien-my-khe-da-nang-lang-nguoi-ngam-nhin-1-trong-6-bai-bien-dep-nhat-hanh-tinh-1777",
+      "verified_facts": "Chiều dài bãi tắm Mỹ Khê ~900 m, đường Võ Nguyên Giáp, độ mặn ~60%, cát trắng mịn và hàng dừa"
+    },
+    {
+      "title": "Công Viên Biển Đông Đà Nẵng — HDV Local",
+      "url": "https://hdvlocal.com/blogs/du-lich/cong-vien-bien-dong-da-nang",
+      "verified_facts": "Liền kề bãi tắm Phạm Văn Đồng và Mỹ Khê, rặng dừa cao, đàn bồ câu trắng tự nhiên"
+    }
+  ]
+}

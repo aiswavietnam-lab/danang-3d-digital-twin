@@ -1,0 +1,335 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_04_HERITAGE_AVIATION_PORT",
+  "worker_id": "dn_loop_02_7f4a",
+  "account": "phiet.gemini@gmail.com",
+  "landmark_id": "san_bay_quoc_te_danang",
+  "official_name": "Cảng Hàng Không Quốc Tế Đà Nẵng (Nhà Ga Quốc Nội T1, Nhà Ga Quốc Tế T2 Cánh Hải Âu & Đài Kiểm Soát Không Lưu ATC)",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_S01",
+  "address": "Đường Nguyễn Văn Linh – Duy Tân, Phường Hòa Thuận Tây, Quận Hải Châu, TP. Đà Nẵng (IATA: DAD | ICAO: VVDN)",
+  "architects_and_history": {
+    "aerodrome_class": "Cảng hàng không cấp 4E tiêu chuẩn ICAO, cửa ngõ hàng không lớn thứ 3 Việt Nam (do ACV quản lý khai thác khu bay & Nhà ga T1; AHT quản lý khai thác Nhà ga Quốc tế T2).",
+    "terminal_t1_history": "Nhà ga hành khách quốc nội T1 hoàn thành đưa vào khai thác cuối năm 2011 với tổng diện tích sàn 36.600 m² (3 tầng nổi + 1 tầng hầm, 5 cầu ống lồng).",
+    "terminal_t2_and_2026_expansion": "Nhà ga hành khách quốc tế T2 khánh thành ngày 19/05/2017 phục vụ APEC 2017 (vốn 3.500 tỷ đồng, diện tích đất 21.000 m², tổng sàn 48.000 m², mái lượn cánh chim hải âu). Ngày 19/05/2026, AHT khởi công mở rộng Nhà ga T2 thêm 3.600 m² (nâng diện tích xây dựng lên 21.085 m², quầy thủ tục từ 54 lên 85 quầy, cầu ống lồng từ 4 lên 7 cửa).",
+    "atc_tower_and_runways": "Đài Kiểm soát không lưu (VATM / Công ty Quản lý bay miền Trung) gồm 8 tầng thân bê tông cao 32.0 m (tổng cao độ cả cột radar/antena đạt ~42.0 m) đặt cách Nhà ga T1 khoảng 680 m về phía Nam và cách đường CHC 17L/35R khoảng 283 m."
+  },
+  "wgs84": {
+    "lat": 16.0545,
+    "lon": 108.2028,
+    "sub_anchors": {
+      "terminal_t1_domestic": {
+        "lat": 16.0532,
+        "lon": 108.2039,
+        "gltf_xz": [
+          5764.65,
+          5765.6
+        ]
+      },
+      "terminal_t2_international_seagull": {
+        "lat": 16.0568,
+        "lon": 108.2036,
+        "gltf_xz": [
+          5732.56,
+          5364.95
+        ]
+      },
+      "atc_control_tower_vatm": {
+        "lat": 16.0472,
+        "lon": 108.2032,
+        "gltf_xz": [
+          5689.78,
+          6433.33
+        ]
+      },
+      "runway_17L_35R_3500m_center": {
+        "lat": 16.0439,
+        "lon": 108.1994,
+        "gltf_xz": [
+          5283.37,
+          6800.58
+        ]
+      },
+      "runway_17R_35L_3048m_center": {
+        "lat": 16.0438,
+        "lon": 108.1974,
+        "gltf_xz": [
+          5069.47,
+          6811.7
+        ]
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 5647.0,
+    "y": 7.25,
+    "z": 5620.92,
+    "ground_y": 7.25,
+    "tile_id": "T_E01_S01",
+    "cutout_radius_m": 210.0,
+    "local_origin_rule": "BẮT BUỘC đặt Local Origin (0,0,0) tại tâm neo hợp đồng (5647.0, 7.25, 5620.92) trên cao trình sân đỗ – nhà ga ground_y = +7.25 m của ô T_E01_S01; đế móng nhà ga T1, T2, cầu vượt tầng 2 và chân Đài KSKL cắm âm min_y ∈ [-0.85, 0.0] m, đảm bảo 0% lấn đường lăn và mặt sân đỗ bằng phẳng không Z-fighting."
+  },
+  "orientation_and_rotation": {
+    "runway_17_35_magnetic_heading_deg": 172.0,
+    "terminal_apron_facade_bearing_deg": 262.0,
+    "landside_curb_facade_bearing_deg": 82.0,
+    "rotation_gltf_y_rad": 1.710423,
+    "orientation_notes": "Hai đường cất hạ cánh 17L/35R và 17R/35L cùng dãy Nhà ga T1 – T2 chạy song song theo phương Bắc Tây Bắc – Nam Đông Nam (azimuth ~172.0°). Mặt sảnh đón xe cầu cạn hướng Đông ra trục Nguyễn Văn Linh – Nguyễn Tri Phương (bearing 82.0°), còn mặt sân đỗ và 12 cầu ống lồng quay về hướng Tây (bearing 262.0°) nhìn ra đường băng."
+  },
+  "dimensions_real_m": {
+    "hero_bounding_span_x_m": 320.0,
+    "hero_bounding_span_z_m": 180.0,
+    "span_m": [
+      320.0,
+      180.0
+    ],
+    "max_structural_height_m": 42.0,
+    "terminal_t2_international": {
+      "building_footprint_area_m2": 21085.0,
+      "total_gross_floor_area_m2": 48000.0,
+      "linear_length_ns_m": 288.0,
+      "depth_ew_m": 82.0,
+      "seagull_roof_apex_height_m": 26.8,
+      "elevated_departure_viaduct_width_m": 16.5,
+      "elevated_viaduct_deck_y_m": 6.8,
+      "check_in_counters_2026": 85,
+      "aerobridges_count_2026": 7
+    },
+    "terminal_t1_domestic": {
+      "total_gross_floor_area_m2": 36600.0,
+      "linear_length_ns_m": 236.0,
+      "depth_ew_m": 72.0,
+      "curved_truss_roof_height_m": 24.5,
+      "floors_above_ground": 3,
+      "basement_floors": 1,
+      "aerobridges_count": 5
+    },
+    "atc_control_tower": {
+      "concrete_shaft_floors": 8,
+      "floor_plate_area_m2": 46.0,
+      "structural_cab_roof_height_m": 32.0,
+      "antenna_mast_total_height_m": 42.0,
+      "cab_outer_diameter_m": 11.4,
+      "distance_south_of_t1_m": 680.0,
+      "distance_east_of_rwy_17l_35r_m": 283.0
+    },
+    "airfield_runways_reference": {
+      "rwy_17l_35r_lxw_m": [
+        3500.0,
+        45.0
+      ],
+      "rwy_17r_35l_lxw_m": [
+        3048.0,
+        45.0
+      ],
+      "runway_centerline_separation_m": 213.36,
+      "rwy_17l_to_parallel_taxiway_e_m": 149.352
+    }
+  },
+  "elevation_profile_m": {
+    "airfield_runway_threshold_y_m": 6.8,
+    "apron_and_terminal_ground_y_m": 7.25,
+    "departure_viaduct_level2_y_m": 14.05,
+    "t2_seagull_roof_ridge_msl_m": 34.05,
+    "atc_tower_mast_tip_msl_m": 49.25
+  },
+  "stories_or_spans": {
+    "terminal_t2": "2 cao trình hành khách đi (Tầng 2 + lửng VIP) và đến (Tầng 1) độc lập, hệ kết cấu mái giàn không gian vượt nhịp lớn tạo hình đôi cánh chim hải âu vươn khơi, nối 7 cầu ống lồng kính – thép.",
+    "terminal_t1": "3 tầng nổi + 1 tầng hầm (36.600 m² sàn), mái vòm cong 3 nhịp lớn đan dầm thép hộp trắng bạc, nối 5 cầu ống lồng.",
+    "atc_tower": "Thân tháp 8 tầng BTCT cao 32.0 m + đài cabin kính nghiêng 12 cạnh quan sát 360° chuẩn ICAO và cột thu phát VHF/ADS-B/chống sét đỉnh 42.0 m.",
+    "elevated_overpass": "Cầu cạn bê tông cốt thép dự ứng lực 3–4 làn xe dẫn thẳng lên sảnh đi Tầng 2 của cả hai nhà ga T1 và T2."
+  },
+  "materials_palette": [
+    {
+      "material_id": "MAT_SEAGULL_ALUMINUM_STANDING_SEAM_ROOF",
+      "surface_target": "Hệ mái lượn cánh chim hải âu Nhà ga Quốc tế T2 và mái vòm sóng Nhà ga Quốc nội T1",
+      "base_color_hex": "#DCE2E8",
+      "secondary_variation_hex": "#B7C1CC",
+      "roughness": 0.32,
+      "metallic": 0.72,
+      "normal_detail": "Tấm hợp kim nhôm – kẽm Kalzip gân đứng song song phản sáng nhẹ dưới nắng"
+    },
+    {
+      "material_id": "MAT_TERMINAL_LOW_E_CURTAIN_GLASS",
+      "surface_target": "Mặt dựng kính sảnh đi/đến T1, T2 và vách kính nghiêng chống lóa cabin Đài kiểm soát không lưu",
+      "base_color_hex": "#4E788E",
+      "secondary_variation_hex": "#2F5163",
+      "roughness": 0.14,
+      "metallic": 0.35,
+      "normal_detail": "Kính hộp Low-E cách âm cách nhiệt xanh lam xám chia đố mullion nhôm định hình 1.8×3.2 m"
+    },
+    {
+      "material_id": "MAT_EXPOSED_WHITE_SPACEFRAME_STEEL",
+      "surface_target": "Cột xiên chữ V chống mái hiên cầu cạn, giàn không gian và thân cầu ống lồng (jetbridges)",
+      "base_color_hex": "#F0F3F6",
+      "secondary_variation_hex": "#C8D0D8",
+      "roughness": 0.38,
+      "metallic": 0.58,
+      "normal_detail": "Thép ống sơn tĩnh điện trắng bạc chống ăn mòn khí hậu biển"
+    },
+    {
+      "material_id": "MAT_ATC_ARCHITECTURAL_CONCRETE",
+      "surface_target": "Thân tháp Đài kiểm soát không lưu 8 tầng, trụ cầu cạn tầng 2 và nhà kỹ thuật",
+      "base_color_hex": "#E3E1DC",
+      "secondary_variation_hex": "#BEBBAE",
+      "roughness": 0.72,
+      "metallic": 0.0,
+      "normal_detail": "Bê tông cốt thép sơn trắng ngà kèm đường chỉ âm phân tầng và vạch cảnh báo đỏ – trắng trên cột antena (#D32F2F)"
+    },
+    {
+      "material_id": "MAT_APRON_PCC_CONCRETE_MARKINGS",
+      "surface_target": "Sân đỗ tàu bay bê tông xi măng (PCC), vạch dẫn lăn vàng chuẩn ICAO và mặt đường nhựa cầu cạn",
+      "base_color_hex": "#A9A8A2",
+      "secondary_variation_hex": "#45484D",
+      "roughness": 0.85,
+      "metallic": 0.0,
+      "normal_detail": "Tấm bê tông sân đỗ chia khe co giãn 5×5 m kèm vạch sơn vàng dẫn mũi tàu bay (#F2B705)"
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_summary": "Chiếu sáng cảng hàng không quốc tế 24/7: Không gian nội thất xuyên qua mặt dựng kính sảnh đi tầng 2 tỏa ánh sáng trắng ấm hiện đại, gầm mái cánh chim hải âu được đèn pha uplight tôn nổi đường lượn trắng bạc, sân đỗ rực sáng đèn pha cột cao (high-mast apron floodlights) và đỉnh tháp ATC nháy đèn cảnh báo chướng ngại vật đỏ chuẩn ICAO.",
+    "emissive_zones": [
+      {
+        "zone": "T1 & T2 Curtain Wall Concourse Interior Glow",
+        "color_hex": "#FFF2D6",
+        "color_temp_k": 3800,
+        "intensity_cd_m2": 540,
+        "pattern": "Ánh sáng xuyên suốt qua dải mặt dựng kính cao 14 m và trần sảnh đón cầu cạn tầng 2"
+      },
+      {
+        "zone": "T2 Seagull Roof Soffit Uplights",
+        "color_hex": "#E8F4FF",
+        "color_temp_k": 5000,
+        "intensity_cd_m2": 420,
+        "pattern": "Đèn pha LED từ đầu cột chữ V hắt đều lên mặt dưới đôi cánh mái hải âu"
+      },
+      {
+        "zone": "Apron High-Mast Towers & ICAO Obstruction Beacons",
+        "color_hex": "#FF3B30",
+        "color_temp_k": 2200,
+        "intensity_cd_m2": 680,
+        "pattern": "Đèn cảnh báo hàng không đỏ trên đỉnh 42 m của Đài KSKL kết hợp đèn pha sân đỗ trắng vàng (#FFE8B3) dọc 12 vị trí ống lồng"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "TERMINAL_T2_SEAGULL_ROOF_AND_HALL",
+      "local_offset_m": [
+        0.0,
+        0.0,
+        -72.0
+      ],
+      "approx_dims_lxwxh_m": [
+        165.0,
+        82.0,
+        26.8
+      ],
+      "target_tris_budget": 19000,
+      "geometry_notes": "Khối Nhà ga Quốc tế T2 đặc trưng với hệ mái đôi lượn sóng cánh chim hải âu vươn console rộng qua cầu cạn, hàng cột xiên chữ V và mặt dựng kính nghiêng; chân móng min_y = -0.75 m."
+    },
+    {
+      "part_name": "TERMINAL_T1_CURVED_VAULT_CONCOURSE",
+      "local_offset_m": [
+        12.0,
+        0.0,
+        74.0
+      ],
+      "approx_dims_lxwxh_m": [
+        145.0,
+        72.0,
+        24.5
+      ],
+      "target_tris_budget": 15000,
+      "geometry_notes": "Khối Nhà ga Quốc nội T1 nối liền hành lang phía Nam với mái cong 3 tầng giật cấp lấy sáng, sảnh kính trung tâm và mái đón canopy."
+    },
+    {
+      "part_name": "ATC_CONTROL_TOWER_42M_AND_TECH_BASE",
+      "local_offset_m": [
+        -22.0,
+        0.0,
+        4.0
+      ],
+      "approx_dims_lxwxh_m": [
+        26.0,
+        24.0,
+        42.0
+      ],
+      "target_tris_budget": 9500,
+      "geometry_notes": "Đài Kiểm soát không lưu (thân tháp 8 tầng cao 32 m, cabin kính vát góc 360°, ban công radar/quan sát và tháp ăng-ten đỏ trắng đạt đỉnh 42.0 m đặt nổi bật trong phạm vi cụm Hero)."
+    },
+    {
+      "part_name": "ELEVATED_DEPARTURE_VIADUCT_AND_RAMPS",
+      "local_offset_m": [
+        54.0,
+        0.0,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        310.0,
+        22.0,
+        8.2
+      ],
+      "target_tris_budget": 8500,
+      "geometry_notes": "Hệ cầu vượt bê tông tầng 2 (y = +6.8 m cục bộ) kèm dốc lên xuống, lan can thép và hàng cột đèn chiếu sáng mặt trước T1 – T2."
+    },
+    {
+      "part_name": "APRON_SLAB_AND_TELESCOPIC_JETBRIDGES",
+      "local_offset_m": [
+        -64.0,
+        0.0,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        310.0,
+        68.0,
+        11.5
+      ],
+      "target_tris_budget": 11000,
+      "geometry_notes": "Sân đỗ bê tông PCC kèm vạch dẫn lăn tàu bay, các cầu ống lồng (7 ống lồng T2 + 5 ống lồng T1 thu gọn đại diện đúng nhịp) và trụ đèn pha sân đỗ."
+    }
+  ],
+  "gis_satellite_verification": {
+    "parent_tile_id": "T_E01_S01",
+    "tile_dem_min_max_y_m": [
+      -0.3,
+      87.758
+    ],
+    "anchor_satellite_sample": {
+      "pixel_xy": [
+        66,
+        63
+      ],
+      "patch_mean_rgb": [
+        140,
+        134,
+        113
+      ],
+      "patch_mean_hex": "#8C8671"
+    },
+    "coord_formula_deviation_m": 0.0
+  },
+  "reference_sources": [
+    {
+      "title": "Báo Nhân Dân — Khánh thành Nhà ga quốc tế T2 Đà Nẵng (19/05/2017)",
+      "url": "https://nhandan.vn/khanh-thanh-nha-ga-quoc-te-t2-da-nang-post293219.html",
+      "verified_facts": "Nhà ga Quốc tế T2 do AHT đầu tư 3.500 tỷ đồng trên diện tích 21.000 m², tổng diện tích sàn 48.000 m², gồm 2 cao trình đi và đến riêng biệt, cầu vượt trước nhà ga, nhà kỹ thuật."
+    },
+    {
+      "title": "Nhà Đầu Tư (Nhadautu.vn) — Khởi công mở rộng Nhà ga quốc tế T2 Đà Nẵng gần 1.500 tỷ đồng (19/05/2026)",
+      "url": "https://nhadautu.vn/nha-ga-quoc-te-t2-da-nang-duoc-dau-tu-mo-rong-gan-1500-ty-dong-d105083.html",
+      "verified_facts": "Dự án mở rộng ngày 19/05/2026 bổ sung 3.600 m² nâng diện tích sử dụng lên 21.085 m², tăng quầy check-in từ 54 lên 85 quầy và tăng cửa khởi hành bằng cầu ống lồng từ 4 lên 7 cửa."
+    },
+    {
+      "title": "Thuyết minh Quy hoạch Cảng HKQT Đà Nẵng thời kỳ 2021–2030, tầm nhìn đến 2050 (ADCC / Bộ Xây dựng - BGTVT)",
+      "url": "https://cdn.thuviennhadat.vn/upload/hinh-anh-bai-viet/2026/nhom3/NTDM/Thang2/Thuyet%20minh%20QHDN%20(Theo%20QD%20222)-CHK.pdf",
+      "verified_facts": "Hai đường CHC cách nhau 213,36 m (700 ft), khoảng cách từ đường CHC 17L-35R đến đường lăn song song E là 149,352 m; Đài kiểm soát không lưu hiện hữu cách Nhà ga T1 khoảng 680 m về phía Nam, cách đường CHC 17L-35R khoảng 283 m, quy mô 8 tầng cao 32 m (46 m²/tầng)."
+    },
+    {
+      "title": "VNPAY / Vietjet Hàng không — Thông số Nhà ga T1 và Đường cất hạ cánh Cảng HKQT Đà Nẵng (12/2026)",
+      "url": "https://vnpayapp.vn/blog/san-bay-da-nang",
+      "verified_facts": "Mã IATA DAD, ICAO VVDN, cấp 4E; đường CHC 17L/35R dài 3.500 m và 17R/35L dài 3.048 m; Nhà ga Quốc nội T1 diện tích sàn 36.600 m² (3 tầng nổi + 1 tầng hầm, 5 ống lồng)."
+    }
+  ]
+}

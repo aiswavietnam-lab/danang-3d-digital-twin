@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_04_HERITAGE_AVIATION_PORT",
+  "worker_id": "dn_loop_02_7f4a",
+  "account": "phiet.gemini@gmail.com",
+  "landmark_id": "cang_tien_sa_hai_dang_son_tra",
+  "official_name": "Cảng Nước Sâu Tiên Sa (Cầu Cảng Container – Tàu Khách & Đê Chắn Sóng 450 m) & Hải Đăng Tiên Sa – Cung Đường Sơn Trà",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_N00",
+  "address": "Số 01 Yết Kiêu, Phường Thọ Quang, Quận Sơn Trà, TP. Đà Nẵng (Cảng Tiên Sa & Trạm Hải đăng Tiên Sa – Bán đảo Sơn Trà)",
+  "architects_and_history": {
+    "tien_sa_deepwater_port": "Khu bến cảng nước sâu chủ lực của Công ty Cổ phần Cảng Đà Nẵng (lịch sử hình thành hơn 120 năm từ năm 1901), nằm kín gió ở sườn Tây bán đảo Sơn Trà hướng ra Vịnh Đà Nẵng, sở hữu đê chắn sóng dài 450 m và tổng chiều dài cầu bến 1.700 m (1,7 km), năng lực thông qua 12 triệu tấn/năm, đón tàu container đến 50.000 DWT và tàu du lịch quốc tế 170.000 GT (LOA 348 m).",
+    "tien_sa_lighthouse": "Trạm Hải đăng Tiên Sa (Hải đăng Sơn Trà) do người Pháp xây dựng năm 1902 trên sườn núi Hòn Sơn Trà ở độ cao khoảng 223.0 m so với mực nước biển — một trong những ngọn hải đăng cổ nhất Việt Nam, tháp đèn cao 15.6 m, rộng trung bình 2.7 m."
+  },
+  "wgs84": {
+    "lat": 16.1215,
+    "lon": 108.25,
+    "sub_anchors": {
+      "contract_sontra_ridge_anchor": {
+        "lat": 16.1215,
+        "lon": 108.25,
+        "gltf_xz": [
+          10695.08,
+          -1836.85
+        ]
+      },
+      "cang_tien_sa_jetties_ts1_ts2": {
+        "lat": 16.1226,
+        "lon": 108.2155,
+        "gltf_xz": [
+          7005.27,
+          -1959.31
+        ]
+      },
+      "de_chan_song_tien_sa_450m": {
+        "lat": 16.1252,
+        "lon": 108.2118,
+        "gltf_xz": [
+          6609.56,
+          -2248.77
+        ]
+      },
+      "hai_dang_tien_sa_1902": {
+        "lat": 16.1394,
+        "lon": 108.321,
+        "gltf_xz": [
+          18288.58,
+          -3829.72
+        ]
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 10695.08,
+    "y": 337.65,
+    "z": -1836.85,
+    "ground_y": 337.65,
+    "tile_id": "T_E01_N00",
+    "cutout_radius_m": 140.0,
+    "local_origin_rule": "LƯU Ý QUAN TRỌNG VỀ TỌA ĐỘ NEO HỢP ĐỒNG: Trong LANDMARKS_MASTER_REGISTRY.json & TASK_BOARD.json, mốc neo của cang_tien_sa_hai_dang_son_tra được khóa tại (10695.08, 337.65, -1836.85) trên sườn Tây Bắc bán đảo Sơn Trà (cao độ DEM ground_y = +337.65 m). Do đó mô hình GLB của HERO_1TO1_CANG_TIEN_SA_HAI_DANG_SON_TRA BẮT BUỘC đặt Local Origin (0,0,0) khớp mốc neo (10695.08, 337.65, -1836.85) với đế móng taluy đá granite cắm âm min_y ∈ [-1.0, 0.0] m trong phạm vi span_m = [260.0, 140.0] m (cutout_radius_m = 140.0 m), tổ hợp hóa Hải đăng Tiên Sa 15.6 m + đài quan sát đèo Sơn Trà và cụm mô-đun cầu cảng Tiên Sa – cần trục STS cao 28.0 m theo đúng yêu cầu brief của task; đồng thời giữ nguyên bảng sub_anchors thực địa (Cầu bến Tiên Sa tại x=7005.27, z=-1959.31, y=2.8m; Hải đăng Tiên Sa tại x=18288.58, z=-3829.72, y=223.0m) cho tích hợp GIS mở rộng."
+  },
+  "orientation_and_rotation": {
+    "tien_sa_jetty_pier_azimuth_deg": 242.0,
+    "breakwater_450m_azimuth_deg": 205.0,
+    "sontra_ridge_road_azimuth_deg": 115.0,
+    "main_hero_bearing_deg": 242.0,
+    "rotation_gltf_y_rad": 2.059489,
+    "orientation_notes": "Hai cầu cảng nhô Tiên Sa (TS1A/1B và TS2A/2B) vươn từ chân núi Sơn Trà ra Vịnh Đà Nẵng theo hướng Tây – Tây Nam (bearing 242.0°), được che chắn ở phía Bắc – Tây Bắc bởi đê chắn sóng đá hộc tetrapod dài 450.0 m; cung đường Yết Kiêu – Sơn Trà leo dọc sườn núi hướng Đông – Đông Nam nối lên Đỉnh Bàn Cờ và Hải đăng Tiên Sa hướng ra Biển Đông."
+  },
+  "dimensions_real_m": {
+    "hero_bounding_span_x_m": 260.0,
+    "hero_bounding_span_z_m": 140.0,
+    "span_m": [
+      260.0,
+      140.0
+    ],
+    "max_structural_height_m": 28.0,
+    "cang_tien_sa_port_infrastructure": {
+      "navigation_channel_length_m": 6800.0,
+      "navigation_channel_bottom_width_m": 110.0,
+      "navigation_channel_depth_m": -11.0,
+      "breakwater_length_m": 450.0,
+      "total_berths_cumulative_length_m": 1700.0,
+      "pier_1_ts1a_ts1b_length_x_width_m": [
+        210.0,
+        28.0
+      ],
+      "pier_2_ts2a_ts2b_length_x_width_m": [
+        185.0,
+        28.0
+      ],
+      "container_berth_5_length_m": 225.0,
+      "container_berth_5_max_ship_loa_m": 335.0,
+      "max_cruise_ship_loa_m": 348.0,
+      "total_yard_area_ha": 18.0,
+      "container_yard_area_m2": 83309.0,
+      "sts_quay_gantry_crane_height_m": 28.0,
+      "sts_boom_outreach_m": 38.0,
+      "rtg_yard_crane_lxwxh_m": [
+        26.0,
+        11.5,
+        21.0
+      ]
+    },
+    "hai_dang_tien_sa_and_sontra_lookout": {
+      "lighthouse_site_elevation_msl_m": 223.0,
+      "cylindrical_tower_height_m": 15.6,
+      "tower_average_width_m": 2.7,
+      "lantern_gallery_diameter_m": 3.4,
+      "french_keeper_station_lxwxh_m": [
+        18.5,
+        11.0,
+        6.2
+      ]
+    }
+  },
+  "elevation_profile_m": {
+    "channel_dredged_seabed_y_m": -11.0,
+    "bay_water_plane_y_m": 0.05,
+    "tien_sa_quay_deck_y_m": 3.2,
+    "hai_dang_tien_sa_real_msl_m": 223.0,
+    "contract_dem_anchor_y_m": 337.65
+  },
+  "stories_or_spans": {
+    "tien_sa_berths": "Tổng cộng 1.700 m cầu bến gồm 2 cầu nhô đôi (TS1A/TS1B dài 210 m sâu -10..-11 m; TS2A/TS2B dài 185 m sâu -10..-11 m) và hệ bến liền bờ container Bến 5 (225 m sâu -12 m) + Bến 7A (93 m), bảo vệ bởi đê chắn sóng dài 450 m.",
+    "port_cranes_and_stacks": "Hệ giàn cẩu bờ STS (Ship-to-Shore Quay Cranes) cao 28.0 m, cẩu khung bánh lốp RTG cao 21.0 m và các lô container 20ft/40ft xếp 3–4 tầng.",
+    "hai_dang_tien_sa": "Tháp hải đăng hình trụ tròn bằng gạch đá Pháp năm 1902 cao 15.6 m (thân + sàn lan can + lồng đèn kính chóp vòm) gắn liền nhà trạm đèn biển 1 tầng mái ngói."
+  },
+  "materials_palette": [
+    {
+      "material_id": "MAT_MARINE_QUAY_CONCRETE_TETRAPOD",
+      "surface_target": "Mặt cầu cảng Tiên Sa, cọc bê tông dự ứng lực, kè chắn sóng 450 m và tường chắn taluy đường đèo Sơn Trà",
+      "base_color_hex": "#9C9E9B",
+      "secondary_variation_hex": "#6E7270",
+      "roughness": 0.86,
+      "metallic": 0.0,
+      "normal_detail": "Bê tông hàng hải xám muối tiêu, khối chắn sóng tetrapod và vệt hà bám sẫm màu ở chân mép nước"
+    },
+    {
+      "material_id": "MAT_STS_GANTRY_CRANE_SAFETY_BLUE_YELLOW",
+      "surface_target": "Dàn cần trục giàn cầu bến STS (28 m) và cẩu khung bãi container RTG",
+      "base_color_hex": "#1E5B94",
+      "secondary_variation_hex": "#E5A922",
+      "roughness": 0.42,
+      "metallic": 0.68,
+      "normal_detail": "Kết cấu thép hộp sơn xanh dương công nghiệp Cảng Đà Nẵng phối dầm cảnh báo vàng – đỏ trắng"
+    },
+    {
+      "material_id": "MAT_ISO_SHIPPING_CONTAINERS_MULTI",
+      "surface_target": "Các dãy container hàng hải 20ft/40ft xếp tầng trên bãi hậu phương",
+      "base_color_hex": "#B8432E",
+      "secondary_variation_hex": "#2A6F97",
+      "roughness": 0.54,
+      "metallic": 0.45,
+      "normal_detail": "Vách tôn sóng đứng container hàng hải đa sắc (đỏ nâu, xanh lam, xanh lá) có gân cửa khoá thép"
+    },
+    {
+      "material_id": "MAT_LIGHTHOUSE_WHITE_MASONRY_OCHRE",
+      "surface_target": "Tháp Hải đăng Tiên Sa cao 15.6 m và nhà trạm quản lý đèn biển Pháp 1902",
+      "base_color_hex": "#F4F5F2",
+      "secondary_variation_hex": "#E6C77B",
+      "roughness": 0.68,
+      "metallic": 0.0,
+      "normal_detail": "Thân tháp hải đăng trát vữa trắng tinh khôi nổi bật trước nền rừng xanh Sơn Trà, nhà trạm vàng Pháp mái ngói đỏ (#A63E2E)"
+    },
+    {
+      "material_id": "MAT_SONTRA_GRANITE_FOREST_SLOPE",
+      "surface_target": "Nền sườn núi đá granite và thảm rừng nhiệt đới Sơn Trà dọc cung đường nối Cảng Tiên Sa – Đỉnh Bàn Cờ",
+      "base_color_hex": "#2E5333",
+      "secondary_variation_hex": "#7E786D",
+      "roughness": 0.88,
+      "metallic": 0.0,
+      "normal_detail": "Đá granite xám vàng phong hóa và tán cây rừng tự nhiên Sơn Trà (khớp màu vệ tinh #3A5135)"
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_summary": "Chiếu sáng hàng hải đặc trưng Vịnh Đà Nẵng: Hải đăng Tiên Sa phát luồng chớp dẫn đường hàng hải trắng rực trên cao độ 223 m, bãi container và cầu cảng Tiên Sa sáng rực dưới dàn đèn pha cột cao (high-mast sodium/LED), cần trục STS gắn đèn cảnh báo đỏ trên đỉnh cần, trong khi đoạn đường rừng Sơn Trà giữ ánh sáng vàng ấm thấp bảo vệ sinh cảnh Voọc chà vá.",
+    "emissive_zones": [
+      {
+        "zone": "Tien Sa Lighthouse 15.6m Fresnel Lantern Beacon",
+        "color_hex": "#FFFFFF",
+        "color_temp_k": 5600,
+        "intensity_cd_m2": 850,
+        "pattern": "Tâm đèn hải đăng chớp sáng trắng định kỳ dẫn luồng tàu vào Vịnh Đà Nẵng"
+      },
+      {
+        "zone": "Container Terminal High-Mast & STS Boom Floodlights",
+        "color_hex": "#FFD685",
+        "color_temp_k": 3200,
+        "intensity_cd_m2": 560,
+        "pattern": "Cột đèn pha bãi container và dàn đèn dưới dầm vươn cần trục giàn STS chiếu thẳng xuống mặt bến"
+      },
+      {
+        "zone": "Breakwater Navigation Headlight & Crane Obstruction Lights",
+        "color_hex": "#FF3B30",
+        "color_temp_k": 2200,
+        "intensity_cd_m2": 600,
+        "pattern": "Đèn tiêu hàng hải đầu đê chắn sóng 450 m và đèn đỏ đỉnh khung cẩu STS 28 m"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "SONTRA_TERRACED_BASE_AND_SCENIC_ROAD_DECK",
+      "local_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        256.0,
+        136.0,
+        14.0
+      ],
+      "target_tris_budget": 12000,
+      "geometry_notes": "Nền địa hình giật cấp sườn Sơn Trà – bến cảng với chân taluy đá granite cắm âm min_y = -0.95 m khớp mốc neo hợp đồng (10695.08, 337.65, -1836.85), bao gồm đoạn cung đường uốn lượn có hộ lan tôn sóng hướng lên Đỉnh Bàn Cờ."
+    },
+    {
+      "part_name": "TIEN_SA_DEEPWATER_QUAY_AND_JETTY_PIERS",
+      "local_offset_m": [
+        -48.0,
+        0.2,
+        18.0
+      ],
+      "approx_dims_lxwxh_m": [
+        155.0,
+        68.0,
+        4.5
+      ],
+      "target_tris_budget": 10500,
+      "geometry_notes": "Tổ hợp cầu cảng nhô đôi đại diện TS1/TS2, hệ cọc ống bê tông, bích neo tàu (bollards), đệm va cao su và đoạn kè đê chắn sóng tetrapod."
+    },
+    {
+      "part_name": "STS_QUAY_GANTRY_CRANES_28M_PAIR",
+      "local_offset_m": [
+        -52.0,
+        3.2,
+        12.0
+      ],
+      "approx_dims_lxwxh_m": [
+        62.0,
+        48.0,
+        28.0
+      ],
+      "target_tris_budget": 14500,
+      "geometry_notes": "Cặp cần trục giàn cầu bến STS (Ship-to-Shore) cao 28.0 m với khung chân cổng chạy ray, cần vươn 38 m, buồng lái cẩu và hệ cáp tời."
+    },
+    {
+      "part_name": "CONTAINER_YARD_STACKS_AND_RTG_CRANE",
+      "local_offset_m": [
+        18.0,
+        3.2,
+        24.0
+      ],
+      "approx_dims_lxwxh_m": [
+        86.0,
+        52.0,
+        21.0
+      ],
+      "target_tris_budget": 9500,
+      "geometry_notes": "Bãi container hậu phương xếp 3 tầng gộp mesh tối ưu draw call kèm 01 cẩu khung bánh lốp RTG và 4 cột đèn pha high-mast."
+    },
+    {
+      "part_name": "HAI_DANG_TIEN_SA_1902_TOWER_AND_STATION",
+      "local_offset_m": [
+        76.0,
+        6.5,
+        -32.0
+      ],
+      "approx_dims_lxwxh_m": [
+        32.0,
+        24.0,
+        16.5
+      ],
+      "target_tris_budget": 9000,
+      "geometry_notes": "Trạm Hải đăng Tiên Sa kiến trúc Pháp 1902 đặt trên mỏm cao phía Đông Bắc tổ hợp: tháp đèn trụ tròn trắng cao 15.6 m (đường kính ~2.7 m), lan can sắt, lồng đèn kính chóp vòm và nhà trạm mái ngói."
+    }
+  ],
+  "gis_satellite_verification": {
+    "parent_tile_id": "T_E01_N00",
+    "tile_dem_min_max_y_m": [
+      -0.3,
+      682.268
+    ],
+    "contract_anchor_satellite_sample": {
+      "pixel_xy": [
+        583,
+        323
+      ],
+      "patch_mean_rgb": [
+        58,
+        81,
+        53
+      ],
+      "patch_mean_hex": "#3A5135"
+    },
+    "tien_sa_wharf_satellite_sample": {
+      "pixel_xy": [
+        205,
+        311
+      ],
+      "patch_mean_rgb": [
+        44,
+        74,
+        75
+      ],
+      "patch_mean_hex": "#2C4A4B"
+    },
+    "coord_formula_deviation_m": 0.0
+  },
+  "reference_sources": [
+    {
+      "title": "Công ty Cổ phần Cảng Đà Nẵng (Da Nang Port Official) — Thông số kỹ thuật Cầu bến & Luồng Tiên Sa",
+      "url": "https://danangport.com/cau-ben/",
+      "verified_facts": "Luồng Tiên Sa dài 6,8 km, rộng đáy 110 m, cao độ đáy -11,0 m; đê chắn sóng dài 450 m; tổng chiều dài bến 1,7 km (TS1A 210 m -11 m, TS1B 210 m -10 m, TS2A 185 m -10 m, TS2B 185 m -11 m); năng lực 12 triệu tấn/năm, tàu container 50.000 DWT, tàu khách 170.000 GT (LOA 348 m)."
+    },
+    {
+      "title": "Cổng Thông tin Du lịch TP. Đà Nẵng (Danang Fantasticity) — Bán đảo Sơn Trà, Cảng Tiên Sa & Hải đăng Tiên Sa",
+      "url": "https://danangfantasticity.com/di-san-canh-quan/ban-dao-son-tra",
+      "verified_facts": "Cảng Tiên Sa là cảng nước sâu đón tàu du lịch quốc tế lớn; Hải đăng Sơn Trà (Hải đăng Tiên Sa) tọa lạc trên đỉnh Hòn Sơn Trà ở độ cao khoảng 223 m so với mặt nước biển."
+    },
+    {
+      "title": "VietSense Travel & Hitour — Năm xây dựng và kích thước Hải đăng Tiên Sa (1902)",
+      "url": "https://vietsensetravel.com/diem-tham-quan-da-nang-n.html",
+      "verified_facts": "Hải đăng Tiên Sa trên núi Sơn Trà cao 223 m so với mực nước biển, được người Pháp xây dựng năm 1902; tháp hải đăng cao 15,6 m, rộng trung bình 2,7 m."
+    }
+  ]
+}

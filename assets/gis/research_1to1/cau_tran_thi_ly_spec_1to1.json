@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_01_BRIDGES_WATERFRONT",
+  "worker_id": "dn_loop_01_a4f9",
+  "generated_at_utc": "2026-12-10T01:41:00Z",
+  "landmark_id": "cau_tran_thi_ly",
+  "official_name": "Cầu Trần Thị Lý (Cầu dây văng 3 mặt phẳng cánh buồm tháp nghiêng 145m vượt Sông Hàn)",
+  "category": "bridges",
+  "tile_id": "T_E01_S01",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+  "downstream_hero_task_id": "HERO_1TO1_CAU_TRAN_THI_LY",
+  "wgs84": {
+    "lat": 16.0503,
+    "lon": 108.2286,
+    "wikipedia_ref_lat": 16.0503,
+    "wikipedia_ref_lon": 108.2294,
+    "osm_nominatim_ref_lat": 16.050225,
+    "osm_nominatim_ref_lon": 108.230016,
+    "datum": "WGS84",
+    "anchor_description": "Tâm Cầu Trần Thị Lý trên Sông Hàn (nằm song song cách cầu Nguyễn Văn Trỗi ~20–25m về phía thượng lưu), nối nút Duy Tân – 2 Tháng 9 (Hải Châu) với Nguyễn Văn Thoại – Ngô Quyền (Sơn Trà / Ngũ Hành Sơn)"
+  },
+  "world_anchor_gltf": {
+    "x": 8406.33,
+    "y": 0.05,
+    "ground_y": 0.05,
+    "z": 6088.34,
+    "tile_id": "T_E01_S01",
+    "cutout_radius_m": 370.0,
+    "local_origin_rule": "Local Origin (0,0,0) tại mặt nước Sông Hàn y=+0.05m dưới tâm cầu; bệ cọc trụ S5 và các trụ dẫn cắm âm min_y trong [-1.0, 0.0] m (-0.60m đến -0.90m)"
+  },
+  "dimensions_real_m": {
+    "length_total_as_built_m": 731.0,
+    "registry_span_m": [
+      731.0,
+      35.5
+    ],
+    "width_total_m": 35.5,
+    "carriageway_6_lanes_width_m": 22.5,
+    "lane_width_each_m": 3.75,
+    "central_cable_median_width_m": 5.0,
+    "pedestrian_walkway_each_m": 3.0,
+    "pedestrian_walkway_total_m": 6.0,
+    "edge_barrier_and_railing_total_m": 2.0,
+    "height_max_pylon_m": 145.0,
+    "pylon_tilt_angle_west_deg": 12.0,
+    "main_cable_stayed_span_m": 230.0,
+    "stay_cable_length_range_m": [
+      100.0,
+      280.0
+    ],
+    "deck_crown_elevation_m": 11.5,
+    "navigable_vertical_clearance_m": 7.0,
+    "navigable_horizontal_clearance_m": 50.0,
+    "road_underpass_clearance_m": 4.75,
+    "box_girder_web_thickness_m": 0.2,
+    "bored_pile_diameter_m": 1.5,
+    "spherical_pot_bearing_capacity_tons": 25000.0
+  },
+  "stories_or_spans": {
+    "structural_type": "Cầu dây văng 3 mặt phẳng dây không đối xứng với trụ tháp đơn BTCT tiết diện chữ V cao +145m nghiêng 12° về phía Tây, liên kết cứng với dầm hộp BTCT dự ứng lực tựa trên gối chỏm cầu chịu tải 25.000 tấn tại trụ S5",
+    "total_spans": 12,
+    "span_arrangement_detail": "12 nhịp liên tục từ mố S1 đến mố S13 theo sơ đồ: 4×50m (nhịp dẫn Tây S1–S5) + 230m (nhịp chính dây văng S5–S6) + 45m (S6–S7) + 4×50m (S7–S11) + 30m + 26m (S11–S13) = 731,0m",
+    "cable_planes_detail": "3 mặt phẳng cáp tạo dáng cánh buồm căng gió hướng Biển Đông: 1 mặt phẳng cáp phía Đông gồm 33 bó cáp neo vào dải phân cách giữa 5,0m của nhịp chính 230m + 2 mặt phẳng cáp lưng phía Tây gồm 30 bó cáp xoắn không gian rẽ đôi xuống 2 mố neo bên bờ Tây",
+    "traffic_lanes": "6 làn xe cơ giới tốc độ thiết kế 60 km/h (6 × 3,75m) + dải phân cách neo cáp 5,0m + 2 hành lang đi bộ ngắm cảnh rộng 3,0m mỗi bên; bên trong tháp 145m tích hợp thang máy nghiêng và sàn vọng cảnh",
+    "designer_and_contractor": "Thiết kế: WSP Finland (Phần Lan); Thi công: CIENCO 1, VSL Việt Nam & TEDI Large Bridge-Tunnel",
+    "construction_timeline": "Khởi công 04/2009 (gói chính 22/04/2010), khánh thành 29/03/2013 cùng ngày với Cầu Rồng (tổng mức đầu tư 1.709 tỷ VNĐ)"
+  },
+  "orientation": {
+    "start_wgs84": {
+      "lat": 16.04992,
+      "lon": 108.2252
+    },
+    "end_wgs84": {
+      "lat": 16.05068,
+      "lon": 108.232
+    },
+    "start_gltf_xz": [
+      8042.7,
+      6130.63
+    ],
+    "end_gltf_xz": [
+      8769.96,
+      6046.05
+    ],
+    "bearing_deg_clockwise_from_north": 83.37,
+    "gltf_rotation_y_rad": 0.11578,
+    "planar_chord_m": 732.16
+  },
+  "abutment_endpoints_1to1": {
+    "west_hai_chau_abutment": {
+      "name": "Mố Tây S1 Cầu Trần Thị Lý (Nút giao khác mức hầm chui Duy Tân – 2 Tháng 9, Hải Châu)",
+      "wgs84": {
+        "lat": 16.04992,
+        "lon": 108.2252
+      },
+      "gltf_xyz": {
+        "x": 8042.7,
+        "y": 5.5,
+        "z": 6130.63
+      },
+      "tile_id": "T_E01_S01"
+    },
+    "east_son_tra_nhs_abutment": {
+      "name": "Mố Đông S13 Cầu Trần Thị Lý (Nút giao vòng xoay Nguyễn Văn Thoại – Ngô Quyền, giáp Sơn Trà & Ngũ Hành Sơn)",
+      "wgs84": {
+        "lat": 16.05068,
+        "lon": 108.232
+      },
+      "gltf_xyz": {
+        "x": 8769.96,
+        "y": 5.4,
+        "z": 6046.05
+      },
+      "tile_id": "T_E01_S01"
+    }
+  },
+  "satellite_gis_verification": {
+    "parent_gis_tile": "T_E01_S01",
+    "river_channel_width_ew_m": 654.3,
+    "parallel_heritage_bridge_offset_north_m": 22.0,
+    "parallel_heritage_bridge_name": "Cầu Nguyễn Văn Trỗi (cầu dàn thép Poni đi bộ nằm song song phía hạ lưu Bắc)",
+    "anchor_matches_registry_0m": true,
+    "computed_wgs84_bearing_deg": 83.37,
+    "hero_glb_status": "HERO_1TO1_CAU_TRAN_THI_LY đã dựng v1 (27.262 tris, 9 draw calls, 1.504 MB); hồ sơ này chuẩn hóa kích thước thật phục vụ QA và Pha 2 v2"
+  },
+  "materials_palette": [
+    {
+      "part": "inclined_v_pylon_white_concrete",
+      "material_name": "Bê tông cốt thép cường độ cao tháp nghiêng chữ V 145m sơn bảo vệ trắng ngà mịn",
+      "base_color_hex": "#ECEFF4",
+      "roughness": 0.62,
+      "metallic": 0.04
+    },
+    {
+      "part": "hdpe_stay_cables_crimson_red",
+      "material_name": "Ống bọc cáp dây văng VSL HDPE xoắn khí động học màu đỏ cam cánh buồm đặc trưng",
+      "base_color_hex": "#D83428",
+      "roughness": 0.36,
+      "metallic": 0.15
+    },
+    {
+      "part": "stainless_cable_dampers_and_railings",
+      "material_name": "Ống giảm chấn chân cáp thép không gỉ và lan can inox chắn gió lối bộ hành",
+      "base_color_hex": "#C9D1D9",
+      "roughness": 0.24,
+      "metallic": 0.9
+    },
+    {
+      "part": "prestressed_aerodynamic_box_girder",
+      "material_name": "Dầm hộp BTCT dự ứng lực vát cạnh khí động học xám sáng",
+      "base_color_hex": "#D4D9E0",
+      "roughness": 0.72,
+      "metallic": 0.03
+    },
+    {
+      "part": "asphalt_6lane_deck",
+      "material_name": "Mặt đường bê tông nhựa chặt 6 làn xe cơ giới và vạch sơn nhiệt dẻo",
+      "base_color_hex": "#30343A",
+      "roughness": 0.83,
+      "metallic": 0.02
+    },
+    {
+      "part": "observation_deck_glass_elevator",
+      "material_name": "Kính cường lực sẫm màu buồng thang máy nghiêng và sàn vọng cảnh đỉnh tháp +145m",
+      "base_color_hex": "#284B63",
+      "roughness": 0.16,
+      "metallic": 0.65
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_character": "Chiếu sáng mỹ thuật cánh buồm 3 chiều bằng đèn pha LED RGB đổi màu quét dọc tháp nghiêng 145m và 3 mặt phẳng dây văng (tông Đỏ Cánh Buồm / Tím Lam / Xanh Lục Bảo), kết hợp 2 hàng đèn đường LED ấm trên dải phân cách",
+    "sail_cables_and_pylon_rgb_flood": {
+      "primary_sail_red_magenta_hex": "#FF2E63",
+      "secondary_cyan_blue_hex": "#08D9D6",
+      "pylon_crown_beacon_red_hex": "#FF1744",
+      "emissive_intensity": 4.8
+    },
+    "observation_gallery_glow": {
+      "elevation_m": 128.0,
+      "emissive_hex": "#FFF3C4",
+      "emissive_intensity": 3.4
+    },
+    "median_double_arm_streetlamps": {
+      "pole_count": 36,
+      "pole_height_above_deck_m": 10.5,
+      "pole_spacing_m": 20.0,
+      "color_temp_k": 3200,
+      "emissive_hex": "#FFD180",
+      "emissive_intensity": 3.8
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "PYLON_INCLINED_145M_AND_OBSERVATION_DECK",
+      "description": "Trụ tháp đơn BTCT tiết diện chữ V thuôn dần lên cao +145.0m nghiêng 12° về phía Tây, tích hợp buồng thang máy kính, sàn vọng cảnh và gối cầu chỏm cầu tại trụ oval S5",
+      "recommended_tris": [
+        7000,
+        18000
+      ]
+    },
+    {
+      "mesh_name": "STAY_CABLES_3PLANE_SAIL_63STRANDS",
+      "description": "Hệ cáp văng 3 mặt phẳng bất đối xứng (33 cáp mặt phẳng giữa phía Đông + 30 cáp xoắn 2 mặt phẳng lưng phía Tây) kèm ống giảm chấn inox",
+      "recommended_tris": [
+        8000,
+        22000
+      ]
+    },
+    {
+      "mesh_name": "BOX_GIRDER_DECK_731M_6LANES",
+      "description": "Dầm hộp BTCT dự ứng lực liên tục dài 731.0m rộng 35.5m, mặt đường 6 làn xe, dải phân cách giữa 5.0m và 2 lề bộ hành 3.0m",
+      "recommended_tris": [
+        6000,
+        14000
+      ]
+    },
+    {
+      "mesh_name": "APPROACH_PIERS_S1_TO_S13_AND_ANCHORAGES",
+      "description": "11 trụ cầu bê tông thân loe, 2 mố neo cáp lưng phía Tây và mố cầu hai bờ cắm âm xuống min_y = -0.60m..-0.90m",
+      "recommended_tris": [
+        5000,
+        12000
+      ]
+    },
+    {
+      "mesh_name": "RAILINGS_STREETLAMP_POLES_AND_LED_STRIPS",
+      "description": "Lan can inox hai bên cầu, 36 cột đèn tay đôi dọc dải phân cách và dải đèn LED hắt cánh buồm",
+      "recommended_tris": [
+        4000,
+        10000
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Wikipedia tiếng Việt – Cầu Trần Thị Lý (dài 731m, rộng 35,5m, tháp chữ V cao 145m nghiêng 12°, sơ đồ nhịp 4×50+230+45+4×50+30+26m, WSP Finland)",
+      "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Tr%E1%BA%A7n_Th%E1%BB%8B_L%C3%BD"
+    },
+    {
+      "title": "Viện Khoa học và Công nghệ GTVT (ITST) – Độc đáo cầu dây văng ba mặt phẳng (33 dây nhịp chính, 30 dây nhịp dẫn dài 100–280m, cọc khoan nhồi D=1,5m)",
+      "url": "https://itst.gov.vn/thanh-tuu-khcn-moi/doc-dao-cau-day-vang-ba-mat-phang/"
+    },
+    {
+      "title": "Cổng thông tin Du lịch Đà Nẵng (Danang Fantasticity) – Mặt cắt ngang Cầu Trần Thị Lý (6 làn × 3,75m, dải phân cách 5,0m, 2 lề đi bộ 3,0m, gối chỏm cầu 25.000 tấn)",
+      "url": "https://danangfantasticity.com/vi/cac-cay-cau/cau-tran-thi-ly"
+    },
+    {
+      "title": "Tour Trips – Tổng hợp thông số kỹ thuật, tọa độ OSM (16.050225, 108.230016) và chiếu sáng đêm Cầu Trần Thị Lý",
+      "url": "https://tourtrips.org/blogs/local/cau-tran-thi-ly-da-nang"
+    }
+  ]
+}

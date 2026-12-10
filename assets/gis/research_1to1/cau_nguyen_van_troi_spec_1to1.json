@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "DATA_06_LIENCHIEU_HOAXUAN_HERITAGE",
+  "worker_id": "dn_loop_02_c9e2",
+  "generated_at_utc": "2026-12-10T03:30:00Z",
+  "landmark_id": "cau_nguyen_van_troi",
+  "official_name": "Cầu Nguyễn Văn Trỗi (Cầu đi bộ giàn thép Poni Sông Hàn)",
+  "category": "bridges",
+  "tile_id": "T_E01_S01",
+  "wgs84": {
+    "lat": 16.0518,
+    "lon": 108.2286,
+    "west_abutment_latlon": [
+      16.0521,
+      108.2262
+    ],
+    "east_abutment_latlon": [
+      16.0515,
+      108.231
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 8406.33,
+    "ground_y": 0.05,
+    "z": 5921.4,
+    "tile_id": "T_E01_S01",
+    "bearing_deg": 96.5,
+    "cutout_radius_m": 260.0,
+    "coord_formula_error_m": 0.0
+  },
+  "dimensions_real_m": {
+    "total_length_m": 513.8,
+    "deck_width_total_m": 10.5,
+    "carriageway_walkway_width_m": 8.5,
+    "total_height_above_water_m": 18.0,
+    "deck_clearance_above_water_m": 6.5,
+    "truss_arch_rise_m": 11.5,
+    "typical_span_length_m": 36.7,
+    "vertical_lift_span_length_m": 36.45,
+    "vertical_lift_stroke_m": 3.6,
+    "pier_count": 13,
+    "pier_width_m": 2.4,
+    "pier_depth_m": 11.2,
+    "registry_span_m": [
+      513.8,
+      10.5
+    ]
+  },
+  "stories_or_spans": {
+    "span_count": 14,
+    "structural_system": "14 nhịp vòm giàn thép Poni (Pony steel truss arch) đặt trên trụ bê tông cốt thép; 01 nhịp thông thuyền nâng thẳng đứng dài 36.45 m sử dụng 4 kích thủy lực 100 tấn (cải tạo 2015).",
+    "year_completed": 1965,
+    "contractor": "RMK (USA)",
+    "pedestrian_conversion_date": "2013-03-29",
+    "night_tourism_launch_date": "2024-05-31",
+    "amenities": "Cầu đi bộ duy nhất bắc qua sông Hàn, 5 quầy dịch vụ du lịch công viên bờ Đông, tiểu cảnh ngắm cảnh & lan can bảo vệ."
+  },
+  "materials_palette": {
+    "poni_steel_truss_yellow": {
+      "hex": "#F2B705",
+      "metallic": 0.72,
+      "roughness": 0.36,
+      "note": "Sơn vàng rực đặc trưng trên giàn thép Poni"
+    },
+    "truss_rivet_gusset_dark_yellow": {
+      "hex": "#C99404",
+      "metallic": 0.78,
+      "roughness": 0.42,
+      "note": "Bản mã liên kết đinh tán & khớp gối"
+    },
+    "pedestrian_steel_asphalt_deck": {
+      "hex": "#5C6268",
+      "metallic": 0.12,
+      "roughness": 0.78,
+      "note": "Mặt cầu bản thép phủ lớp đi bộ chống trượt xám"
+    },
+    "concrete_piers_weathered": {
+      "hex": "#7D7F7B",
+      "metallic": 0.0,
+      "roughness": 0.88,
+      "note": "Trụ cầu bê tông cốt thép có vệt thủy triều rêu chân trụ"
+    },
+    "safety_railing_dark_steel": {
+      "hex": "#2F353B",
+      "metallic": 0.65,
+      "roughness": 0.45,
+      "note": "Lan can thép sơn ghi đậm & trụ đèn trang trí"
+    },
+    "timber_planter_accent": {
+      "hex": "#8B5E3C",
+      "metallic": 0.0,
+      "roughness": 0.72,
+      "note": "Ghế gỗ & bồn tiểu cảnh đi bộ chỉnh trang 2024"
+    }
+  },
+  "night_lighting_spec": {
+    "enabled": true,
+    "schedule_local": "18:30-23:00",
+    "primary_emissive_hex": "#FFB732",
+    "accent_emissive_hex": "#FFF0C2",
+    "color_temp_k": 2800,
+    "fixture_layout": "Đèn pha LED rọi hắt vàng ấm dọc 14 vòm giàn thép Poni, dải đèn dây LED nhấn đường cong thanh thượng, và cột đèn đi bộ 2 bên lan can cách nhau 18 m.",
+    "water_reflection_intensity": 0.85
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "NVT_Deck_Main_14Spans",
+      "role": "Bản mặt cầu đi bộ 513.8 m × 10.5 m độ dày 0.65 m",
+      "approx_tris": 4200,
+      "material_key": "pedestrian_steel_asphalt_deck"
+    },
+    {
+      "part_name": "NVT_Poni_Truss_Arches_14",
+      "role": "14 nhịp vòm giàn thép Poni đôi 2 bên mép cầu (thanh thượng cong parabol, thanh đứng, thanh xiên chéo chữ X)",
+      "approx_tris": 28000,
+      "material_key": "poni_steel_truss_yellow"
+    },
+    {
+      "part_name": "NVT_Lift_Span_Hydraulic_Tower",
+      "role": "Nhịp thông thuyền nâng thẳng đứng 36.45 m kèm 4 cụm trụ kích thủy lực 100 tấn",
+      "approx_tris": 4800,
+      "material_key": "truss_rivet_gusset_dark_yellow"
+    },
+    {
+      "part_name": "NVT_Concrete_Piers_Abutments",
+      "role": "13 trụ sông bê tông mũi rẽ nước + 2 mố cầu bờ Tây (Duy Tân) & bờ Đông (Chương Dương), kéo sâu min_y=-2.5 m xuống lòng sông",
+      "approx_tris": 6200,
+      "material_key": "concrete_piers_weathered"
+    },
+    {
+      "part_name": "NVT_Railings_Lamps_Kiosks",
+      "role": "Lan can đi bộ 2 bên, cột đèn LED đêm, ghế gỗ & tiểu cảnh công viên đầu cầu",
+      "approx_tris": 5800,
+      "material_key": "safety_railing_dark_steel"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Cầu Nguyễn Văn Trỗi – Wikipedia tiếng Việt",
+      "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Nguy%E1%BB%85n_V%C4%83n_Tr%E1%BB%97i"
+    },
+    {
+      "title": "Cầu Nguyễn Văn Trỗi – Cổng thông tin du lịch Đà Nẵng (Danang Fantasticity)",
+      "url": "https://danangfantasticity.com/cau-nguyen-van-troi"
+    },
+    {
+      "title": "Cầu lâu đời nhất Đà Nẵng thành điểm du lịch đêm – VnExpress",
+      "url": "https://vnexpress.net/cau-lau-doi-nhat-da-nang-thanh-diem-du-lich-dem-4750625.html"
+    },
+    {
+      "title": "Đà Nẵng nâng, hạ nhịp cầu Nguyễn Văn Trỗi để phục vụ du lịch – Cục Du lịch Quốc gia Việt Nam",
+      "url": "https://vietnamtourism.gov.vn/post/41069"
+    },
+    {
+      "title": "Cầu Nguyễn Văn Trỗi Đà Nẵng: Cầu Đi Bộ Giàn Thép Vàng 513 m, Nhịp Nâng – Tour Trips",
+      "url": "https://tourtrips.org/blogs/local/cau-nguyen-van-troi-da-nang"
+    }
+  ],
+  "gis_crosscheck": {
+    "parent_tile_id": "T_E01_S01",
+    "tile_elevation_range_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 87.758,
+      "median_y_m": 3.859
+    },
+    "tile_building_count": {
+      "highrise_polys": 2301,
+      "lowrise_polys": 1227666,
+      "roads_main_polys": 14629,
+      "roads_alley_polys": 49543,
+      "trees": 4462
+    }
+  }
+}

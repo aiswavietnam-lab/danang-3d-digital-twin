@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_03_CBD_TOWERS_COAST",
+  "worker_id": "dn_loop_11_7c4e",
+  "landmark_id": "trung_tam_hanh_chinh_danang",
+  "target_id": "trung_tam_hanh_chinh_danang",
+  "official_name": "Trung Tâm Hành Chính Thành Phố Đà Nẵng (Tòa Nhà Trái Bắp / Ngọn Hải Đăng Sông Hàn)",
+  "category": "cbd_skyscrapers",
+  "tile_id": "T_E01_N00",
+  "wgs84": {
+    "lat": 16.0772,
+    "lon": 108.2225,
+    "address": "24 Trần Phú (Ngã tư Trần Phú – Lý Tự Trọng – Quang Trung), Phường Thạch Thang, Quận Hải Châu, TP. Đà Nẵng",
+    "gis_tower_centroid_wgs84": {
+      "lat": 16.076999,
+      "lon": 108.222907
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 7753.93,
+    "y": 10.29,
+    "z": 3094.47,
+    "ground_y": 10.29,
+    "cutout_radius_m": 55.0,
+    "registry_span_m": [
+      72.0,
+      72.0
+    ],
+    "registry_height_m": 166.8,
+    "satellite_verification": {
+      "tile_file": "T_E01_N00_satellite.jpg",
+      "pixel_uv_1024": [
+        282,
+        828
+      ],
+      "mean_11x11_rgb_hex": "#7A7C73"
+    },
+    "gis_verified_clusters": {
+      "tthc_tower_core_gltf": {
+        "x": 7797.41,
+        "y_ground_m": 7.17,
+        "z": 3116.86,
+        "gis_crown_height_m": 171.03,
+        "gis_bbox_span_m": [
+          40.16,
+          40.73
+        ],
+        "offset_from_world_anchor_m": [
+          43.48,
+          -3.12,
+          22.39
+        ],
+        "note": "Khi dựng GLB đơn lẻ theo LANDMARKS_MASTER_REGISTRY, đặt tâm tổ hợp tháp + khối đế tại Local Origin (0,0,0), bao biên <= 72.0m x 72.0m trong cutout_radius_m=55.0m, chân móng min_y thuộc [-1.0, 0.0]m."
+      }
+    }
+  },
+  "dimensions_real_m": {
+    "architectural_height_m": 166.8,
+    "wiki_structural_top_height_m": 166.9,
+    "gis_dsm_crown_height_m": 171.03,
+    "site_land_area_m2": 23318.0,
+    "gross_floor_area_m2": 65234.0,
+    "podium_footprint_length_m": 71.5,
+    "podium_footprint_width_m": 68.0,
+    "podium_height_m": 19.6,
+    "tower_base_diameter_m": 38.5,
+    "tower_mid_belly_max_diameter_x_m": 46.8,
+    "tower_mid_belly_max_diameter_z_m": 42.4,
+    "tower_crown_top_diameter_m": 31.0,
+    "typical_floor_to_floor_m": 4.2,
+    "podium_floor_to_floor_m": 4.9,
+    "basement_total_depth_m": 9.2,
+    "hero_asset_envelope_m": {
+      "span_x_m": 72.0,
+      "span_z_m": 72.0,
+      "max_height_m": 166.8,
+      "foundation_min_y_m": -0.8
+    }
+  },
+  "stories_or_spans": {
+    "stories_above_ground": 34,
+    "basements": 2,
+    "podium_stories": 4,
+    "tower_office_stories": 30,
+    "elevators_count": 13,
+    "elevator_speed_mps": 4.0,
+    "south_underground_parking_capacity": {
+      "motorbikes": 1500,
+      "cars": 200
+    },
+    "construction_start_year": 2008,
+    "inauguration_year": 2014,
+    "architect_concept": "DeStefano + Partners (USA) & Mooyoung Architects & Engineers (South Korea) & Viện Quy hoạch Xây dựng Đà Nẵng (UPI)",
+    "orientation_bearings_deg": {
+      "main_entrance_tran_phu_facade_bearing_deg": 102.0,
+      "long_elliptical_axis_bearing_deg": 12.0,
+      "podium_prow_river_axis_bearing_deg": 102.0
+    }
+  },
+  "materials_palette": [
+    {
+      "part": "elliptical_tower_low_e_curtain_wall",
+      "material_type": "Kính hộp cường lực Low-E hai lớp màu xanh lam ngọc phản quang chống bức xạ nhiệt miền Trung ( ~21.000 m² kính mặt dựng )",
+      "base_color_hex": "#2A6B88",
+      "roughness": 0.12,
+      "metallic": 0.42
+    },
+    {
+      "part": "corncob_diagrid_aluminum_exoskeleton",
+      "material_type": "Hệ lam nhôm sơn tĩnh điện Fluorocarbon trắng bạc đan lưới mắt cáo (diagrid/corncob ribs) ôm quanh thân elip phình giữa",
+      "base_color_hex": "#E3E7EC",
+      "roughness": 0.34,
+      "metallic": 0.72
+    },
+    {
+      "part": "boat_hull_podium_4f_cladding",
+      "material_type": "Khối đế 4 tầng tạo hình thân tàu vươn ra sông Hàn ốp tấm hợp kim nhôm xám bạc và lam chắn nắng ngang",
+      "base_color_hex": "#CFD5DC",
+      "roughness": 0.38,
+      "metallic": 0.55
+    },
+    {
+      "part": "main_canopy_space_frame_and_plinth",
+      "material_type": "Mái đón sảnh chính kết cấu giàn thép không gian bọc kính trắng sữa & bậc tam cấp đá granite xám đậm",
+      "base_color_hex": "#6E737B",
+      "canopy_glass_hex": "#DCECF5",
+      "roughness": 0.48,
+      "metallic": 0.18
+    },
+    {
+      "part": "rooftop_lighthouse_crown_ring",
+      "material_type": "Đài vương miện đỉnh tầng 33-34 kết cấu khung thép – nhôm vát nghiêng biểu tượng ngọn hải đăng",
+      "base_color_hex": "#F0F4F8",
+      "roughness": 0.28,
+      "metallic": 0.8
+    }
+  ],
+  "night_lighting_spec": {
+    "lighthouse_crown_beacon": {
+      "crown_levels": "Tầng 32–34 & chóp vương miện",
+      "primary_emissive_hex": "#FFFFFF",
+      "accent_cycle_hex": [
+        "#38D6FF",
+        "#FFD166"
+      ],
+      "intensity_cd_m2_equiv": 4.5
+    },
+    "diagrid_rib_node_leds": {
+      "pattern": "Đèn LED điểm gắn tại các mắt giao nhau của hệ khung nhôm lưới trái bắp chạy dọc 30 tầng thân tháp",
+      "emissive_hex": "#70E4FF",
+      "warm_office_interior_hex": "#FFE3AD",
+      "window_occupancy_ratio": 0.35
+    },
+    "podium_and_plaza_uplights": {
+      "canopy_underside_hex": "#FFF0C8",
+      "perimeter_landscape_bollard_hex": "#FFD98E"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "TTHC_ELLIPTICAL_BULBOUS_TOWER_34F",
+      "local_bbox_hint_m": [
+        46.8,
+        166.8,
+        42.4
+      ],
+      "geometry_guide": "Thân tháp mặt bằng hình elip đứng từ cốt +0.0m xuyên qua khối đế lên đỉnh +166.8m; đường kính thu nhỏ ở chân (38.5m), phình cực đại ở tầng 15–19 (46.8m x 42.4m) và thuôn gọn lên đỉnh (31.0m), đỉnh cắt vát nghiêng hướng Đông về phía sông Hàn."
+    },
+    {
+      "part_name": "TTHC_DIAGRID_EXOSKELETON_LATTICE",
+      "local_bbox_hint_m": [
+        47.4,
+        150.0,
+        43.0
+      ],
+      "geometry_guide": "Lưới gờ lam nhôm nổi 0.30m x 0.25m chạy xoắn đan chéo và chia đai ngang mỗi tầng 4.2m tạo họa tiết búp ngô đặc trưng, tách riêng material kim loại sáng để bắt sáng specular và gắn dải emissive LED."
+    },
+    {
+      "part_name": "TTHC_SAIL_BOAT_PODIUM_4F",
+      "local_bbox_hint_m": [
+        71.5,
+        19.6,
+        68.0
+      ],
+      "geometry_guide": "Khối đế 4 tầng cao 19.6m bao quanh chân tháp với mặt bằng hình cánh cung/thân thuyền vát cong mềm mại, tích hợp mái giếng trời và các khe lam ngang chắn nắng."
+    },
+    {
+      "part_name": "TTHC_EAST_ENTRANCE_CANOPY_AND_PLINTH",
+      "local_bbox_hint_m": [
+        32.0,
+        9.5,
+        22.0
+      ],
+      "geometry_guide": "Mái sảnh chính vươn về phía Đông (đường Trần Phú) bằng khung thép vòm nhẹ, bậc tam cấp đá granite và chân móng âm min_y = -0.80m bám khít địa hình DEM (ground_y = 10.29m)."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Trung tâm hành chính thành phố Đà Nẵng (24 Trần Phú, cao 166.90m, 34 tầng nổi + 2 hầm, diện tích đất 23.318 m², sàn 65.234 m², DeStefano Partners & Mooyoung) – Wikipedia",
+      "url": "https://vi.wikipedia.org/wiki/Trung_t%C3%A2m_h%C3%A0nh_ch%C3%ADnh_th%C3%A0nh_ph%E1%BB%91_%C4%90%C3%A0_N%E1%BA%B5ng"
+    },
+    {
+      "title": "Hồ sơ công trình Trung tâm Hành chính Đà Nẵng (24 Trần Phú, P. Thạch Thang, cao 166,8m, 34 tầng nổi, 2 tầng hầm, diện tích khu đất 23.318 m², tổng diện tích sàn 65.234 m²) – Viện Quy hoạch Xây dựng Đà Nẵng (UPI)",
+      "url": "https://danangupi.vn/vi/trung-tam-hanh-chinh-da-nang"
+    },
+    {
+      "title": "Ban Quản lý tòa nhà Trung tâm Hành chính TP. Đà Nẵng (Ngã tư Trần Phú – Lý Tự Trọng, Mooyoung Architects & Engineers) – Cổng Thông tin điện tử TP. Đà Nẵng",
+      "url": "https://diadiem.danang.gov.vn/63-606-6092/Dia-diem-to-chuc-APEC-2017/Trung-tam-Hanh-chinh-thanh-pho.aspx"
+    },
+    {
+      "title": "Khám phá tòa nhà hành chính 2.000 tỷ đồng ở Đà Nẵng (166,8m, 34 tầng nổi, 2 hầm, 13 thang máy 4m/s, bãi đỗ xe ngầm 1.500 xe máy & 200 ô tô) – 24H",
+      "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/kham-pha-toa-nha-hanh-chinh-2000-ty-dong-o-da-nang-c46a647390.html"
+    },
+    {
+      "title": "Hồ sơ quản lý vận hành Tòa nhà Trung tâm Hành chính TP. Đà Nẵng (khối đế 4 tầng, tháp trụ thu nhỏ ở đáy và đỉnh, khu đất 2,3 ha) – PMC Brochure",
+      "url": "https://pmcweb.vn/wp-content/uploads/140702_BrochurePMC_VI.pdf"
+    }
+  ]
+}

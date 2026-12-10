@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_04_HERITAGE_AVIATION_PORT",
+  "worker_id": "dn_loop_02_7f4a",
+  "account": "phiet.gemini@gmail.com",
+  "landmark_id": "bao_tang_cham_nha_tho_con_ga",
+  "official_name": "Cụm Di Sản Pháp – Chăm Trục Trần Phú – 2 Tháng 9: Nhà Thờ Chính Tòa Đà Nẵng (Nhà Thờ Con Gà) & Bảo Tàng Điêu Khắc Chăm",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_N00",
+  "address": "156 Trần Phú (Nhà thờ Chính tòa) & Số 02 Đường 2 Tháng 9 (Bảo tàng Điêu khắc Chăm), Phường Hải Châu, Quận Hải Châu, TP. Đà Nẵng",
+  "architects_and_history": {
+    "da_nang_cathedral": "Khởi công tháng 02/1923 và hoàn thành tháng 03/1924 (lễ làm phép 14/09/1924, tước hiệu Thánh Tâm Chúa Giêsu) trên đường Rue du Musée (nay là 156 Trần Phú), do linh mục người Pháp Louis Vallet thiết kế và chủ trì xây dựng theo phong cách Gothic châu Âu với tháp chuông hồng cao 70.0 m gắn con gà hợp kim trên cột thu lôi.",
+    "cham_sculpture_museum": "Đề xuất năm 1902 bởi nhà khảo cổ Henri Parmentier (Trường Viễn Đông Bác cổ EFEO), do hai KTS Pháp Delaval và Auclair thiết kế kết hợp bố cục cổ điển Pháp với vòm cung – tháp nhọn Chăm Pa; khởi công năm 1915, hoàn thành cơ bản 1916, mở cửa năm 1919, mở rộng năm 1930–1936 và năm 2002, trùng tu giữ nguyên kiến trúc gốc năm 2016, xếp hạng Di tích lịch sử cấp Thành phố năm 2021 (lưu giữ 12 Bảo vật Quốc gia)."
+  },
+  "wgs84": {
+    "lat": 16.0636,
+    "lon": 108.2229,
+    "sub_anchors": {
+      "nha_tho_chinh_toa_con_ga_156_tran_phu": {
+        "lat": 16.0667,
+        "lon": 108.2228,
+        "gltf_xz": [
+          7786.01,
+          4263.13
+        ]
+      },
+      "bao_tang_dieu_khac_cham_02_duong_2_9": {
+        "lat": 16.0603,
+        "lon": 108.2233,
+        "gltf_xz": [
+          7839.49,
+          4975.42
+        ]
+      },
+      "nha_tho_hang_da_lo_duc_courtyard": {
+        "lat": 16.0666,
+        "lon": 108.2223,
+        "gltf_xz": [
+          7732.53,
+          4274.26
+        ]
+      }
+    }
+  },
+  "world_anchor_gltf": {
+    "x": 7796.71,
+    "y": 8.68,
+    "z": 4608.15,
+    "ground_y": 8.68,
+    "tile_id": "T_E01_N00",
+    "cutout_radius_m": 80.0,
+    "local_origin_rule": "BẮT BUỘC đặt Local Origin (0,0,0) của tệp GLB tại đúng mốc neo hợp đồng (7796.71, 8.68, 4608.15) trên ô T_E01_N00 (điểm neo trung tâm trục di sản Trần Phú – 2 Tháng 9) với đế móng âm min_y ∈ [-0.85, 0.0] m và gói trọn tổ hợp đại diện 2 công trình trong vùng span_m = [140.0, 120.0] m (cutout_radius_m = 80.0 m): Nhà thờ Chính tòa đặt ở nửa Bắc (z < 0), Bảo tàng Điêu khắc Chăm đặt ở nửa Nam (z > 0), kết nối bằng vỉa hè lát đá và hàng cây sứ cổ thụ."
+  },
+  "orientation_and_rotation": {
+    "tran_phu_street_azimuth_deg": 176.5,
+    "cathedral_east_facade_bearing_deg": 90.0,
+    "cham_museum_riverfront_facade_bearing_deg": 78.0,
+    "rotation_gltf_y_rad": -1.570796,
+    "orientation_notes": "Cả hai công trình di sản đều nằm dọc bờ Tây sông Hàn trên trục Trần Phú nối sang đường 2 Tháng 9 (azimuth ~176.5°) và đều mở mặt tiền chính đón nắng sớm hướng Đông ra phía sông Hàn: Nhà thờ Chính tòa có trục thánh đường Tây – Đông (mặt tiền tháp chuông hướng Đông 90.0°), Bảo tàng Điêu khắc Chăm mở sân bậc cấp chính hướng Đông – Đông Bắc (bearing 78.0°) đối diện đầu cầu Rồng & VTV8."
+  },
+  "dimensions_real_m": {
+    "hero_bounding_span_x_m": 140.0,
+    "hero_bounding_span_z_m": 120.0,
+    "span_m": [
+      140.0,
+      120.0
+    ],
+    "max_structural_height_m": 70.0,
+    "nha_tho_chinh_toa_con_ga": {
+      "plan_geometry": "Mặt bằng chữ thập Latinh (Gothic Cruciform Basilica)",
+      "length_ew_m": 50.0,
+      "width_ns_m": 20.5,
+      "nave_ridge_height_m": 26.0,
+      "main_belfry_spire_height_m": 66.5,
+      "lightning_rod_weathervane_rooster_tip_m": 70.0,
+      "perimeter_gothic_pinnacles_count": 10,
+      "lourdes_grotto_wx_dx_h_m": [
+        14.0,
+        9.5,
+        8.5
+      ]
+    },
+    "bao_tang_dieu_khac_cham": {
+      "total_site_campus_area_m2": 6673.0,
+      "exhibition_floor_area_m2": 2000.0,
+      "historic_efeo_front_wing_lxw_m": [
+        66.0,
+        28.0
+      ],
+      " historic_front_facade_height_m": 11.8,
+      "rear_2002_two_storey_gallery_lxwxh_m": [
+        48.0,
+        22.0,
+        13.5
+      ],
+      "exhibition_halls_count": 10
+    }
+  },
+  "elevation_profile_m": {
+    "bach_dang_han_river_bank_y_m": 1.6,
+    "tran_phu_heritage_ground_y_m": 8.68,
+    "cham_museum_roof_crest_msl_m": 22.18,
+    "cathedral_nave_ridge_msl_m": 34.68,
+    "cathedral_rooster_weathervane_tip_msl_m": 78.68
+  },
+  "stories_or_spans": {
+    "nha_tho_con_ga": "1 tầng thánh đường trần vòm cuốn múi Gothic cao vút 5 nhịp cột đá kết hợp tháp chuông chính 5 cấp thu nhỏ dần lên đỉnh chóp nhọn bát giác 70.0 m (gắn tượng Con Gà xám trên cột thu lôi và 10 tháp nhọn vệ tinh).",
+    "bao_tang_cham": "Khối mặt tiền cổ điển EFEO 1915–1936 cao 1 tầng không gian thông cao với hệ mái vòm cung và đầu hồi tam giác cách điệu tháp Chăm, kết nối khối trưng bày mở rộng phía sau cao 2 tầng."
+  },
+  "materials_palette": [
+    {
+      "material_id": "MAT_CATHEDRAL_PASTEL_ROSE_PLASTER",
+      "surface_target": "Toàn bộ tường ngoại thất, trụ tường (buttresses) và tháp chuông 70 m của Nhà thờ Chính tòa Đà Nẵng",
+      "base_color_hex": "#E3A6A1",
+      "secondary_variation_hex": "#CF8D88",
+      "roughness": 0.76,
+      "metallic": 0.0,
+      "normal_detail": "Tường vữa Pháp sơn hồng phấn đặc trưng kết hợp phào chỉ gờ vòm Gothic sơn trắng kem (#F5F2ED)"
+    },
+    {
+      "material_id": "MAT_CHAM_MUSEUM_COLONIAL_OCHRE",
+      "surface_target": "Tường ngoại thất vòm cuốn, pilaster và trán tường cổ điển của Bảo tàng Điêu khắc Chăm",
+      "base_color_hex": "#E6C173",
+      "secondary_variation_hex": "#CCA14F",
+      "roughness": 0.75,
+      "metallic": 0.0,
+      "normal_detail": "Vữa vôi vàng hoàng thổ Đông Dương kết hợp chỉ viền trắng ngà quanh các ô cửa vòm thoáng"
+    },
+    {
+      "material_id": "MAT_GOTHIC_STAINED_GLASS_WINDOWS",
+      "surface_target": "Hệ cửa sổ vòm nhọn hình quả trám và cửa hoa hồng (rose window) của Nhà thờ Con Gà",
+      "base_color_hex": "#3B5E8C",
+      "secondary_variation_hex": "#A84252",
+      "roughness": 0.18,
+      "metallic": 0.15,
+      "normal_detail": "Kính ghép màu chì mô tả điển tích Kinh Thánh, phát sáng đa sắc ấm về đêm"
+    },
+    {
+      "material_id": "MAT_MARSEILLE_CLAY_ROOF_AND_SLATE",
+      "surface_target": "Mái ngói đất nung Bảo tàng Chăm, mái dốc lòng thánh đường và chóp tháp chuông Nhà thờ",
+      "base_color_hex": "#9E4735",
+      "secondary_variation_hex": "#6E6A68",
+      "roughness": 0.68,
+      "metallic": 0.02,
+      "normal_detail": "Ngói tây Marseille đỏ sẫm trên Bảo tàng Chăm và chóp vảy đá xám hồng trên tháp chuông Gothic"
+    },
+    {
+      "material_id": "MAT_CHAM_SANDSTONE_AND_ALLOY_ROOSTER",
+      "surface_target": "Bậc tam cấp, phù điêu sa thạch sân vườn Bảo tàng Chăm, hang đá Lộ Đức và tượng Con Gà hợp kim trên đỉnh 70 m",
+      "base_color_hex": "#9C8B76",
+      "secondary_variation_hex": "#7E8285",
+      "roughness": 0.8,
+      "metallic": 0.25,
+      "normal_detail": "Đá sa thạch xám nâu khắc hoa văn Chăm Pa và hợp kim nhẹ sơn xám chì cho biểu tượng Con Gà"
+    }
+  ],
+  "night_lighting_spec": {
+    "scheme_summary": "Chiếu sáng kiến trúc di sản đô thị Hải Châu: Tháp chuông hồng 70 m được đèn pha kiến trúc nhấn nổi các tầng tháp nhọn Gothic và biểu tượng Con Gà, các ô kính màu phát sáng lung linh từ bên trong thánh đường, trong khi mặt đứng vàng Bảo tàng Điêu khắc Chăm được hắt đèn vàng ấm 2700K tôn chiều sâu các vòm cung Chăm – Pháp.",
+    "emissive_zones": [
+      {
+        "zone": "Gothic Stained-Glass Pointed Arch Windows",
+        "color_hex": "#FFCC80",
+        "color_temp_k": 2900,
+        "intensity_cd_m2": 460,
+        "pattern": "Ánh sáng ấm từ trong lòng nhà thờ xuyên qua dãy cửa sổ kính màu hình quả trám dọc hai bên hông và mặt đứng Đông"
+      },
+      {
+        "zone": "70m Pink Belfry Spire & Alloy Rooster Uplights",
+        "color_hex": "#FFE3D8",
+        "color_temp_k": 3400,
+        "intensity_cd_m2": 490,
+        "pattern": "Đèn pha góc hẹp chiếu dọc 4 mặt tháp chuông, 10 tháp nhọn nhỏ và con gà thu lôi trên đỉnh"
+      },
+      {
+        "zone": "Cham Museum Colonial Archways & Sandstone Garden",
+        "color_hex": "#FFC266",
+        "color_temp_k": 2700,
+        "intensity_cd_m2": 380,
+        "pattern": "Đèn âm đất hắt lên hàng cột vòm mặt tiền Bảo tàng Chăm và các bệ cổ vật sa thạch ngoài vườn sứ"
+      }
+    ]
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "DA_NANG_CATHEDRAL_70M_BELFRY_AND_ROOSTER",
+      "local_offset_m": [
+        16.0,
+        0.0,
+        -28.0
+      ],
+      "approx_dims_lxwxh_m": [
+        14.0,
+        14.0,
+        70.0
+      ],
+      "target_tris_budget": 14500,
+      "geometry_notes": "Tháp chuông chính cao 70.0 m gồm cổng vòm nhọn tam cấp mặt Đông, cửa hoa hồng, tầng lầu chuông lá sách, chóp nhọn bát giác vút cao kèm 4 tháp góc và tượng Con Gà trên cột thu lôi."
+    },
+    {
+      "part_name": "CATHEDRAL_CRUCIFORM_NAVE_AND_PINNACLES",
+      "local_offset_m": [
+        -8.0,
+        0.0,
+        -28.0
+      ],
+      "approx_dims_lxwxh_m": [
+        50.0,
+        20.5,
+        26.0
+      ],
+      "target_tris_budget": 13500,
+      "geometry_notes": "Thân thánh đường chữ thập dài 50.0 m × rộng 20.5 m, hai cánh ngang (transept), dãy trụ tường kèm 10 tháp nhọn nhỏ và cửa sổ vòm quả trám kính màu."
+    },
+    {
+      "part_name": "CHAM_MUSEUM_1915_EFEO_COLONIAL_FACADE",
+      "local_offset_m": [
+        6.0,
+        0.0,
+        28.0
+      ],
+      "approx_dims_lxwxh_m": [
+        66.0,
+        28.0,
+        11.8
+      ],
+      "target_tris_budget": 12500,
+      "geometry_notes": "Khối kiến trúc lịch sử Bảo tàng Điêu khắc Chăm của Delaval & Auclair với sảnh bậc đá cao, hai cánh hành lang vòm cuốn và mái chóp cách điệu tháp Chăm."
+    },
+    {
+      "part_name": "CHAM_MUSEUM_REAR_GALLERY_AND_FRANGIPANI_COURTYARD",
+      "local_offset_m": [
+        -24.0,
+        0.0,
+        28.0
+      ],
+      "approx_dims_lxwxh_m": [
+        48.0,
+        24.0,
+        13.5
+      ],
+      "target_tris_budget": 8500,
+      "geometry_notes": "Khối nhà trưng bày 2 tầng phía Tây và sân vườn trưng bày bia đá sa thạch dưới tán cây sứ (hoa đại) cổ thụ."
+    },
+    {
+      "part_name": "HERITAGE_PLAZA_BASE_LOURDES_GROTTO_AND_FENCES",
+      "local_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "approx_dims_lxwxh_m": [
+        136.0,
+        116.0,
+        8.5
+      ],
+      "target_tris_budget": 6500,
+      "geometry_notes": "Đế khuôn viên chung (min_y = -0.80 m bám DEM ground_y = 8.68 m), tường rào sắt nghệ thuật dọc Trần Phú – 2/9, tượng đài sân trước và hang đá Đức Mẹ Lộ Đức sau nhà thờ."
+    }
+  ],
+  "gis_satellite_verification": {
+    "parent_tile_id": "T_E01_N00",
+    "tile_dem_min_max_y_m": [
+      -0.3,
+      682.268
+    ],
+    "anchor_satellite_sample": {
+      "pixel_xy": [
+        286,
+        983
+      ],
+      "patch_mean_rgb": [
+        122,
+        124,
+        112
+      ],
+      "patch_mean_hex": "#7A7C70"
+    },
+    "coord_formula_deviation_m": 0.0
+  },
+  "reference_sources": [
+    {
+      "title": "Wikipedia tiếng Việt — Nhà thờ chính tòa Đà Nẵng (Nhà thờ Con Gà)",
+      "url": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_N%E1%BA%B5ng",
+      "verified_facts": "Tọa lạc tại 156 Trần Phú, P. Hải Châu; KTS/Linh mục Louis Vallet xây dựng 02/1923–1924, phong cách Gothic, hướng mặt tiền Đông, chiều dài 50 m (160 ft), chiều rộng 20,5 m (67 ft), chiều cao tối đa 70 m (230 ft), biểu tượng con gà trên cột thu lôi đỉnh tháp chuông."
+    },
+    {
+      "title": "Vinpearl — Lịch sử và kiến trúc Nhà thờ Chính Tòa Đà Nẵng",
+      "url": "https://vinpearl.com/vi/ghe-tham-nha-tho-chinh-toa-da-nang-cuc-dep-cuc-noi-tieng",
+      "verified_facts": "Khởi công tháng 2/1923 hoàn thành tháng 3/1924 (lễ làm phép 14/09/1924) trên đường Rue du Musée (Trần Phú), vòm cửa hình quả trám, kính màu Kinh Thánh, sơn hồng đặc trưng."
+    },
+    {
+      "title": "Wikipedia tiếng Việt — Bảo tàng Điêu khắc Chăm Đà Nẵng",
+      "url": "https://vi.wikipedia.org/wiki/B%E1%BA%A3o_t%C3%A0ng_%C4%90i%C3%AAu_kh%E1%BA%AFc_Ch%C4%83m_%C4%90%C3%A0_N%E1%BA%B5ng",
+      "verified_facts": "Số 2 đường 2 tháng 9, tọa độ 16.060278°N, 108.223334°E; đề xuất bởi Henri Parmentier (EFEO) năm 1902, KTS Pháp Delaval và Auclair thiết kế, khởi công 1915, khánh thành 1919, lưu giữ 12 Bảo vật Quốc gia, Di tích lịch sử cấp Thành phố (2021)."
+    },
+    {
+      "title": "Đà Nẵng Open Tour — Quy mô diện tích Bảo tàng Điêu khắc Chăm Đà Nẵng",
+      "url": "https://danangopentour.vn/bao-tang-dieu-khac-cham-da-nang.html",
+      "verified_facts": "Ngã tư đường 2/9 và Trưng Nữ Vương ngay đầu Cầu Rồng; tổng diện tích khuôn viên 6.673 m², diện tích trưng bày cổ vật 2.000 m² qua 10 phòng chuyên đề."
+    }
+  ]
+}

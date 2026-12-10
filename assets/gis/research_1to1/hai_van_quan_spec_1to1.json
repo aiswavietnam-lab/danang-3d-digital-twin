@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_02_BANA_SONTRA_HAIVAN",
+  "worker_id": "dn_loop_01_b7c3",
+  "generated_at_utc": "2026-12-10T03:15:00Z",
+  "landmark_id": "hai_van_quan",
+  "official_name": "Di tích Quốc gia Hải Vân Quan (Đỉnh Đèo Hải Vân — Thiên Hạ Đệ Nhất Hùng Quan)",
+  "category": "bana_sontra_haivan",
+  "tile_id": "T_E00_N01",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+  "downstream_hero_task_id": "HERO_1TO1_HAI_VAN_QUAN",
+  "wgs84": {
+    "lat": 16.1886,
+    "lon": 108.131
+  },
+  "world_anchor_gltf": {
+    "x": -2032.06,
+    "y": 467.26,
+    "z": -9308.27,
+    "ground_y_m": 467.26,
+    "cutout_radius_m": 80.0,
+    "anchor_error_m": 0.0
+  },
+  "satellite_gis_verification": {
+    "tile_id": "T_E00_N01",
+    "blend_tag": "T_0_1",
+    "tile_bounds_gltf": {
+      "x_min": -5000.0,
+      "x_max": 5000.0,
+      "z_min": -15000.0,
+      "z_max": -5000.0
+    },
+    "tile_bounds_wgs84": {
+      "lat_min": 16.149911,
+      "lat_max": 16.239701,
+      "lon_min": 108.10325,
+      "lon_max": 108.19675
+    },
+    "tile_elevation_range_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 1166.001,
+      "median_y_m": -0.3
+    },
+    "tile_counts": {
+      "highrise_polys": 0,
+      "lowrise_polys": 707,
+      "roads_main_polys": 1602,
+      "roads_alley_polys": 751,
+      "trees": 4500
+    },
+    "satellite_asset": "01_DATA_REFS/gis_tiles/T_E00_N01_satellite.jpg",
+    "verification_sheet": "01_DATA_REFS/references/DATA_02_BANA_SONTRA_HAIVAN_sat_ref.png"
+  },
+  "dimensions_real_m": {
+    "monument_protected_area_m2": 6500.0,
+    "footprint_span_x_m": 95.0,
+    "footprint_span_z_m": 75.0,
+    "front_gate_hai_van_quan_height_m": 6.0,
+    "front_gate_hai_van_quan_length_m": 6.0,
+    "rear_gate_thien_ha_de_nhat_hung_quan_height_m": 7.5,
+    "rear_gate_thien_ha_de_nhat_hung_quan_length_m": 8.0,
+    "fortress_wall_base_width_m": 2.2,
+    "fortress_wall_body_width_m": 1.9,
+    "fortress_wall_height_m": 2.4,
+    "ancient_thien_ly_road_width_m": 2.7,
+    "pass_elevation_asl_m": 496.0,
+    "registry_ground_y_m": 467.26,
+    "overall_envelope_m": {
+      "length_x_m": 95.0,
+      "width_z_m": 75.0,
+      "height_y_m": 14.0
+    }
+  },
+  "stories_or_spans": {
+    "structure_type": "Nguyen Dynasty (1826, Emperor Minh Mạng) twin-arch brick-and-stone mountain pass citadel with restored ramparts and preserved historical stone-paved Thiên Lý road",
+    "main_gates_count": 2,
+    "gate_names": [
+      "Cổng Hải Vân Quan (facing North toward Thừa Thiên Huế)",
+      "Cổng Thiên Hạ Đệ Nhất Hùng Quan (facing South toward Đà Nẵng)"
+    ],
+    "levels": "2 levels (vaulted brick archways + open rooftop observation deck with stone battlements & staircases)",
+    "built_year": 1826,
+    "national_monument_listed": "2017-07-14",
+    "restoration_period": "2021-12-19 to 2024-08-01 (opened free to visitors; >42 billion VND joint Da Nang - Hue restoration)"
+  },
+  "orientation": {
+    "axis": "North–South saddle pass axis along the ancient Mandarin Road (Đường Thiên Lý) straddling the Hue–Da Nang provincial border",
+    "gate_facings": "Hải Vân Quan gate faces North-Northwest (Lăng Cô Bay); Thiên Hạ Đệ Nhất Hùng Quan faces South-Southeast (Đà Nẵng Bay)",
+    "local_origin_rule": "Local Origin (0,0,0) at central courtyard between the two brick arch gates (ground_y=467.26m); stone foundation batters extend min_y in [-1.0, 0.0]"
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_nguyen_vo_brick",
+      "part": "Twin vaulted archways, crenellated parapets & staircases (gạch vồ thời Nguyễn)",
+      "base_color_hex": "#8A4F3D",
+      "weathered_hex": "#6E5A4F",
+      "metallic": 0.0,
+      "roughness": 0.88,
+      "notes": "Restored handmade Nguyen-era terracotta brick with lime-mortar joints and coastal-mist lichen patina"
+    },
+    {
+      "material_id": "mat_mountain_stone_rampart",
+      "part": "Trapezoidal (thượng thu hạ thách) fortress walls (2.2m base, 1.9m top, 2.3-2.4m high) & Thiên Lý road paving",
+      "base_color_hex": "#76756F",
+      "moss_hex": "#4B5940",
+      "metallic": 0.0,
+      "roughness": 0.9,
+      "notes": "Tightly fitted mountain granite & sandstone blocks with moss along joints"
+    },
+    {
+      "material_id": "mat_carved_stone_plaque",
+      "part": "Inscribed stone lintel plaques ('Hải Vân Quan' & 'Thiên Hạ Đệ Nhất Hùng Quan')",
+      "base_color_hex": "#ABA69A",
+      "metallic": 0.0,
+      "roughness": 0.75,
+      "notes": "Carved Thanh Hoa / mountain limestone steles with Han Nom calligraphy"
+    },
+    {
+      "material_id": "mat_terracotta_guardhouse_roof",
+      "part": "Restored Nguyen-era guardhouse (Vũ Khố / Trú Sở) tiled roof",
+      "base_color_hex": "#7E3B2B",
+      "metallic": 0.0,
+      "roughness": 0.72,
+      "notes": "Traditional unglazed terracotta roof tiles over timber framing"
+    }
+  ],
+  "night_lighting_spec": {
+    "enabled": true,
+    "mode": "Subtle warm heritage architectural uplighting on twin brick arches, inscribed plaques & stone ramparts",
+    "arch_uplight_kelvin": 2700,
+    "arch_emissive_hex": "#FFBE6B",
+    "path_bollard_kelvin": 3000,
+    "path_emissive_hex": "#FFD699",
+    "notes": "Low-glare warm lighting preserving historic silhouette against mountain fog"
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "gate_hai_van_quan_north",
+      "desc": "North vaulted brick gate (~6m x 6m), observation terrace, stone stairs & 'Hải Vân Quan' plaque",
+      "tri_budget_share": 0.25
+    },
+    {
+      "part_id": "gate_thien_ha_de_nhat_south",
+      "desc": "Larger South vaulted brick gate (~8m x 7.5m), battlements & 'Thiên Hạ Đệ Nhất Hùng Quan' plaque",
+      "tri_budget_share": 0.28
+    },
+    {
+      "part_id": "stone_fortress_ramparts",
+      "desc": "Closed perimeter stone walls (thượng thu hạ thách, 2.2m base -> 1.9m top, 2.4m high)",
+      "tri_budget_share": 0.22
+    },
+    {
+      "part_id": "thien_ly_road_and_guardhouse",
+      "desc": "2.7m-wide stone-paved ancient Mandarin Road, restored Vũ Khố/guardhouse foundations & steps",
+      "tri_budget_share": 0.15
+    },
+    {
+      "part_id": "saddle_ridge_foundation_skirt",
+      "desc": "Mountain pass stone battering & rock terrain skirt (min_y in [-1.0, 0.0])",
+      "tri_budget_share": 0.1
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Thiên hạ đệ nhất hùng quan Ngày ấy… Bây giờ - Thương hiệu & Công luận",
+      "url": "https://thuonghieucongluan.com.vn/thien-ha-de-nhat-hung-quan-ngay-ay-bay-gio-a230711.html"
+    },
+    {
+      "title": "Hải Vân Quan: Di tích gần 200 năm chính thức mở cửa sau 2 năm trùng tu",
+      "url": "https://thuonghieucongluan.com.vn/hai-van-quan-di-tich-gan-200-nam-chinh-thuc-mo-cua-sau-2-nam-trung-tu-a230165.html"
+    },
+    {
+      "title": "Hải Vân Quan - Di Tích Lịch Sử - Du Lịch Okela",
+      "url": "https://dulichokela.com/hai-van-quan-di-tich-lich-su/30359/"
+    },
+    {
+      "title": "Hải Vân Quan - Điểm check in hùng vĩ - Tour Du Lịch Đà Nẵng",
+      "url": "https://tourdulichdanang.net/hai-van-quan.html"
+    }
+  ]
+}

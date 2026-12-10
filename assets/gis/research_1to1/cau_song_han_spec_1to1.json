@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_01_BRIDGES_WATERFRONT",
+  "worker_id": "dn_loop_01_a4f9",
+  "generated_at_utc": "2026-12-10T01:41:00Z",
+  "landmark_id": "cau_song_han",
+  "official_name": "Cầu Sông Hàn (Cầu Quay Sông Hàn — Trục Lê Duẩn – Phạm Văn Đồng)",
+  "category": "bridges",
+  "tile_id": "T_E01_N00",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+  "downstream_hero_task_id": "HERO_1TO1_CAU_SONG_HAN",
+  "wgs84": {
+    "lat": 16.0721,
+    "lon": 108.2266,
+    "wikipedia_ref_lat": 16.07228,
+    "wikipedia_ref_lon": 108.22672,
+    "datum": "WGS84",
+    "anchor_description": "Trụ mâm xoay trung tâm Cầu Sông Hàn trên Sông Hàn, nối đại lộ Lê Duẩn – Bạch Đằng (Hải Châu) với đại lộ Phạm Văn Đồng – Trần Hưng Đạo (Sơn Trà)"
+  },
+  "world_anchor_gltf": {
+    "x": 8192.43,
+    "y": 0.05,
+    "ground_y": 0.05,
+    "z": 3662.11,
+    "tile_id": "T_E01_N00",
+    "cutout_radius_m": 260.0,
+    "local_origin_rule": "Local Origin (0,0,0) tại mặt nước Sông Hàn y=+0.05m ngay tâm trụ xoay trung tâm; bệ trụ bảo vệ mâm xoay và trụ dẫn cắm âm min_y trong [-1.0, 0.0] m (-0.85m)"
+  },
+  "dimensions_real_m": {
+    "length_total_as_built_m": 487.7,
+    "registry_span_m": [
+      487.7,
+      12.9
+    ],
+    "width_total_m": 12.9,
+    "carriageway_width_m": 9.5,
+    "pedestrian_sidewalk_each_m": 1.45,
+    "railing_and_curb_each_m": 0.25,
+    "height_max_above_water_m": 42.0,
+    "steel_a_pylon_height_above_deck_m": 31.5,
+    "deck_crown_elevation_m": 10.5,
+    "swing_cable_stayed_unit_length_m": 122.7,
+    "swing_half_span_each_m": 61.35,
+    "prestressed_approach_total_length_m": 365.0,
+    "nominal_approach_span_m": 33.0,
+    "girder_depth_range_m": [
+      1.8,
+      3.8
+    ],
+    "navigable_vertical_clearance_closed_m": 6.5,
+    "swing_rotation_angle_deg": 90.0,
+    "central_turntable_pier_diameter_m": 14.5
+  },
+  "stories_or_spans": {
+    "structural_type": "Cầu xoay dây văng kết hợp nhịp dẫn dầm hộp BTCT dự ứng lực (cầu xoay đầu tiên và duy nhất còn vận hành tại Việt Nam do kỹ sư Việt Nam tự thiết kế, thi công)",
+    "total_spans": 13,
+    "prestressed_concrete_spans": 11,
+    "steel_cable_stayed_swing_spans": 2,
+    "span_arrangement_detail": "11 nhịp dầm BTCT dự ứng lực (mỗi nhịp chuẩn ~33,0m, tổng phần cầu dẫn ~365,0m, chiều cao dầm biến thiên 1,8m–3,8m) + khối cầu quay dây văng trung tâm gồm 2 nhịp đối xứng tổng dài 122,7m (2 × 61,35m) đặt trên trụ mâm xoay thủy lực giữa sông xoay 90° dọc dòng chảy",
+    "traffic_lanes": "2 làn xe cơ giới hỗn hợp rộng rãi (9,5m) + 2 lề đi bộ ngắm cảnh hai bên (mỗi bên 1,45m), tổng bề rộng mặt cầu 12,9m",
+    "designer_and_contractor": "Tổng thầu & thi công: Công ty Cầu 12 (CIENCO 1) và Công ty Tư vấn & Xây dựng Công trình Giao thông 533 (TECCO 533)",
+    "construction_timeline": "Khởi công 02/09/1998, khánh thành 29/03/2000 kỷ niệm 25 năm giải phóng Đà Nẵng (tổng kinh phí 117 tỷ VNĐ, nhân dân Đà Nẵng đóng góp ~30%)"
+  },
+  "orientation": {
+    "start_wgs84": {
+      "lat": 16.0718,
+      "lon": 108.22434
+    },
+    "end_wgs84": {
+      "lat": 16.0724,
+      "lon": 108.22886
+    },
+    "start_gltf_xz": [
+      7950.72,
+      3695.5
+    ],
+    "end_gltf_xz": [
+      8434.14,
+      3628.72
+    ],
+    "bearing_deg_clockwise_from_north": 82.13,
+    "gltf_rotation_y_rad": 0.13727,
+    "planar_chord_m": 488.01
+  },
+  "abutment_endpoints_1to1": {
+    "west_hai_chau_abutment": {
+      "name": "Mố Tây Cầu Sông Hàn (Nút giao hầm chui Lê Duẩn – Bạch Đằng – Trần Phú, Hải Châu)",
+      "wgs84": {
+        "lat": 16.0718,
+        "lon": 108.22434
+      },
+      "gltf_xyz": {
+        "x": 7950.72,
+        "y": 4.9,
+        "z": 3695.5
+      },
+      "tile_id": "T_E01_N00"
+    },
+    "east_son_tra_abutment": {
+      "name": "Mố Đông Cầu Sông Hàn (Vòng xoay Phạm Văn Đồng – Trần Hưng Đạo – Ngô Quyền, Sơn Trà)",
+      "wgs84": {
+        "lat": 16.0724,
+        "lon": 108.22886
+      },
+      "gltf_xyz": {
+        "x": 8434.14,
+        "y": 5.1,
+        "z": 3628.72
+      },
+      "tile_id": "T_E01_N00"
+    }
+  },
+  "satellite_gis_verification": {
+    "parent_gis_tile": "T_E01_N00",
+    "river_channel_width_ew_m": 341.8,
+    "anchor_matches_registry_0m": true,
+    "existing_hero_manifest_bearing_deg": 82.0,
+    "computed_wgs84_bearing_deg": 82.13,
+    "hero_glb_status": "HERO_1TO1_CAU_SONG_HAN đã dựng v1 (23.604 tris, 8 draw calls, 4.555 MB); hồ sơ này chuẩn hóa thông số thực địa phục vụ QA và Pha 2 v2"
+  },
+  "materials_palette": [
+    {
+      "part": "steel_a_frame_swing_pylon",
+      "material_name": "Tháp cầu chính khung chữ A bằng thép hộp sơn trắng bạc chống ăn mòn hơi muối",
+      "base_color_hex": "#E6EBF0",
+      "roughness": 0.35,
+      "metallic": 0.76
+    },
+    {
+      "part": "swing_stay_cables_galvanized",
+      "material_name": "Hệ dây cáp văng đối xứng 2 mặt phẳng bọc vỏ bảo vệ trắng sáng",
+      "base_color_hex": "#DCE2E8",
+      "roughness": 0.3,
+      "metallic": 0.82
+    },
+    {
+      "part": "prestressed_haunched_box_girders",
+      "material_name": "Dầm hộp BTCT dự ứng lực vòm cong đáy (cao 1.8–3.8m) sơn xám kem sáng",
+      "base_color_hex": "#D5D4CE",
+      "roughness": 0.74,
+      "metallic": 0.03
+    },
+    {
+      "part": "central_turntable_pier_and_fenders",
+      "material_name": "Trụ xoay tròn trung tâm BTCT kèm ụ bảo vệ chống va tàu hai đầu thượng/hạ lưu",
+      "base_color_hex": "#AEB5BC",
+      "roughness": 0.78,
+      "metallic": 0.05
+    },
+    {
+      "part": "asphalt_2lane_carriageway",
+      "material_name": "Mặt đường bê tông nhựa 2 làn trung tâm kèm khe co giãn khớp xoay thép",
+      "base_color_hex": "#32363C",
+      "roughness": 0.82,
+      "metallic": 0.04
+    },
+    {
+      "part": "classic_balustrade_and_bronze_plaque",
+      "material_name": "Lan can thép sơn xanh xám nhạt và bảng đồng ghi danh đóng góp nhân dân đầu cầu Bạch Đằng",
+      "base_color_hex": "#8D99A6",
+      "roughness": 0.4,
+      "metallic": 0.78
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_character": "Hệ đèn LED mỹ thuật đa sắc ôm trọn tháp thép chữ A, 2 cánh dây văng nhịp quay 122,7m và các vòm đáy dầm BTCT (chuyển màu Tím Hồng Sông Hàn -> Xanh Lam Ngọc -> Vàng Ấm), rực rỡ khi cầu xoay 90° lúc 23:00–24:00 cuối tuần",
+    "a_pylon_and_cables_led_outline": {
+      "primary_magenta_violet_hex": "#D500F9",
+      "secondary_cyan_aqua_hex": "#00E5FF",
+      "tertiary_warm_gold_hex": "#FFD740",
+      "emissive_intensity": 4.9
+    },
+    "girder_arch_soffit_floodlights": {
+      "span_count_lit": 11,
+      "emissive_hex": "#40C4FF",
+      "emissive_intensity": 3.5
+    },
+    "deck_ornamental_lamp_posts": {
+      "pole_rows": 2,
+      "pole_height_above_deck_m": 7.5,
+      "pole_spacing_m": 22.0,
+      "color_temp_k": 3200,
+      "emissive_hex": "#FFE082",
+      "emissive_intensity": 3.7
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "SWING_SPAN_122M7_AND_STEEL_A_PYLON",
+      "description": "Khối nhịp quay trung tâm dài 122.7m rộng 12.9m bằng dầm liên hợp thép – BTCT liền khối với tháp thép chữ A cao +42.0m",
+      "recommended_tris": [
+        7000,
+        18000
+      ]
+    },
+    {
+      "mesh_name": "SWING_STAY_CABLES_AND_ANCHORS",
+      "description": "44 bó cáp dây văng đối xứng dạng rẻ quạt nối từ đỉnh tháp chữ A xuống 2 cánh nhịp quay 61.35m",
+      "recommended_tris": [
+        4000,
+        10000
+      ]
+    },
+    {
+      "mesh_name": "CENTRAL_TURNTABLE_PIER_AND_DOLPHINS",
+      "description": "Trụ mâm xoay tròn đường kính 14.5m chứa cơ cấu bánh răng thủy lực kèm hệ cọc/ụ chắn tàu bảo vệ nhịp quay khi mở 90°",
+      "recommended_tris": [
+        4000,
+        9000
+      ]
+    },
+    {
+      "mesh_name": "APPROACH_HAUNCHED_GIRDERS_AND_PIERS",
+      "description": "Dãy nhịp dẫn BTCT dự ứng lực dài tổng 365.0m (cao dầm 1.8–3.8m) cùng các trụ sông bê tông cắm xuống min_y = -0.85m",
+      "recommended_tris": [
+        5000,
+        12000
+      ]
+    },
+    {
+      "mesh_name": "DECK_RAILINGS_LAMPS_AND_LED_TUBES",
+      "description": "Vỉa hè bộ hành, lan can hai bên, khớp nối khe xoay mặt cầu, cột đèn trang trí và ống LED viền tháp/dầm",
+      "recommended_tris": [
+        4000,
+        10000
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Wikipedia tiếng Việt – Cầu Sông Hàn (dài 487,7m, rộng 12,9m, cao dầm 1,8–3,8m, 11 nhịp BTCT DƯL + 2 nhịp dây văng xoay 122,7m, CIENCO 1 & TECCO 533)",
+      "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_S%C3%B4ng_H%C3%A0n"
+    },
+    {
+      "title": "Cổng thông tin Du lịch Đà Nẵng (Danang Fantasticity) – Cầu quay Sông Hàn (khánh thành 29/03/2000, kinh phí 117 tỷ VNĐ, lịch quay 23h00–00h00 T7 & CN)",
+      "url": "https://danangfantasticity.com/cau-quay-song-han"
+    },
+    {
+      "title": "Visit Da Nang – Kiến trúc và cơ chế vận hành xoay 90 độ của Cầu quay Sông Hàn",
+      "url": "https://visitdanang.travel/vi/tat-tan-tat-ve-cau-quay-song-han-da-nang-co-the-ban-chua-biet-6917"
+    }
+  ]
+}

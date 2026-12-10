@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_02_BANA_SONTRA_HAIVAN",
+  "worker_id": "dn_loop_01_b7c3",
+  "generated_at_utc": "2026-12-10T03:15:00Z",
+  "landmark_id": "chua_linh_ung_son_tra",
+  "official_name": "Chùa Linh Ứng Bãi Bụt & Tượng Phật Quan Thế Âm 67m (Bán đảo Sơn Trà)",
+  "category": "bana_sontra_haivan",
+  "tile_id": "T_E01_N00",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+  "downstream_hero_task_id": "HERO_1TO1_CHUA_LINH_UNG_SON_TRA",
+  "wgs84": {
+    "lat": 16.1003,
+    "lon": 108.2775
+  },
+  "world_anchor_gltf": {
+    "x": 13636.22,
+    "y": 92.32,
+    "z": 523.2,
+    "ground_y_m": 92.32,
+    "cutout_radius_m": 110.0,
+    "anchor_error_m": 0.0
+  },
+  "satellite_gis_verification": {
+    "tile_id": "T_E01_N00",
+    "blend_tag": "T_1_0",
+    "tile_bounds_gltf": {
+      "x_min": 5000.0,
+      "x_max": 15000.0,
+      "z_min": -5000.0,
+      "z_max": 5000.0
+    },
+    "tile_bounds_wgs84": {
+      "lat_min": 16.060079,
+      "lat_max": 16.149911,
+      "lon_min": 108.19675,
+      "lon_max": 108.290251
+    },
+    "tile_elevation_range_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 682.268,
+      "median_y_m": 0.15
+    },
+    "tile_counts": {
+      "highrise_polys": 4358,
+      "lowrise_polys": 836429,
+      "roads_main_polys": 7849,
+      "roads_alley_polys": 22369,
+      "trees": 4391
+    },
+    "satellite_asset": "01_DATA_REFS/gis_tiles/T_E01_N00_satellite.jpg",
+    "verification_sheet": "01_DATA_REFS/references/DATA_02_BANA_SONTRA_HAIVAN_sat_ref.png"
+  },
+  "dimensions_real_m": {
+    "lady_buddha_statue_total_height_m": 67.0,
+    "lotus_pedestal_diameter_m": 35.0,
+    "statue_interior_diameter_m": 17.0,
+    "statue_interior_floors": 17,
+    "complex_total_area_ha": 20.0,
+    "footprint_hero_span_x_m": 140.0,
+    "footprint_hero_span_z_m": 110.0,
+    "registry_ground_y_m": 92.32,
+    "xa_loi_stupa_tiers": 9,
+    "arhat_statues_count": 18,
+    "overall_envelope_m": {
+      "length_x_m": 140.0,
+      "width_z_m": 110.0,
+      "height_y_m": 67.0
+    }
+  },
+  "stories_or_spans": {
+    "structure_type": "Vietnamese Mahayana Buddhist temple complex with tallest Guan Yin (Quan Thế Âm) statue in Vietnam",
+    "statue_floors": 17,
+    "statue_inner_buddhas_total": 21,
+    "stupa_tiers": 9,
+    "construction_timeline": "Started 2004-06-19, inaugurated 2010-07-30",
+    "key_substructures": [
+      "Tượng Phật Quan Thế Âm Bồ Tát (67m high, 35m lotus pedestal, 17m core diameter, 17 interior floors)",
+      "Chánh Điện (Main Hall with double-tiered curved tiled roofs & carved dragon eaves)",
+      "Cổng Tam Quan (Three-entrance ceremonial pagoda gate)",
+      "Hành lang 18 vị La Hán (18 monolithic white marble Arhat statues flanking courtyard)",
+      "Tháp Xá Lợi (9-tier octagonal stupa to the left of Main Hall)"
+    ]
+  },
+  "orientation": {
+    "facing_direction": "South-Southwest toward Da Nang Bay, My Khe coastline and East Sea, with back resting against Son Tra mountain slope",
+    "statue_posture": "Standing on 35m white lotus pedestal; one hand in Vitarka/Tam Muội mudra, other hand holding Cam Lộ (nectar) vase",
+    "local_origin_rule": "Local Origin (0,0,0) at main courtyard / lotus pedestal datum (ground_y=92.32m); stone retaining terrace min_y in [-1.0, 0.0]"
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_white_marble_statue",
+      "part": "67m Lady Buddha statue, lotus petals & 18 Arhat statues",
+      "base_color_hex": "#F2F1EC",
+      "metallic": 0.0,
+      "roughness": 0.42,
+      "notes": "Bright white monolithic-look marble/coated concrete visible across Da Nang Bay"
+    },
+    {
+      "material_id": "mat_glazed_terracotta_roof",
+      "part": "Chánh Điện, Tam Quan & Tháp Xá Lợi curved pagoda roofs",
+      "base_color_hex": "#8B3A2B",
+      "accent_green_hex": "#2F5E4E",
+      "metallic": 0.05,
+      "roughness": 0.35,
+      "notes": "Traditional Vietnamese glazed yin-yang roof tiles with upturned dragon ridges"
+    },
+    {
+      "material_id": "mat_pagoda_timber_pillars",
+      "part": "Main Hall columns, carved beams & timber doors",
+      "base_color_hex": "#5C2E1E",
+      "metallic": 0.0,
+      "roughness": 0.58,
+      "notes": "Dark lacquered hardwood columns with gilded dragon reliefs"
+    },
+    {
+      "material_id": "mat_gold_gilding",
+      "part": "Halo crown, dragon ridge crests & altar trim",
+      "base_color_hex": "#D9A73A",
+      "metallic": 0.85,
+      "roughness": 0.25,
+      "notes": "Traditional gilded gold leaf accents"
+    },
+    {
+      "material_id": "mat_white_courtyard_stone",
+      "part": "Main ceremonial courtyard, grand staircases & balustrades",
+      "base_color_hex": "#DCDAD2",
+      "metallic": 0.0,
+      "roughness": 0.72,
+      "notes": "Light-toned cut granite slabs and carved stone railings"
+    }
+  ],
+  "night_lighting_spec": {
+    "enabled": true,
+    "mode": "High-power cool-warm white floodlights illuminating 67m Lady Buddha + warm amber pagoda eave lighting",
+    "statue_flood_kelvin": 4200,
+    "statue_emissive_hex": "#FFF9EB",
+    "pagoda_eave_kelvin": 2800,
+    "pagoda_emissive_hex": "#FFCA6B",
+    "visibility_note": "Illuminated 67m statue serves as coastal nighttime landmark visible from My Khe Beach and Han River"
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "lady_buddha_statue_67m",
+      "desc": "67m tall Quan Thế Âm statue with flowing robes, crown halo, mudra & Cam Lộ vase",
+      "tri_budget_share": 0.34
+    },
+    {
+      "part_id": "lotus_pedestal_35m",
+      "desc": "35m-diameter multi-layered white lotus pedestal & stepped plinth",
+      "tri_budget_share": 0.14
+    },
+    {
+      "part_id": "chanh_dien_main_hall",
+      "desc": "Main Hall with double curved tiled roof, dragon eaves & colonnaded veranda",
+      "tri_budget_share": 0.22
+    },
+    {
+      "part_id": "tam_quan_and_arhats",
+      "desc": "Three-arch Tam Quan gate, white stone courtyard & 18 flanking Arhat pedestals",
+      "tri_budget_share": 0.16
+    },
+    {
+      "part_id": "xa_loi_9tier_stupa_and_terrace",
+      "desc": "9-tier Xá Lợi pagoda tower + hillside stone retaining wall skirt (min_y in [-1.0, 0.0])",
+      "tri_budget_share": 0.14
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Chùa Linh Ứng Bãi Bụt Đà Nẵng - Phatgiao.org.vn",
+      "url": "https://phatgiao.org.vn/chua-linh-ung-bai-but-da-nang-noi-noi-tieng-voi-tuong-phat-quan-the-am-cao-67m-huong-ra-bien-htdp105217.html"
+    },
+    {
+      "title": "Chùa Linh Ứng Bãi Bụt - Sun World",
+      "url": "https://sunworld.vn/vi/banahills/check-in/chua-linh-ung-bai-buthtml"
+    },
+    {
+      "title": "Chùa Linh Ứng Sơn Trà - Đại Việt Tourist",
+      "url": "https://daivietourist.vn/chua-linh-ung-son-tra/"
+    }
+  ]
+}

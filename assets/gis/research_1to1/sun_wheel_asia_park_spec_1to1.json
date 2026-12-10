@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_03_CBD_TOWERS_COAST",
+  "worker_id": "dn_loop_11_7c4e",
+  "landmark_id": "sun_wheel_asia_park",
+  "target_id": "sun_wheel_asia_park",
+  "official_name": "Vòng Quay Mặt Trời Sun Wheel (115m) & Tháp Đồng Hồ Châu Á — Công Viên Châu Á (Asia Park / Da Nang Downtown)",
+  "category": "heritage_infra",
+  "tile_id": "T_E01_S01",
+  "wgs84": {
+    "lat": 16.0402,
+    "lon": 108.2279,
+    "address": "Số 1 Phan Đăng Lưu (Phía Nam Quảng trường 2/9, ven sông Hàn), Phường Hòa Cường Bắc, Quận Hải Châu, TP. Đà Nẵng"
+  },
+  "world_anchor_gltf": {
+    "x": 8331.46,
+    "y": 0.27,
+    "z": 7212.33,
+    "ground_y": 0.27,
+    "cutout_radius_m": 75.0,
+    "registry_span_m": [
+      110.0,
+      60.0
+    ],
+    "registry_height_m": 115.0,
+    "satellite_verification": {
+      "tile_file": "T_E01_S01_satellite.jpg",
+      "pixel_uv_1024": [
+        341,
+        226
+      ],
+      "mean_11x11_rgb_hex": "#6D604D"
+    }
+  },
+  "dimensions_real_m": {
+    "total_height_m": 115.0,
+    "wheel_outer_rim_diameter_m": 100.0,
+    "wheel_inner_truss_ring_diameter_m": 92.0,
+    "hub_center_axle_elevation_m": 62.5,
+    "a_frame_support_leg_spread_x_m": 56.0,
+    "a_frame_transverse_stance_z_m": 34.0,
+    "support_tubular_column_diameter_m": 1.8,
+    "boarding_station_podium_length_m": 46.0,
+    "boarding_station_podium_width_m": 28.0,
+    "boarding_station_podium_height_m": 7.5,
+    "cabin_gondola_dimensions_m": [
+      2.4,
+      2.6,
+      2.1
+    ],
+    "adjacent_clock_tower_height_m": 29.0,
+    "adjacent_clock_tower_footprint_area_m2": 550.0,
+    "adjacent_clock_tower_base_width_m": 23.5,
+    "asia_park_total_area_m2": 868694.0,
+    "hero_asset_envelope_m": {
+      "span_x_m": 110.0,
+      "span_z_m": 60.0,
+      "max_height_m": 115.0,
+      "foundation_min_y_m": -0.6
+    }
+  },
+  "stories_or_spans": {
+    "cabins_count": 64,
+    "passengers_per_cabin": 6,
+    "max_hourly_and_cycle_capacity_passengers": 384,
+    "radial_spoke_trusses_count": 32,
+    "led_fixtures_on_spokes_count": 13000,
+    "rotation_period_minutes": 15.0,
+    "clock_tower_cultural_facades": 9,
+    "clock_tower_clock_dials": 13,
+    "inauguration_date": "2014-07-18",
+    "engineering_teams": "Đức – Nhật Bản – Thái Lan – Việt Nam (Chủ đầu tư: Tập đoàn Sun Group)",
+    "orientation_bearings_deg": {
+      "wheel_rotation_plane_bearing_deg": 12.0,
+      "axle_axis_facing_han_river_bearing_deg": 102.0
+    }
+  },
+  "materials_palette": [
+    {
+      "part": "a_frame_pylons_and_main_axle_hub",
+      "material_type": "Hệ 4 chân trụ thép ống chịu lực chữ A & trục quay trung tâm sơn polyurethane trắng ngà chống ăn mòn",
+      "base_color_hex": "#ECEAE4",
+      "roughness": 0.35,
+      "metallic": 0.68
+    },
+    {
+      "part": "wheel_space_truss_rim_and_32_spokes",
+      "material_type": "Vành giàn thép không gian kép đường kính 100m và 32 nan hoa giàn thép mạ kẽm sơn cam đỏ – trắng đặc trưng Sun World",
+      "base_color_hex": "#E85D2A",
+      "secondary_truss_hex": "#F4F5F7",
+      "roughness": 0.38,
+      "metallic": 0.65
+    },
+    {
+      "part": "gondola_cabins_64_units",
+      "material_type": "64 cabin khung hợp kim nhôm sơn vàng cam / trắng với vách kính polycarbonate trong suốt 360 độ",
+      "base_color_hex": "#FF8C2B",
+      "cabin_glass_hex": "#B7E3F7",
+      "roughness": 0.18,
+      "metallic": 0.35
+    },
+    {
+      "part": "boarding_terminal_podium_roof",
+      "material_type": "Nhà ga đón trả khách 2 tầng mái ngói Á Đông xám sẫm, tường đá sa thạch vàng kem và sàn lát đá granite",
+      "base_color_hex": "#D7C39E",
+      "roof_tile_hex": "#454A52",
+      "roughness": 0.56,
+      "metallic": 0.08
+    },
+    {
+      "part": "asian_9_face_clock_tower",
+      "material_type": "Tháp Đồng Hồ cao 29m ốp gạch nung đỏ cam, đá chạm khắc 9 nền văn hóa châu Á và 13 mặt đồng hồ viền đồng vàng",
+      "base_color_hex": "#B85D3B",
+      "brass_clock_bezel_hex": "#D4AF37",
+      "roughness": 0.52,
+      "metallic": 0.22
+    }
+  ],
+  "night_lighting_spec": {
+    "radial_32_spokes_13000_leds": {
+      "led_count": 13000,
+      "pattern": "13.000 bóng LED RGB gắn dọc 32 nan hoa và vành kép đường kính 100m, tạo hiệu ứng mặt trời tỏa hào quang đồng tâm rực rỡ nhìn thấy từ khắp sông Hàn",
+      "primary_sun_gold_emissive_hex": "#FFB703",
+      "secondary_ring_emissive_hex": "#FF4D6D",
+      "outer_rim_halo_hex": "#FFF3B0"
+    },
+    "cabins_and_boarding_station": {
+      "cabin_interior_soft_glow_hex": "#FFF1C9",
+      "station_warm_lanterns_hex": "#FFAD42"
+    },
+    "clock_tower_illuminated_dials": {
+      "clock_face_backlight_hex": "#FFF6CC",
+      "facade_architectural_wash_hex": "#FF9E44"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_name": "SUN_WHEEL_A_FRAME_STEEL_PYLONS_AND_HUB",
+      "local_bbox_hint_m": [
+        56.0,
+        65.0,
+        34.0
+      ],
+      "geometry_guide": "Hai cặp chân trụ thép ống nghiêng chữ A đối xứng hai bên mặt phẳng vòng quay, liên kết bằng thanh giằng ngang chống bão và ổ trục chính tại cao độ +62.5m."
+    },
+    {
+      "part_name": "SUN_WHEEL_100M_DOUBLE_TRUSS_RIM_AND_32_SPOKES",
+      "local_bbox_hint_m": [
+        100.0,
+        100.0,
+        8.5
+      ],
+      "geometry_guide": "Vành vòng quay giàn không gian đường kính ngoài 100.0m (đỉnh đạt đúng +115.0m), chia đều 32 nan hoa giàn thép hướng tâm gắn dải mesh/UV emissive cho hệ 13.000 đèn LED."
+    },
+    {
+      "part_name": "SUN_WHEEL_64_SUSPENDED_CABINS",
+      "local_bbox_hint_m": [
+        103.0,
+        103.0,
+        11.0
+      ],
+      "geometry_guide": "64 cabin hình trụ bo tròn (2.4m x 2.6m x 2.1m) treo tự cân bằng trọng lực quanh chu vi ngoài vành vòng quay mỗi góc 5.625 độ, luôn giữ sàn cabin nằm ngang."
+    },
+    {
+      "part_name": "SUN_WHEEL_BOARDING_STATION_AND_CLOCK_TOWER_29M",
+      "local_bbox_hint_m": [
+        108.0,
+        29.0,
+        56.0
+      ],
+      "geometry_guide": "Nhà ga lên xuống cabin cao 7.5m ngay dưới đáy vành vòng quay kết hợp khối Tháp Đồng Hồ 9 mặt cao 29.0m (diện tích đế 550m², rộng ~23.5m) đặt trong cùng bao biên 110.0m x 60.0m (cutout_radius_m=75.0m), chân móng min_y = -0.60m."
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Vòng quay Sun Wheel tại Asia Park – Niềm tự hào của Đà Nẵng (cao 115m, 64 cabin x 6 khách, 15 phút/vòng, 13.000 đèn LED trên 32 nan, khánh thành 18/07/2014 tại số 1 Phan Đăng Lưu) – Sun World Official",
+      "url": "https://sunworld.vn/vi/check-in/vong-quay-sun-wheel-tai-asia-park-niem-tu-hao-cua-da-nang-6125"
+    },
+    {
+      "title": "Asia Park – Mô hình công viên mới ở Việt Nam (Tháp Đồng Hồ diện tích 550m², cao 29m, 13 mặt đồng hồ và 9 kiểu kiến trúc văn hóa châu Á) – Cổng Thông tin Du lịch TP. Đà Nẵng",
+      "url": "https://danangfantasticity.com/asia-park-mo-hinh-cong-vien-moi-o-viet-nam"
+    },
+    {
+      "title": "Asia Park – Điểm đến khác biệt của du lịch Việt (Sun Wheel 115m & Tháp Đồng Hồ 29m, 550m², 13 mặt đồng hồ) – Báo điện tử VOV",
+      "url": "https://vov.vn/du-lich/asia-park-diem-den-khac-biet-cua-du-lich-viet-474541.vov"
+    },
+    {
+      "title": "Khám phá Sun Wheel Đà Nẵng – Vòng quay khổng lồ cao 115m tại số 1 Phan Đăng Lưu, Hòa Cường Bắc, Hải Châu – Saigon Star Travel",
+      "url": "https://saigonstartravel.com/sun-wheel-vong-quay-mat-troi-da-nang"
+    }
+  ]
+}

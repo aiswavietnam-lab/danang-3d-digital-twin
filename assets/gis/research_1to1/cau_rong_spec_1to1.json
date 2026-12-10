@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_01_BRIDGES_WATERFRONT",
+  "worker_id": "dn_loop_01_a4f9",
+  "generated_at_utc": "2026-12-10T01:41:00Z",
+  "landmark_id": "cau_rong",
+  "official_name": "Cầu Rồng (Dragon Bridge — Trục Nguyễn Văn Linh – Võ Văn Kiệt vượt Sông Hàn)",
+  "category": "bridges",
+  "tile_id": "T_E01_N00",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+  "downstream_hero_task_id": "HERO_1TO1_CAU_RONG",
+  "wgs84": {
+    "lat": 16.061,
+    "lon": 108.2275,
+    "osm_nominatim_ref_lat": 16.061168,
+    "osm_nominatim_ref_lon": 108.227897,
+    "datum": "WGS84",
+    "anchor_description": "Tâm nhịp vòm chính 200m của Cầu Rồng trên Sông Hàn, nối vòng xoay Nguyễn Văn Linh – Bạch Đằng (Hải Châu) với đường Võ Văn Kiệt (An Hải / Sơn Trà)"
+  },
+  "world_anchor_gltf": {
+    "x": 8288.68,
+    "y": 0.05,
+    "ground_y": 0.05,
+    "z": 4897.52,
+    "tile_id": "T_E01_N00",
+    "cutout_radius_m": 340.0,
+    "local_origin_rule": "Local Origin (0,0,0) tại mặt nước Sông Hàn y=+0.05m dưới tâm nhịp vòm chính; chân bệ trụ bê tông cắm âm min_y trong [-1.0, 0.0] m (-0.85m)"
+  },
+  "dimensions_real_m": {
+    "length_total_as_built_m": 666.565,
+    "length_nominal_m": 666.0,
+    "registry_span_m": [
+      666.0,
+      37.5
+    ],
+    "width_total_m": 37.5,
+    "carriageway_6_lanes_width_m": 24.5,
+    "lane_width_each_m": 3.75,
+    "central_dragon_median_width_m": 6.0,
+    "pedestrian_sidewalk_total_m": 5.0,
+    "pedestrian_sidewalk_each_m": 2.5,
+    "railing_and_edge_curb_total_m": 2.0,
+    "height_max_above_water_m": 38.0,
+    "deck_crown_elevation_m": 10.8,
+    "navigable_vertical_clearance_m": 7.0,
+    "navigable_horizontal_clearance_m": 50.0,
+    "steel_dragon_total_length_m": 568.0,
+    "dragon_head_length_m": 18.24,
+    "dragon_body_length_m": 530.0,
+    "dragon_lotus_tail_length_m": 19.37,
+    "arch_curvature_radius_m": 130.0,
+    "arch_steel_tube_diameter_m": 1.2,
+    "arch_steel_tube_count": 5,
+    "steel_dragon_total_mass_tons": 9000.0
+  },
+  "stories_or_spans": {
+    "structural_type": "Cầu vòm ống thép đơn (5 ống thép Ø1.2m ghép cụm hình thân Rồng thời Lý uốn lượn) kết hợp dầm hộp thép – bản mặt cầu bê tông liên hợp",
+    "total_spans": 8,
+    "main_arch_spans_count": 5,
+    "approach_spans_count": 3,
+    "span_arrangement_detail": "5 nhịp chính kết cấu thép hình Rồng (64,15m đuôi hoa sen bờ Tây + 128,0m nhịp bên Tây + 200,0m nhịp chính thông thuyền + 128,0m nhịp bên Đông + 72,0m nhịp đầu Rồng bờ Đông = 592,15m) + 3 nhịp dẫn bê tông dự ứng lực (~74,415m), tổng dài 666,565m",
+    "traffic_lanes": "6 làn xe cơ giới (3 làn mỗi chiều, rộng 24,5m) + dải phân cách trung tâm 6,0m đỡ vòm thân Rồng + 2 vỉa hè đi bộ mỗi bên 2,5m",
+    "designer_and_contractor": "Thiết kế: Louis Berger Group & Ammann & Whitney (Hoa Kỳ); Thi công: CIENCO 1, CIENCO 5, Công ty Cầu 75",
+    "construction_timeline": "Khởi công 19/07/2009, hợp long nhịp chính 2012, khánh thành 29/03/2013 (tổng vốn đầu tư ~1.739 tỷ VNĐ / 88 triệu USD)"
+  },
+  "orientation": {
+    "start_wgs84": {
+      "lat": 16.06086,
+      "lon": 108.22438
+    },
+    "end_wgs84": {
+      "lat": 16.06114,
+      "lon": 108.23062
+    },
+    "start_gltf_xz": [
+      7955.0,
+      4913.1
+    ],
+    "end_gltf_xz": [
+      8622.37,
+      4881.93
+    ],
+    "bearing_deg_clockwise_from_north": 87.33,
+    "gltf_rotation_y_rad": 0.04667,
+    "planar_chord_m": 668.1
+  },
+  "abutment_endpoints_1to1": {
+    "west_hai_chau_abutment": {
+      "name": "Mố Tây Đuôi Rồng Hoa Sen (Nút giao vòng xoay Nguyễn Văn Linh – Bạch Đằng – Bảo tàng Chăm, Hải Châu)",
+      "wgs84": {
+        "lat": 16.06086,
+        "lon": 108.22438
+      },
+      "gltf_xyz": {
+        "x": 7955.0,
+        "y": 4.8,
+        "z": 4913.1
+      },
+      "tile_id": "T_E01_N00"
+    },
+    "east_son_tra_abutment": {
+      "name": "Mố Đông Đầu Rồng Phun Lửa (Nút giao Võ Văn Kiệt – Trần Hưng Đạo – Cầu Tình Yêu, Sơn Trà)",
+      "wgs84": {
+        "lat": 16.06114,
+        "lon": 108.23062
+      },
+      "gltf_xyz": {
+        "x": 8622.37,
+        "y": 5.2,
+        "z": 4881.93
+      },
+      "tile_id": "T_E01_N00"
+    }
+  },
+  "satellite_gis_verification": {
+    "parent_gis_tile": "T_E01_N00",
+    "adjacent_south_tile": "T_E01_S01",
+    "river_channel_width_ew_m": 556.6,
+    "anchor_ matches_registry_0m": true,
+    "existing_hero_manifest_bearing_deg": 87.5,
+    "computed_wgs84_bearing_deg": 87.33,
+    "hero_glb_status": "HERO_1TO1_CAU_RONG đã dựng v1 (36.764 tris, 8 draw calls, 6.125 MB); hồ sơ này dùng làm chuẩn kiểm định QA và nâng cấp Pha 2 v2"
+  },
+  "materials_palette": [
+    {
+      "part": "dragon_arch_5Layer_golden_steel",
+      "material_name": "Thép ống vòm thân Rồng sơn chống ăn mòn biển 5 lớp màu vàng hoàng kim rực rỡ",
+      "base_color_hex": "#F2B705",
+      "roughness": 0.32,
+      "metallic": 0.78
+    },
+    {
+      "part": "dragon_head_and_lotus_tail_sculpt",
+      "material_name": "Thép đúc nghệ thuật Đầu Rồng thời Lý ngậm ngọc & Đuôi Rồng cách điệu hoa sen vàng đồng",
+      "base_color_hex": "#E5A100",
+      "roughness": 0.28,
+      "metallic": 0.84
+    },
+    {
+      "part": "composite_box_girder_white_grey",
+      "material_name": "Dầm hộp liên hợp thép – bê tông sơn trắng xám sáng phản xạ ánh nước Sông Hàn",
+      "base_color_hex": "#E2E6EC",
+      "roughness": 0.56,
+      "metallic": 0.15
+    },
+    {
+      "part": "asphalt_6lane_carriageway",
+      "material_name": "Mặt đường bê tông nhựa nóng 6 làn xe đại lộ Nguyễn Văn Linh – Võ Văn Kiệt",
+      "base_color_hex": "#2F3338",
+      "roughness": 0.84,
+      "metallic": 0.02
+    },
+    {
+      "part": "pedestrian_promenade_and_median",
+      "material_name": "Lề bộ hành lát đá granite xám hồng và bệ phân cách trung tâm 6m",
+      "base_color_hex": "#B8BEC6",
+      "roughness": 0.7,
+      "metallic": 0.02
+    },
+    {
+      "part": "arch_hanger_cables_and_railings",
+      "material_name": "Cáp treo đỡ mặt cầu bọc HDPE bạc sáng và lan can thép mạ crôm ven cầu",
+      "base_color_hex": "#CFD6DE",
+      "roughness": 0.26,
+      "metallic": 0.88
+    },
+    {
+      "part": "river_v_piers_concrete",
+      "material_name": "Trụ cầu bê tông cốt thép tạo dáng chữ V loe đỡ vòm rồng và mũi rẽ nước chống va tàu",
+      "base_color_hex": "#C5CBD2",
+      "roughness": 0.76,
+      "metallic": 0.02
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_character": "Hệ thống chiếu sáng kiến trúc LED thông minh Philips Color Kinetics (>2.500 bộ đèn công suất cao / ~15.000 điểm LED RGB) đổi màu theo sự kiện (Vàng Hoàng Kim -> Xanh Ngọc Lục Bảo -> Lam Biển Đông -> Đỏ Lễ Hội) kết hợp hiệu ứng phun lửa & phun nước 21:00 cuối tuần",
+    "dragon_body_philips_led_wash": {
+      "primary_gold_emissive_hex": "#FFD54F",
+      "secondary_emerald_hex": "#00E676",
+      "tertiary_ocean_blue_hex": "#00B0FF",
+      "festival_crimson_hex": "#FF1744",
+      "emissive_intensity": 5.2
+    },
+    "dragon_pearl_fire_breather_node": {
+      "position_local_m": [
+        284.0,
+        24.5,
+        0.0
+      ],
+      "fire_halo_emissive_hex": "#FF6D00",
+      "fire_reach_m": [
+        8.0,
+        10.0
+      ],
+      "fire_elevation_angle_deg": [
+        15.0,
+        45.0
+      ],
+      "water_mist_flow_l_per_s": 1944.0
+    },
+    "deck_streetlamps_and_soffit_wash": {
+      "pole_rows": 2,
+      "pole_height_above_deck_m": 10.0,
+      "pole_spacing_m": 28.0,
+      "color_temp_k": 3500,
+      "emissive_hex": "#FFE082",
+      "emissive_intensity": 3.6
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "DRAGON_ARCH_TUBES_AND_SCALES",
+      "description": "Cụm 5 ống vòm thép Ø1.2m uốn lượn hình sin dài 530m qua 5 nhịp kèm vảy rồng thép dọc sống lưng (bán kính cong 130m, đỉnh cao +38.0m)",
+      "recommended_tris": [
+        14000,
+        32000
+      ]
+    },
+    {
+      "mesh_name": "DRAGON_HEAD_EAST_AND_LOTUS_TAIL_WEST",
+      "description": "Đầu Rồng thời Lý ngậm ngọc hướng Đông dài 18.24m (nặng 194.1 tấn) và Đuôi Rồng hoa sen hướng Tây dài 19.37m (nặng 183.9 tấn)",
+      "recommended_tris": [
+        8000,
+        22000
+      ]
+    },
+    {
+      "mesh_name": "BRIDGE_DECK_COMPOSITE_GIRDER_6LANES",
+      "description": "Dầm hộp liên hợp và bản mặt cầu dài 666.0m rộng 37.5m (6 làn xe 24.5m, dải phân cách 6.0m, 2 vỉa hè 2.5m)",
+      "recommended_tris": [
+        5000,
+        12000
+      ]
+    },
+    {
+      "mesh_name": "BRIDGE_HANGER_RODS_AND_RAILINGS",
+      "description": "Hệ thanh treo cáp đôi nối từ vòm rồng xuống dầm mặt cầu, lan can bộ hành và hai dãy cột đèn chiếu sáng",
+      "recommended_tris": [
+        5000,
+        14000
+      ]
+    },
+    {
+      "mesh_name": "BRIDGE_RIVER_PIERS_AND_ABUTMENTS",
+      "description": "Các trụ sông bê tông chữ V trên bệ cọc khoan nhồi cắm xuống cao độ min_y = -0.85m cùng 2 mố cầu hai bờ",
+      "recommended_tris": [
+        4000,
+        10000
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Sun World – Thông số kỹ thuật chi tiết Cầu Rồng Đà Nẵng (dài 666m, rộng 37,5m, rồng thép 568m nặng 9.000 tấn, đầu rồng 18,24m, đuôi 19,37m)",
+      "url": "https://sunworld.vn/vi/cam-nang-du-lich/cau-rong-da-nang-vi-tri-gio-phun-lua-va-tip-check-in-moi-nhat-2024-5453"
+    },
+    {
+      "title": "Kênh Xây Dựng – Hồ sơ thiết kế Cầu Rồng Đà Nẵng (666,565m; sơ đồ nhịp 64,15m + 128m + 200m + 128m + 72m)",
+      "url": "https://kenhxaydung.vn/tai-lieu/bv-ho-so-thiet-ke-cau-rong"
+    },
+    {
+      "title": "iVIVU – Kiến trúc Cầu Rồng Đà Nẵng, Louis Berger thiết kế & hệ thống chiếu sáng LED thông minh Philips (>2.500 bộ đèn)",
+      "url": "https://www.ivivu.com/blog/2022/09/cau-rong-da-nang-bieu-tuong-moi-cua-thanh-pho-trong-thoi-hoi-nhap/"
+    },
+    {
+      "title": "Tour Trips – Hồ sơ thực địa, tọa độ OSM (16.061168, 108.227897) và vận hành Cầu Rồng Đà Nẵng",
+      "url": "https://tourtrips.org/blogs/local/cau-rong-da-nang"
+    }
+  ]
+}

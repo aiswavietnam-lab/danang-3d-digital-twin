@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_02_BANA_SONTRA_HAIVAN",
+  "worker_id": "dn_loop_01_b7c3",
+  "generated_at_utc": "2026-12-10T03:15:00Z",
+  "landmark_id": "lang_phap_bana",
+  "official_name": "Quần thể Làng Pháp & Đỉnh Núi Chúa — Sun World Ba Na Hills",
+  "category": "bana_sontra_haivan",
+  "tile_id": "T_W02_S01",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bana_sontra_haivan",
+  "downstream_hero_task_id": "HERO_1TO1_LANG_PHAP_BANA",
+  "wgs84": {
+    "lat": 15.9979,
+    "lon": 107.9882
+  },
+  "world_anchor_gltf": {
+    "x": -17304.63,
+    "y": 1453.67,
+    "z": 11919.11,
+    "ground_y_m": 1453.67,
+    "cutout_radius_m": 180.0,
+    "anchor_error_m": 0.0
+  },
+  "satellite_gis_verification": {
+    "tile_id": "T_W02_S01",
+    "blend_tag": "T_m2_m1",
+    "tile_bounds_gltf": {
+      "x_min": -25000.0,
+      "x_max": -15000.0,
+      "z_min": 5000.0,
+      "z_max": 15000.0
+    },
+    "tile_bounds_wgs84": {
+      "lat_min": 15.970207,
+      "lat_max": 16.060079,
+      "lon_min": 107.916248,
+      "lon_max": 108.009749
+    },
+    "tile_elevation_range_m": {
+      "min_y_m": 146.49,
+      "max_y_m": 1486.898,
+      "median_y_m": 532.009
+    },
+    "tile_counts": {
+      "highrise_polys": 0,
+      "lowrise_polys": 2024,
+      "roads_main_polys": 218,
+      "roads_alley_polys": 791,
+      "trees": 4500
+    },
+    "satellite_asset": "01_DATA_REFS/gis_tiles/T_W02_S01_satellite.jpg",
+    "verification_sheet": "01_DATA_REFS/references/DATA_02_BANA_SONTRA_HAIVAN_sat_ref.png"
+  },
+  "dimensions_real_m": {
+    "total_complex_area_m2": 45300.0,
+    "footprint_span_x_m": 260.0,
+    "footprint_span_z_m": 210.0,
+    "max_spire_height_m": 58.0,
+    "summit_elevation_asl_m": 1487.0,
+    "registry_ground_y_m": 1453.67,
+    "lunar_castle_area_m2": 38000.0,
+    "fantasy_park_indoor_area_m2": 21000.0,
+    "st_denis_church_est_height_m": 42.0,
+    "typical_chateau_eave_height_m": 18.0,
+    "plaza_du_dome_diameter_m": 48.0,
+    "overall_envelope_m": {
+      "length_x_m": 260.0,
+      "width_z_m": 210.0,
+      "height_y_m": 58.0
+    }
+  },
+  "stories_or_spans": {
+    "structure_type": "Medieval-to-19th-century French Gothic & Renaissance mountaintop village complex",
+    "zones_count": 7,
+    "buildings_count": 32,
+    "typical_stories": "3 to 7 stories with steep pitched slate mansard roofs and conical turrets",
+    "key_substructures": [
+      "Thánh đường St. Denis (Gothic ribbed vaults, twin spires, rose stained-glass window)",
+      "Quảng trường Du Dôme (central cobblestone square with fountain & arcade)",
+      "Khách sạn Mercure Danang French Village & Lâu đài Château de Chenonceau",
+      "Làng Bretagne, Làng Conques Aveyron, Làng Apremont sur Allier",
+      "Lâu đài Mặt Trăng (Lunar Castle — 38,000 m², 4 levels, 2,000-seat Moon Square)"
+    ],
+    "developer": "Sun Group (Sun World Ba Na Hills)"
+  },
+  "orientation": {
+    "layout_axis": "Northeast–Southwest terraced summit plateau around Place du Dôme between Debay and Morin cable car stations",
+    "facing_direction": "St. Denis Cathedral facade faces central Du Dôme Plaza; perimeter hotel wings overlook eastern valley and western Truong Son peaks",
+    "local_origin_rule": "Local Origin (0,0,0) at Place du Dôme central plaza elevation; terraced foundations extend min_y in [-1.0, 0.0]"
+  },
+  "materials_palette": [
+    {
+      "material_id": "mat_french_limestone_ashlar",
+      "part": "St. Denis Cathedral walls, chateau facades, Gothic buttresses & arched colonnades",
+      "base_color_hex": "#C8BFA8",
+      "metallic": 0.0,
+      "roughness": 0.78,
+      "notes": "Weathered warm French limestone & rough-hewn granite masonry"
+    },
+    {
+      "material_id": "mat_slate_mansard_roof",
+      "part": "Steep Gothic gables, mansard roofs & conical castle turrets",
+      "base_color_hex": "#2E3540",
+      "metallic": 0.08,
+      "roughness": 0.56,
+      "notes": "Dark blue-grey French natural slate shingles with dormer windows"
+    },
+    {
+      "material_id": "mat_cobblestone_plaza",
+      "part": "Place du Dôme paving, stepped promenades & village lanes",
+      "base_color_hex": "#7E7A74",
+      "metallic": 0.0,
+      "roughness": 0.84,
+      "notes": "Fan-pattern dark grey granite cobbles with damp mountain sheen"
+    },
+    {
+      "material_id": "mat_stained_glass_gothic",
+      "part": "St. Denis rose window & pointed lancet windows",
+      "base_color_hex": "#355C8A",
+      "accent_hex": "#C98A2E",
+      "metallic": 0.15,
+      "roughness": 0.14,
+      "notes": "Translucent jewel-toned stained glass with dark lead tracery"
+    },
+    {
+      "material_id": "mat_wrought_iron_trim",
+      "part": "Roof cresting, Juliet balconies, vintage streetlamp posts & spire crosses",
+      "base_color_hex": "#22252A",
+      "metallic": 0.82,
+      "roughness": 0.42,
+      "notes": "Matte black forged wrought iron"
+    }
+  ],
+  "night_lighting_spec": {
+    "enabled": true,
+    "mode": "Warm European castle floodlighting + glowing Gothic stained glass + vintage cobblestone lantern network",
+    "facade_flood_kelvin": 2700,
+    "facade_emissive_hex": "#FFCC7A",
+    "window_warm_kelvin": 2900,
+    "window_emissive_hex": "#FFD99B",
+    "spire_accent_hex": "#FFE7B3",
+    "notes": "Warm amber architectural uplights accentuate turrets, arches and Place du Dôme fountain against evening cloud cover"
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "st_denis_cathedral_hero",
+      "desc": "Gothic church with pointed arches, flying buttresses, rose window & steep twin spires",
+      "tri_budget_share": 0.25
+    },
+    {
+      "part_id": "place_du_dome_and_fountain",
+      "desc": "Central cobblestone plaza, stepped terraces, ornate stone fountain & vintage lampposts",
+      "tri_budget_share": 0.15
+    },
+    {
+      "part_id": "mercure_chateau_blocks",
+      "desc": "Cluster of 3–7 story French castle wings (Chenonceau, Brittany, Conques) with mansard slate roofs & dormers",
+      "tri_budget_share": 0.35
+    },
+    {
+      "part_id": "conical_turrets_and_spires",
+      "desc": "Conical castle towers, wrought-iron roof finials & arched bridges",
+      "tri_budget_share": 0.15
+    },
+    {
+      "part_id": "retaining_walls_and_skirt",
+      "desc": "Stone retaining terraces conforming to 1,453.67m–1,487m summit slope (min_y in [-1.0, 0.0])",
+      "tri_budget_share": 0.1
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Bà Nà – Wikipedia tiếng Việt",
+      "url": "https://vi.wikipedia.org/wiki/B%C3%A0_N%C3%A0"
+    },
+    {
+      "title": "Ba Na Hills có gì hay? Khám phá tất tần tật về Bà Nà - Sun World",
+      "url": "https://sunworld.vn/vi/banahills/an-choi/ba-na-hills-co-gi-hay-kham-pha-tat-tan-tat-ve-ba-na-1955"
+    },
+    {
+      "title": "Làng Pháp Bà Nà Hills có gì đặc biệt - Du lịch Bà Nà",
+      "url": "https://dulichbana.com.vn/lang-phap-ba-na-hills-co-gi-dac-biet/"
+    }
+  ]
+}

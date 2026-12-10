@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_01_BRIDGES_WATERFRONT",
+  "worker_id": "dn_loop_01_a4f9",
+  "generated_at_utc": "2026-12-10T01:41:00Z",
+  "landmark_id": "cau_thuan_phuoc",
+  "official_name": "Cầu Thuận Phước (Cầu treo dây võng cửa biển Vịnh Đà Nẵng — Nguyễn Tất Thành – Mân Quang)",
+  "category": "bridges",
+  "tile_id": "T_E01_N00",
+  "target_drive_subfolder": "02_ASSETS_3D/landmarks/bridges",
+  "downstream_hero_task_id": "HERO_1TO1_CAU_THUAN_PHUOC",
+  "wgs84": {
+    "lat": 16.0947,
+    "lon": 108.2208,
+    "osm_nominatim_ref_lat": 16.095064,
+    "osm_nominatim_ref_lon": 108.220448,
+    "datum": "WGS84",
+    "anchor_description": "Tâm nhịp chính dây võng 405m của Cầu Thuận Phước tại cửa Sông Hàn đổ ra Vịnh Đà Nẵng, nối đại lộ ven biển Nguyễn Tất Thành (Thuận Phước, Hải Châu) với trục Lê Đức Thọ – cầu Mân Quang (Nại Hiên Đông, Sơn Trà)"
+  },
+  "world_anchor_gltf": {
+    "x": 7572.11,
+    "y": 0.05,
+    "ground_y": 0.05,
+    "z": 1146.56,
+    "tile_id": "T_E01_N00",
+    "cutout_radius_m": 450.0,
+    "local_origin_rule": "Local Origin (0,0,0) tại mặt nước cửa biển Sông Hàn y=+0.05m ngay giữa 2 trụ tháp chính (cách tâm mỗi tháp ±202.5m dọc trục cầu); bệ cọc tháp và trụ dẫn cắm âm min_y trong [-1.0, 0.0] m (-0.95m)"
+  },
+  "dimensions_real_m": {
+    "length_total_bridge_m": 1856.0,
+    "length_project_corridor_m": 2119.0,
+    "registry_span_m": [
+      1856.0,
+      18.0
+    ],
+    "width_total_m": 18.0,
+    "carriageway_4_lanes_width_m": 14.0,
+    "bicycle_and_pedestrian_shoulders_total_m": 4.0,
+    "suspension_3span_unit_length_m": 655.0,
+    "main_central_suspension_span_m": 405.0,
+    "side_suspension_span_each_m": 125.0,
+    "west_approach_viaduct_length_m": 600.5,
+    "east_approach_viaduct_length_m": 600.5,
+    "pylon_count": 2,
+    "pylon_spacing_center_to_center_m": 405.0,
+    "height_pylon_above_pile_cap_m": 80.0,
+    "height_pylon_total_structural_m": 92.0,
+    "navigable_vertical_clearance_m": 27.0,
+    "deck_crown_elevation_m": 30.2,
+    "steel_streamlined_box_girder_depth_m": 2.6,
+    "main_parabolic_cable_diameter_m": 0.36,
+    "hanger_spacing_m": 12.5,
+    "design_axle_load_tons": 13.0
+  },
+  "stories_or_spans": {
+    "structural_type": "Cầu treo dây võng 3 nhịp liên tục dầm hộp thép khí động học mỏng kết hợp 2 trụ tháp cổng chữ H bằng BTCT cao 80m và cầu dẫn dầm hộp BTCT dự ứng lực hai bờ (cầu treo dây võng dài nhất Việt Nam)",
+    "total_spans": 33,
+    "suspension_spans_count": 3,
+    "approach_viaduct_spans_count": 30,
+    "span_arrangement_detail": "Phần cầu treo dây võng chính ở giữa cửa sông dài 655,0m gồm 3 nhịp liên tục (125,0m + 405,0m + 125,0m, khẩu độ nhịp chính 405,0m lớn nhất Việt Nam) neo vào 2 mố neo trọng lực khổng lồ + 2 cầu dẫn dầm BTCT dự ứng lực dốc lên tĩnh không 27m ở bờ Tây Hải Châu (~600,5m, ~15 nhịp × 40m) và bờ Đông Sơn Trà (~600,5m, ~15 nhịp × 40m), tổng chiều dài cầu 1.856,0m",
+    "traffic_lanes": "4 làn xe cơ giới (ô tô & xe máy) + 2 làn xe thô sơ/xe đạp + 2 lề bộ hành có lan can chắn gió cửa biển, tổng bề rộng 18,0m, tải trọng thiết kế 13 tấn",
+    "designer_and_contractor": "Thiết kế: Liên danh TECCO 533 & Viện Thiết kế cầu đường số 2 Trung Quốc; Thi công: Công ty Cơ khí XDCT 623, CIENCO 6, Tổng công ty XD Thăng Long",
+    "construction_timeline": "Khởi công 16/01/2003, thông xe kỹ thuật 25/03/2009, khánh thành 19/07/2009 (vốn đầu tư ~1.000 tỷ VNĐ)"
+  },
+  "orientation": {
+    "start_wgs84": {
+      "lat": 16.09096,
+      "lon": 108.21308
+    },
+    "end_wgs84": {
+      "lat": 16.09844,
+      "lon": 108.22852
+    },
+    "start_gltf_xz": [
+      6746.45,
+      1562.87
+    ],
+    "end_gltf_xz": [
+      8397.77,
+      730.24
+    ],
+    "bearing_deg_clockwise_from_north": 63.24,
+    "gltf_rotation_y_rad": 0.46702,
+    "planar_chord_m": 1849.36
+  },
+  "abutment_endpoints_1to1": {
+    "west_hai_chau_abutment": {
+      "name": "Mố Tây Cầu Thuận Phước (Đầu tuyến đường ven biển Nguyễn Tất Thành – Như Nguyệt, phường Thuận Phước, Hải Châu)",
+      "wgs84": {
+        "lat": 16.09096,
+        "lon": 108.21308
+      },
+      "gltf_xyz": {
+        "x": 6746.45,
+        "y": 4.2,
+        "z": 1562.87
+      },
+      "tile_id": "T_E01_N00"
+    },
+    "east_son_tra_abutment": {
+      "name": "Mố Đông Cầu Thuận Phước (Đầu trục Lê Đức Thọ dẫn sang cầu Mân Quang – Hoàng Sa, phường Nại Hiên Đông, Sơn Trà)",
+      "wgs84": {
+        "lat": 16.09844,
+        "lon": 108.22852
+      },
+      "gltf_xyz": {
+        "x": 8397.77,
+        "y": 4.5,
+        "z": 730.24
+      },
+      "tile_id": "T_E01_N00"
+    }
+  },
+  "satellite_gis_verification": {
+    "parent_gis_tile": "T_E01_N00",
+    "estuary_water_crossing_width_m": 615.2,
+    "satellite_measured_bearing_deg": 65.31,
+    "computed_wgs84_bearing_deg": 63.24,
+    "anchor_matches_registry_0m": true,
+    "hero_glb_status": "HERO_1TO1_CAU_THUAN_PHUOC đang ở trạng thái pending — BẮT BUỘC dùng trực tiếp hồ sơ 1:1 này để dựng cau_thuan_phuoc.glb đạt 20.000–95.000 tris"
+  },
+  "materials_palette": [
+    {
+      "part": "twin_h_portal_pylons_white_concrete",
+      "material_name": "Bê tông cốt thép 2 trụ tháp đôi khung cổng cao 80m sơn chống muối biển trắng sáng",
+      "base_color_hex": "#EAEFF5",
+      "roughness": 0.6,
+      "metallic": 0.04
+    },
+    {
+      "part": "parabolic_main_suspension_cables_red",
+      "material_name": "2 dây cáp chủ dây võng parabol Ø0.36m bọc vỏ chống ăn mòn màu đỏ cam sẫm",
+      "base_color_hex": "#C83E2B",
+      "roughness": 0.38,
+      "metallic": 0.25
+    },
+    {
+      "part": "vertical_steel_suspender_hangers",
+      "material_name": "Hệ dây treo thẳng đứng cáp thép mạ kẽm nối từ cáp chủ xuống dầm hộp cách khoảng 12.5m",
+      "base_color_hex": "#C4CCD4",
+      "roughness": 0.28,
+      "metallic": 0.86
+    },
+    {
+      "part": "streamlined_steel_box_girder_655m",
+      "material_name": "Dầm hộp thép mỏng vát cánh khí động học chống bão vịnh Đà Nẵng sơn trắng xám bạc",
+      "base_color_hex": "#DCE2E8",
+      "roughness": 0.44,
+      "metallic": 0.62
+    },
+    {
+      "part": "approach_viaducts_and_gravity_anchorages",
+      "material_name": "2 mố neo cáp trọng lực khổng lồ và 30 nhịp cầu dẫn dầm BTCT dự ứng lực xám nhạt",
+      "base_color_hex": "#C7CDD4",
+      "roughness": 0.76,
+      "metallic": 0.03
+    },
+    {
+      "part": "asphalt_4lane_estuary_deck",
+      "material_name": "Mặt đường bê tông nhựa 4 làn xe + làn xe thô sơ uốn cong vồng cao +30.2m qua cửa vịnh",
+      "base_color_hex": "#2E3237",
+      "roughness": 0.83,
+      "metallic": 0.02
+    }
+  ],
+  "night_lighting_spec": {
+    "lighting_character": "Chuỗi hạt ngọc ánh sáng LED chạy dọc theo đường cong parabol của 2 dây cáp chủ dài 655m và các dây treo đứng, kết hợp đèn pha trắng – vàng hắt sáng 2 trụ tháp đôi 80m nổi bật giữa cửa biển Vịnh Đà Nẵng",
+    "parabolic_cable_necklace_leds": {
+      "node_spacing_m": 6.25,
+      "primary_warm_gold_hex": "#FFD54F",
+      "secondary_amber_coral_hex": "#FF8A65",
+      "festival_cyan_white_hex": "#84FFFF",
+      "emissive_intensity": 5.0
+    },
+    "portal_pylon_architectural_flood": {
+      "tower_count": 2,
+      "aviation_obstruction_red_top_80m_hex": "#FF1744",
+      "tower_shaft_warm_white_hex": "#FFF8E1",
+      "emissive_intensity": 4.2
+    },
+    "viaduct_and_deck_streetlamps": {
+      "pole_rows": 2,
+      "pole_height_above_deck_m": 9.5,
+      "pole_spacing_m": 30.0,
+      "color_temp_k": 3000,
+      "emissive_hex": "#FFCC80",
+      "emissive_intensity": 3.6
+    },
+    "maritime_channel_27m_clearance_beacons": {
+      "midspan_green_hex": "#00E676",
+      "pylon_fender_red_hex": "#FF3D00",
+      "emissive_intensity": 4.6
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "mesh_name": "TWIN_PORTAL_PYLONS_80M_AND_FENDERS",
+      "description": "2 trụ tháp cổng chữ H bằng BTCT cao +80.0m đặt cách nhau đúng 405.0m (±202.5m từ tâm cầu), mỗi tháp có 3 dầm ngang giằng cổng và bệ cọc chống va tàu ngập tới min_y = -0.95m",
+      "recommended_tris": [
+        7000,
+        16000
+      ]
+    },
+    {
+      "mesh_name": "PARABOLIC_MAIN_CABLES_AND_VERTICAL_HANGERS",
+      "description": "2 dây cáp chủ võng parabol Ø0.36m trải dài qua 3 nhịp (125m + 405m + 125m = 655m), yên ngựa đỉnh tháp và ~100 cặp dây treo đứng xuống mặt cầu",
+      "recommended_tris": [
+        10000,
+        26000
+      ]
+    },
+    {
+      "mesh_name": "SUSPENSION_STEEL_BOX_GIRDER_655M",
+      "description": "Dầm hộp thép khí động học mỏng cao 2.6m rộng 18.0m vồng cong tạo tĩnh không thông thuyền 27.0m giữa cửa biển",
+      "recommended_tris": [
+        5000,
+        12000
+      ]
+    },
+    {
+      "mesh_name": "GRAVITY_ANCHORAGES_AND_APPROACH_VIADUCTS_1201M",
+      "description": "2 khối mố neo cáp chủ trọng lực tại ranh giới ±327.5m cùng 2 nhánh cầu dẫn dầm hộp BTCT dự ứng lực dài 2×600.5m và dãy trụ dẫn hai bờ Hải Châu – Sơn Trà",
+      "recommended_tris": [
+        8000,
+        20000
+      ]
+    },
+    {
+      "mesh_name": "DECK_LANES_RAILINGS_AND_LED_NECKLACE",
+      "description": "Mặt đường nhựa 4 làn xe + lề bộ hành dài 1.856m, lan can thép chắn gió vịnh, hệ cột đèn cao áp và chuỗi đèn LED dọc cáp chủ",
+      "recommended_tris": [
+        6000,
+        16000
+      ]
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Wikipedia tiếng Việt – Cầu Thuận Phước (dài 1.856m, rộng 18m, 3 nhịp dây võng 655m, nhịp chính 405m, 2 tháp cao 80m từ bệ cọc, tĩnh không 27m, tải trọng 13 tấn)",
+      "url": "https://vi.wikipedia.org/wiki/C%E1%BA%A7u_Thu%E1%BA%ADn_Ph%C6%B0%E1%BB%9Bc"
+    },
+    {
+      "title": "Kho dữ liệu Văn hóa số Quốc gia (cdt.gov.vn) – Hồ sơ bản ghi Cầu Thuận Phước (TECCO 533 & Viện Thiết kế cầu đường số 2 thiết kế, khởi công 16/01/2003, khánh thành 19/07/2009)",
+      "url": "https://cdt.gov.vn/data/cau-thuan-phuoc"
+    },
+    {
+      "title": "Tour Trips – Thông số kỹ thuật thực địa (125m + 405m + 125m), tọa độ OSM (16.095064, 108.220448) và chiếu sáng đêm Cầu Thuận Phước",
+      "url": "https://tourtrips.org/blogs/local/cau-thuan-phuoc-da-nang"
+    },
+    {
+      "title": "Báo Dân Trí – Chiêm ngưỡng 4 cây cầu ấn tượng nối đôi bờ Sông Hàn ở Đà Nẵng",
+      "url": "https://dantri.com.vn/thoi-su/chiem-nguong-4-cay-cau-an-tuong-noi-doi-bo-song-han-o-da-nang-20201114214748290.htm"
+    }
+  ]
+}

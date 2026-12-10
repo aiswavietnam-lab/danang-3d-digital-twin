@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0.0",
+  "project": "DANANG_3D_DIGITAL_TWIN",
+  "task_id": "DATA_05_SONTRA_RESORTS_BEACHES",
+  "worker_id": "dn_loop_11_f536",
+  "landmark_id": "non_nuoc_resort_strip",
+  "target_id": "non_nuoc_resort_strip",
+  "official_name": "Dải Resort 5 Sao Ven Biển Bắc Mỹ An – Non Nước (Furama–Ariyana, Hyatt Regency, Sheraton Grand 250m Pool, Trục Trường Sa)",
+  "category": "cbd_skyscrapers",
+  "tile_id": "T_E01_S01",
+  "secondary_tiles": [
+    "T_E01_N00"
+  ],
+  "wgs84": {
+    "lat": 16.0398,
+    "lon": 108.2508,
+    "sub_sites": [
+      {
+        "name": "Cụm Furama Resort & Cung Hội Nghị Ariyana (Neo Bắc)",
+        "lat": 16.0398,
+        "lon": 108.2508,
+        "gltf_x": 10780.64,
+        "ground_y_m": 9.83,
+        "gltf_z": 7256.84,
+        "tile_id": "T_E01_S01",
+        "note": "105–107 Võ Nguyên Giáp, P. Khuê Mỹ, Q. Ngũ Hành Sơn; toàn khu ~30 ha, 198 phòng + 70 villa + 3 tháp Ariyana 25 tầng"
+      },
+      {
+        "name": "Hyatt Regency Danang Resort & Spa (Trục Trường Sa)",
+        "lat": 16.0172,
+        "lon": 108.2612,
+        "gltf_x": 11892.92,
+        "ground_y_m": 6.5,
+        "gltf_z": 9771.69,
+        "tile_id": "T_E01_S01",
+        "note": "Số 5 Trường Sa, P. Hòa Hải, Q. Ngũ Hành Sơn; cụm resort 5 sao + căn hộ biển thấp tầng gần Ngũ Hành Sơn"
+      },
+      {
+        "name": "Bãi biển Non Nước Trung tâm (Chân núi Ngũ Hành Sơn)",
+        "lat": 16.0025,
+        "lon": 108.2688,
+        "gltf_x": 12705.75,
+        "ground_y_m": 1.2,
+        "gltf_z": 11407.31,
+        "tile_id": "T_E01_S01",
+        "note": "Dải bãi biển dài 5 km trải dọc chân danh thắng Ngũ Hành Sơn, cát trắng mịn, nước xanh ngọc"
+      },
+      {
+        "name": "Sheraton Grand Danang Resort & Convention Center (Neo Nam)",
+        "lat": 15.9845,
+        "lon": 108.2775,
+        "gltf_x": 13636.22,
+        "ground_y_m": 5.8,
+        "gltf_z": 13409.94,
+        "tile_id": "T_E01_S01",
+        "note": "35 Trường Sa, P. Hòa Hải; 258 phòng, bể bơi vô cực dài 250 m, Ballroom 1.400 m² tổ chức Gala Dinner APEC 2017"
+      }
+    ]
+  },
+  "world_anchor_gltf": {
+    "x": 10780.64,
+    "y": 9.83,
+    "z": 7256.84,
+    "ground_y": 9.83,
+    "cutout_radius_m": 210.0,
+    "registry_span_m": [
+      340.0,
+      260.0
+    ],
+    "registry_height_m": 34.0,
+    "gis_tile_elevation_m": {
+      "min_y_m": -0.3,
+      "max_y_m": 87.758,
+      "median_y_m": 3.859
+    },
+    "gis_tile_counts": {
+      "highrise_polys": 2301,
+      "lowrise_polys": 1227666,
+      "roads_main_polys": 14629,
+      "roads_alley_polys": 49543,
+      "trees": 4462
+    }
+  },
+  "dimensions_real_m": {
+    "non_nuoc_coastal_strip": {
+      "beach_length_m": 5000.0,
+      "truong_sa_arterial_width_m": 45.0,
+      "resort_plot_depth_road_to_sea_m": [
+        280.0,
+        420.0
+      ],
+      "sand_berm_width_m": [
+        40.0,
+        65.0
+      ],
+      "site_elevation_range_m": [
+        1.0,
+        12.0
+      ],
+      "building_coverage_ratio_pct": [
+        15.0,
+        22.0
+      ]
+    },
+    "furama_ariyana_complex": {
+      "total_master_area_ha": 30.0,
+      "furama_resort_area_ha": 20.0,
+      "ariyana_suites_parcel_ha": 4.0,
+      "building_density_max_pct": 20.0,
+      "furama_hotel_rooms": 198,
+      "furama_pool_villas": 70,
+      "ariyana_towers_count": 3,
+      "ariyana_tower_stories": 25,
+      "ariyana_tower_height_est_m": 88.0,
+      "furama_lowrise_roof_height_m": 18.0
+    },
+    "sheraton_grand_danang": {
+      "rooms_total": 258,
+      "infinity_pool_length_m": 250.0,
+      "infinity_pool_depth_adult_m": 1.2,
+      "infinity_pool_depth_kids_m": 0.4,
+      "convention_center_area_m2": 3300.0,
+      "grand_ballroom_area_m2": 1400.0,
+      "function_rooms_count": 14,
+      "opened_year": 2018,
+      "wing_height_m": 24.0
+    },
+    "resort_landscape_and_vegetation": {
+      "coconut_and_tropical_canopy_pct": 45.0,
+      "lagoon_and_pool_water_surface_pct": 12.0,
+      "palm_height_m": [
+        8.0,
+        13.0
+      ],
+      "casuarina_coastal_buffer_width_m": 18.0
+    }
+  },
+  "stories_or_spans": {
+    "furama_opened_year": 1997,
+    "furama_hotel_wing_stories": 4,
+    "furama_villa_stories": 2,
+    "ariyana_tower_stories": 25,
+    "sheraton_grand_stories": 6,
+    "strip_typical_villa_stories": [
+      1,
+      2
+    ],
+    "strip_typical_resort_wing_stories": [
+      4,
+      6
+    ],
+    "strip_coastal_highrise_accents_stories": [
+      12,
+      25
+    ]
+  },
+  "materials_palette": [
+    {
+      "part": "cham_french_terracotta_roof_tiles",
+      "material": "Ngói đất nung đỏ nâu kiểu mái dốc Chăm–Pháp (Furama & biệt thự Non Nước)",
+      "base_color_hex": "#9E4B33",
+      "roughness": 0.74,
+      "metallic": 0.0
+    },
+    {
+      "part": "resort_stucco_limestone_walls",
+      "material": "Tường sơn vữa kem ấm & đá vôi nhiệt đới chống ăn mòn muối biển",
+      "base_color_hex": "#EAE0CE",
+      "roughness": 0.68,
+      "metallic": 0.0
+    },
+    {
+      "part": "ariyana_and_modern_resort_curtain_wall",
+      "material": "Kính Low-E xanh dịu & lam nhôm chắn nắng trắng ban công",
+      "base_color_hex": "#7FA9BA",
+      "roughness": 0.16,
+      "metallic": 0.35
+    },
+    {
+      "part": "infinity_pool_mosaic_water",
+      "material": "Nước hồ bơi vô cực lát gạch mosaic xanh lam (Sheraton 250m & Furama)",
+      "base_color_hex": "#1B9AAA",
+      "roughness": 0.08,
+      "metallic": 0.05
+    },
+    {
+      "part": "tropical_timber_deck_and_pergola",
+      "material": "Gỗ teak tự nhiên chống ẩm cho sàn hồ bơi & mái hiên resort",
+      "base_color_hex": "#7A5234",
+      "roughness": 0.72,
+      "metallic": 0.0
+    },
+    {
+      "part": "non_nuoc_beach_sand_and_palms",
+      "material": "Cát trắng Non Nước mịn & thảm dừa biển, phi lao xanh thẫm",
+      "base_color_hex": "#E6DCC6",
+      "roughness": 0.87,
+      "metallic": 0.0
+    }
+  ],
+  "night_lighting_spec": {
+    "infinity_pools_underwater": {
+      "color_hex": "#33D1E8",
+      "kelvin": 6500,
+      "emissive_intensity": 2.2,
+      "note": "Đèn LED âm nước dọc trục hồ bơi vô cực 250 m Sheraton Grand & hồ bơi Furama"
+    },
+    "villa_gardens_and_roof_eaves": {
+      "color_hex": "#FFC980",
+      "kelvin": 2700,
+      "emissive_intensity": 1.6,
+      "note": "Đèn lồng Hội An/đèn trụ sân vườn ấm áp rọi tán dừa và mái ngói dốc"
+    },
+    "truong_sa_arterial_and_convention_facade": {
+      "color_hex": "#FFE2AD",
+      "kelvin": 3500,
+      "emissive_intensity": 2.0,
+      "note": "Chiếu sáng mặt đứng Cung Hội nghị Ariyana, sảnh đón khách & trục đường Trường Sa"
+    }
+  },
+  "mesh_blueprint_parts": [
+    {
+      "part_id": "furama_cham_french_wings_and_villas",
+      "geometry": "Khối khách sạn 4 tầng mái ngói Chăm–Pháp, 70 cụm biệt thự hồ bơi 2 tầng & hồ bơi lagoon hướng biển",
+      "lod_target": "LOD3_HERO"
+    },
+    {
+      "part_id": "ariyana_convention_and_towers",
+      "geometry": "Cung Hội nghị Quốc tế Ariyana kết nối khối đế cảnh quan & tổ hợp tháp nghỉ dưỡng ven đường Võ Nguyên Giáp",
+      "lod_target": "LOD3_HERO"
+    },
+    {
+      "part_id": "sheraton_grand_wings_and_250m_pool",
+      "geometry": "Hai cánh khách sạn 6 tầng đối xứng kẹp trục hồ bơi vô cực thẳng dài 250 m từ lobby ra sát mép cát Non Nước + khối Ballroom 1.400 m²",
+      "lod_target": "LOD3_HERO"
+    },
+    {
+      "part_id": "non_nuoc_resort_villa_clusters",
+      "geometry": "Các cụm biệt thự nghỉ dưỡng mật độ thấp 15–22% (Hyatt Regency, Vinpearl/Marriott, Naman) xen kẽ vườn dừa nhiệt đới",
+      "lod_target": "LOD2_MICROBLOCK"
+    },
+    {
+      "part_id": "truong_sa_corridor_and_5km_beach",
+      "geometry": "Trục đại lộ Trường Sa rộng 45 m song song dải cát Non Nước dài 5 km bám chân núi Ngũ Hành Sơn",
+      "lod_target": "LOD2_TERRAIN"
+    }
+  ],
+  "reference_sources": [
+    {
+      "title": "Bãi biển Non Nước: Điểm đến mùa hè tại Đà Nẵng — Traveloka",
+      "url": "https://www.traveloka.com/vi-vn/explore/activities/review-bai-bien-non-nuoc/535695",
+      "verified_facts": "P. Hòa Hải, Q. Ngũ Hành Sơn, cách trung tâm ~8 km, chiều dài 5 km dọc chân núi Ngũ Hành Sơn, dải resort Hyatt Regency, Vinpearl, Sheraton Grand"
+    },
+    {
+      "title": "Dự án Ariyana Furama Đà Nẵng — Homedy",
+      "url": "https://homedy.com/ariyana-furama-pj94027303",
+      "verified_facts": "105–107 Võ Nguyên Giáp, P. Khuê Mỹ; toàn khu Ariyana Furama 30 ha (khu căn hộ >4 ha), mật độ xây dựng <20%, 3 tháp 25 tầng (>1.000 căn hộ)"
+    },
+    {
+      "title": "Quá trình hình thành và phát triển Furama Resort Đà Nẵng — Studocu (ĐH Duy Tân)",
+      "url": "https://www.studocu.vn/vn/document/truong-dai-hoc-duy-tan/chu-nghia-xa-hoi-khoa-hoc/qua-trinh-hinh-thanh-va-phat-trien-cua-furama-resort-da-nang/128341458",
+      "verified_facts": "105 Võ Nguyên Giáp, diện tích >20 ha, 198 phòng 5 sao + 70 biệt thự hồ bơi riêng, hoàn thành 1997, kiến trúc kết hợp Á–Âu & thuộc địa Pháp"
+    },
+    {
+      "title": "Sheraton Grand Đà Nẵng Resort — Chudu24",
+      "url": "https://khachsan.chudu24.com/ks.5292.sheraton-grand-da-nang-resort.html",
+      "verified_facts": "35 Trường Sa, P. Hòa Hải, khai trương 2018, 258 phòng, hồ bơi vô cực dài 250 m (sâu 1,2m / 0,4m), khu hội nghị >3.300 m², 14 phòng chức năng, Ballroom 1.400 m² tổ chức Gala Dinner APEC 2017"
+    },
+    {
+      "title": "Bãi Tắm Non Nước Đà Nẵng — Nam Thiên Travel",
+      "url": "https://namthientravel.com.vn/bai-tam-non-nuoc-da-nang/",
+      "verified_facts": "Phân khu resort 5 sao phía Bắc (Hyatt Regency, Vinpearl, Pullman, Naman Retreat) và bãi tắm công cộng phía Nam cuối đường Trường Sa"
+    }
+  ]
+}
